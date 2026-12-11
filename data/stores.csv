@@ -1,0 +1,12 @@
+store_id,store_name,state,opened_date,closed_date,size_sqm
+S01,Bourke St,VIC,2015-03-01,,420.0
+S02,Chadstone,VIC,2016-08-15,,610.0
+S03,Doncaster,Victoria,2018-11-01,,380.0
+S04,Geelong,VIC,2019-05-20,,350.0
+S05,Ringwood,vic,2020-10-01,,300.0
+S06,Sydney CBD,NSW,2017-02-10,,520.0
+S07,Highpoint,VIC,2014-06-01,2026-07-15,400.0
+S08,Parramatta,NSW,2021-04-12,,330.0
+S09,Brisbane CBD,QLD,2018-09-03,,450.0
+S10,Chermside,QLD,2023-03-15,,310.0
+WEB,Online store,National,2019-01-01,,
