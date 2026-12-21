@@ -2,10 +2,13 @@
 
 | # | Stage | Decision | Why | Impact |
 |---|---|---|---|---|
-| 1 | cleaning sales df | convert price from string to float for future calculation of property sales price | cleaned column contains values of float data type
-| 2 | cleaning sales df | parse sale date to datetime data type for future use | new column contains date in date time format
-| 3 | cleaning sales df | drop columns, including both original and newly created helper columns that are not going to be used and rename the columns | cols number: 7 -> 5
-| 4 | cleaning sales df | drop non-market sales to obtain more accurate information for analysis, rule: any properties sold under $100000 | rows: 3000 -> 2991, all dropping rows are documented separately below
+| 1 | cleaning sales df | convert price from string to float for future calculation of property sales price | cleaned column contains values of float data type |
+| 2 | cleaning sales df | parse sale date to datetime data type for future use | new column contains date in date time format |
+| 3 | cleaning sales df | drop columns, including both original and newly created helper columns that are not going to be used and rename the columns | cols number: 7 -> 5 | 
+| 4 | cleaning sales df | drop non-market sales to obtain more accurate information for analysis, rule: any properties sold under $100000 | rows: 3000 -> 2991, all dropping rows are documented separately below |
+| 5 | cleaning properties df | standardise the suburb names to be capitalised as how they are in suburbs dataset | all suburb names capitalised | 
+| 6 | cleaning properties df | standardise the has_pool to only 2 values | 1 meaning having a pool at the property while 0 means none | 
+| 7 | cleaning properties df | replace impossible data of both bedrooms (0 and 33) and building_sqm (-1.0 and 9999.0) with nan | 2 records for each updated | 
 
 
 
