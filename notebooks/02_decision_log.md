@@ -9,6 +9,11 @@
 | 5 | cleaning properties df | standardise the suburb names to be capitalised as how they are in suburbs dataset | all suburb names capitalised | 
 | 6 | cleaning properties df | standardise the has_pool to only 2 values | 1 meaning having a pool at the property while 0 means none | 
 | 7 | cleaning properties df | replace impossible data of both bedrooms (0 and 33) and building_sqm (-1.0 and 9999.0) with nan | 2 records for each updated | 
+| 8 | building the final df | left join sales df with properties and then suburbs | a df with a shape of 2991-17 |
+| 9 | building the final df | keep only data for houses, which is what the client wants | 2991 -> 1920
+| 10 | building the final df | create 2 feature columns for analysis, age_at_sale and years_since_2023 | cols: 18 -> 20
+| 11 | building the final df | drop nan values | row: 1920 -> 1918
+
 
 
 
