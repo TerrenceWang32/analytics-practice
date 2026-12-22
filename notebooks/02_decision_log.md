@@ -15,18 +15,6 @@
 | 11 | building the final df | drop nan values | row: 1920 -> 1918
 
 
-
-
-
-
-
-
-
-
-
-
-
-
 | dropped rows at step 4 | 
 	sale_id	property_id	sale_method	price	sale_date
 15	S00016	P01435	Auction	56000.0	2023-01-08
