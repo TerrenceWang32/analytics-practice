@@ -1,0 +1,2549 @@
+account_id,company_name,plan,contract_type,industry,seats,signup_date,mrr,health_score_aug26
+A11747,Company 1747,Basic,Monthly,Retail,5.0,2022-04-22,$145,61
+A11011,Company 1011,Basic,Annual,Health,4.0,2024-06-24,$116,29
+A11945,Company 1945,Basic,Monthly,Education,1.0,2022-01-07,$29,73
+A10816,Company 816,Enterprise,Monthly,Retail,79.0,2024-08-15,"$11,771",57
+A12097,Company 2097,Pro,Annual,Education,14.0,2022-12-19,"$1,106",62
+A11652,Company 1652,Basic,Monthly,Education,2.0,2022-08-22,$58,72
+A10784,Company 784,Enterprise,Annual,Hospitality,97.0,2022-12-27,"$14,453",68
+A11352,Company 1352,Enterprise,Monthly,Education,70.0,2025-09-02,"$10,430",65
+A10355,Company 355,Basic,Monthly,Construction,4.0,2024-01-27,$116,76
+A10488,Company 488,Pro,Monthly,Health,12.0,2025-04-17,$948,25
+A10976,Company 976,Pro,Monthly,Professional services,4.0,2022-07-11,$316,75
+A12022,Company 2022,Basic,Monthly,Construction,1.0,2023-07-13,$29,81
+A11542,Company 1542,Basic,Monthly,Construction,2.0,2026-03-20,$58,62
+A10111,Company 111,Basic,month-to-month,Hospitality,5.0,2023-08-07,$145,99
+A11405,Company 1405,Basic,Annual,Professional services,1.0,2025-12-23,$29,60
+A11701,Company 1701,Enterprise,Annual,Construction,42.0,2025-10-01,"$6,258",61
+A20087,Former Co 87,Pro,Monthly,Hospitality,7.0,2022-03-01,$553,41
+A10556,Company 556,Basic,Annual,Construction,1.0,2022-10-12,$29,25
+A10598,Company 598,BASIC,Monthly,Professional services,4.0,2024-03-14,$116,67
+A11841,Company 1841,Basic,Monthly,Education,2.0,2025-08-10,$58,54
+A12061,Company 2061,Enterprise,Annual,Hospitality,43.0,2022-12-23,"$6,407",65
+A20085,Former Co 85,Basic,Monthly,Construction,1.0,2022-03-01,$29,57
+A11577,Company 1577,Enterprise,Monthly,Education,58.0,2025-08-11,"$8,642",79
+A11211,Company 1211,Basic,Monthly,Construction,3.0,2024-11-28,$87,32
+A12334,Company 2334,Pro,Annual,Professional services,8.0,2022-01-05,$632,74
+A10942,Company 942,Pro,Annual,Retail,9.0,2026-03-05,$711,75
+A10236,Company 236,Enterprise,Monthly,Hospitality,23.0,2023-05-24,"$3,427",89
+A11332,Company 1332,Basic,Annual,Education,3.0,2025-12-30,$87,64
+A11078,Company 1078,Basic,month-to-month,Retail,2.0,2024-02-23,$58,66
+A12339,Company 2339,Basic,Monthly,Construction,1.0,2023-04-24,$29,53
+A10060,Company 60,BASIC,Monthly,Education,5.0,2025-01-02,$145,59
+A10966,Company 966,Pro,Annual,Professional services,5.0,2022-03-25,$395,57
+A10112,Company 112,Basic,Monthly,Professional services,2.0,2024-07-30,$58,44
+A10671,Company 671,Pro,Annual,Retail,7.0,2023-01-27,$553,60
+A11254,Company 1254,Pro,Monthly,Professional services,19.0,2024-04-16,"$1,501",76
+A11896,Company 1896,Basic,Annual,Retail,3.0,2023-08-17,$87,72
+A20051,Former Co 51,Pro,Annual,Professional services,24.0,2022-03-01,"$1,896",25
+A11878,Company 1878,Pro,Annual,Hospitality,3.0,2023-11-03,$237,70
+A10360,Company 360,Enterprise,Monthly,Hospitality,33.0,2023-08-07,"$4,917",61
+A10240,Company 240,Enterprise,Monthly,Construction,98.0,2025-08-06,"$14,602",64
+A10184,Company 184,Pro,Monthly,Retail,13.0,2023-02-26,"$1,027",70
+A10079,Company 79,Pro,Monthly,Health,,2023-03-10,$237,78
+A10677,Company 677,Pro,Annual,Construction,17.0,2025-01-21,"$1,343",69
+A12328,Company 2328,Pro,Monthly,Professional services,19.0,2024-10-07,"$1,501",75
+A20028,Former Co 28,Basic,Annual,Retail,3.0,2022-03-01,$87,94
+A10278,Company 278,Enterprise,Annual,Construction,28.0,2025-08-15,"$4,172",75
+A11840,Company 1840,Basic,Monthly,Construction,4.0,2023-07-21,$116,84
+A11568,Company 1568,Enterprise,Annual,Retail,42.0,2023-12-18,"$6,258",65
+A10356,Company 356,Basic,Monthly,Professional services,1.0,2022-08-22,$29,68
+A10062,Company 62,Pro,Monthly,Hospitality,12.0,2025-02-15,$948,71
+A11764,Company 1764,Enterprise,Annual,Retail,45.0,2022-11-20,"$6,705",70
+A11181,Company 1181,Basic,Monthly,Construction,5.0,2025-02-13,$145,13
+A12217,Company 2217,Basic,month-to-month,Construction,2.0,2023-07-15,$58,88
+A12303,Company 2303,BASIC,Monthly,Health,2.0,2022-01-03,$58,69
+A11913,Company 1913,Basic,Monthly,Retail,5.0,2022-05-14,$145,72
+A11664,Company 1664,Pro,Monthly,Education,7.0,2025-09-25,$553,48
+A10230,Company 230,Basic,Monthly,Hospitality,4.0,2025-06-13,$116,63
+A10944,Company 944,Basic,Monthly,Hospitality,2.0,2024-08-12,$58,65
+A10576,Company 576,Basic,Monthly,Education,4.0,2022-09-27,$116,79
+A10018,Company 18,Pro,Monthly,Hospitality,9.0,2022-05-11,$711,75
+A12340,Company 2340,Basic,Monthly,Professional services,5.0,2023-10-03,$145,68
+A10868,Company 868,BASIC,Monthly,Retail,5.0,2022-12-26,$145,36
+A11111,Company 1111,Basic,Monthly,Health,2.0,2024-12-03,$58,46
+A11519,Company 1519,Basic,Annual,Education,2.0,2022-02-27,$58,71
+A10810,Company 810,Enterprise,Annual,Education,128.0,2023-10-24,"$19,072",45
+A12020,Company 2020,Basic,Monthly,Construction,2.0,2023-01-04,$58,64
+A10140,Company 140,Basic,Monthly,Construction,1.0,2026-01-25,$29,65
+A11936,Company 1936,BASIC,Monthly,Health,4.0,2023-01-07,$116,73
+A10520,Company 520,Basic,Monthly,Hospitality,3.0,2022-12-12,$87,65
+A10494,Company 494,Pro,month-to-month,Health,14.0,2025-03-08,"$1,106",26
+A11194,Company 1194,Basic,Monthly,Professional services,2.0,2026-01-01,$58,63
+A11919,Company 1919,Basic,Monthly,Construction,4.0,2025-12-01,$116,69
+A11863,Company 1863,Pro,Monthly,Hospitality,20.0,2024-12-28,"$1,580",72
+A11463,Company 1463,Basic,Monthly,Education,2.0,2022-03-06,$58,64
+A10142,Company 142,BASIC,Monthly,Health,5.0,2025-07-17,$145,74
+A10137,Company 137,Basic,Monthly,Retail,,2024-10-12,$87,97
+A12248,Company 2248,Basic,Monthly,Retail,3.0,2025-08-09,$87,67
+A11494,Company 1494,Pro,Monthly,Education,10.0,2023-08-29,$790,30
+A12355,Company 2355,Pro,Monthly,Professional services,3.0,2023-02-23,$237,63
+A11806,Company 1806,Pro,Monthly,Professional services,17.0,2026-02-11,"$1,343",69
+A11870,Company 1870,Basic,month-to-month,Professional services,3.0,2023-03-28,$87,55
+A20099,Former Co 99,Pro,Monthly,Retail,22.0,2022-03-01,"$1,738",61
+A10286,Company 286,Enterprise,Monthly,Construction,107.0,2023-08-07,"$15,943",77
+A12288,Company 2288,Basic,Annual,Construction,4.0,2025-05-04,$116,68
+A11811,Company 1811,Pro,Monthly,Construction,25.0,2024-10-01,"$1,975",78
+A12341,Company 2341,Basic,Monthly,Education,5.0,2025-12-01,$145,44
+A10756,Company 756,Pro,Annual,Education,4.0,2025-02-02,$316,62
+A11661,Company 1661,Pro,Monthly,Education,17.0,2025-11-23,"$1,343",82
+A10204,Company 204,Pro,month-to-month,Education,22.0,2024-11-20,"$1,738",74
+A11995,Company 1995,Basic,Annual,Hospitality,1.0,2024-06-16,$29,84
+A10364,Company 364,Basic,Monthly,Hospitality,5.0,2023-11-13,$145,73
+A10599,Company 599,Basic,Monthly,Construction,5.0,2023-03-09,$145,67
+A11145,Company 1145,Basic,Monthly,Professional services,4.0,2023-05-26,$116,37
+A12397,Company 2397,basic ,Monthly,Hospitality,5.0,2024-08-21,$145,61
+A11462,Company 1462,Pro,Annual,Education,25.0,2022-08-28,"$1,975",68
+A11566,Company 1566,Basic,Annual,Health,2.0,2023-10-20,$58,56
+A10209,Company 209,Pro,Annual,Retail,5.0,2023-01-25,$395,73
+A10431,Company 431,Basic,Monthly,Retail,,2022-03-04,$87,66
+A12310,Company 2310,Pro,Monthly,Retail,6.0,2022-04-20,$474,71
+A10221,Company 221,Basic,Monthly,Professional services,5.0,2023-10-26,$145,62
+A10280,Company 280,Basic,month-to-month,Retail,4.0,2025-07-25,$116,44
+A12211,Company 2211,Basic,Annual,Health,4.0,2025-07-14,$116,83
+A11541,Company 1541,Pro,Monthly,Education,20.0,2025-09-01,"$1,580",65
+A11669,Company 1669,Pro,Monthly,Retail,5.0,2022-02-17,$395,71
+A12068,Company 2068,Basic,month-to-month,Retail,5.0,2022-10-06,$145,73
+A10645,Company 645,Pro,Monthly,Professional services,23.0,2024-04-24,"$1,817",79
+A10048,Company 48,Pro,Annual,Construction,5.0,2022-01-28,$395,69
+A12324,Company 2324,Basic,Monthly,Health,2.0,2024-07-16,$58,71
+A11489,Company 1489,Basic,Annual,Hospitality,3.0,2024-04-24,$87,45
+A10537,Company 537,Pro,Annual,Education,7.0,2025-11-23,$553,72
+A11205,Company 1205,Basic,Annual,Health,5.0,2022-03-21,$145,55
+A10795,Company 795,Basic,Monthly,Professional services,3.0,2022-04-17,$87,81
+A10964,Company 964,Basic,Monthly,Hospitality,1.0,2022-10-07,$29,60
+A11508,Company 1508,Basic,Monthly,Hospitality,4.0,2024-05-11,$116,28
+A12241,Company 2241,Pro,Annual,Hospitality,,2023-10-31,"$1,185",57
+A10472,Company 472,Basic,Annual,Construction,4.0,2023-12-07,$116,68
+A12289,Company 2289,Pro,Monthly,Hospitality,3.0,2023-10-30,$237,70
+A11687,Company 1687,Pro,Monthly,Construction,4.0,2026-03-12,$316,75
+A12042,Company 2042,Enterprise,Annual,Construction,130.0,2024-05-07,"$19,370",83
+A11123,Company 1123,Enterprise,Annual,Health,38.0,2024-03-18,"$5,662",55
+A12148,Company 2148,Pro,Annual,Health,25.0,2026-03-22,"$1,975",78
+A12280,Company 2280,Pro,Annual,Education,,2024-11-12,$553,79
+A10354,Company 354,Pro,Monthly,Professional services,16.0,2025-06-01,"$1,264",68
+A11231,Company 1231,Basic,Monthly,Construction,5.0,2022-04-05,$145,72
+A11553,Company 1553,Basic,Monthly,Professional services,3.0,2026-03-02,$87,59
+A11629,Company 1629,PRO,Annual,Health,12.0,2023-12-31,$948,71
+A10131,Company 131,Pro,Annual,Professional services,4.0,2024-05-04,$316,65
+A11440,Company 1440,Basic,Monthly,Retail,3.0,2023-12-07,$87,63
+A11466,Company 1466,Basic,Monthly,Construction,5.0,2025-11-10,$145,81
+A11786,Company 1786,Basic,Monthly,Hospitality,4.0,2025-12-10,$116,55
+A11507,Company 1507,Basic,Monthly,Health,5.0,2023-02-22,$145,67
+A11066,Company 1066,BASIC,Annual,Retail,4.0,2023-05-31,$116,63
+A12173,Company 2173,Basic,Annual,Health,1.0,2024-07-22,$29,74
+A12103,Company 2103,Basic,Monthly,Construction,3.0,2022-09-30,$87,34
+A10014,Company 14,pro ,Monthly,Hospitality,15.0,2024-01-05,"$1,185",81
+A12110,Company 2110,Basic,Annual,Hospitality,3.0,2024-08-22,$87,67
+A10556,Company 556,Basic,Annual,Construction,1.0,2022-10-12,$29,25
+A12269,Company 2269,basic ,Monthly,Construction,3.0,2024-08-27,$87,67
+A10504,Company 504,Pro,Annual,Health,8.0,2022-05-27,$632,53
+A11114,Company 1114,Basic,Annual,Education,4.0,2024-08-28,$116,55
+A10084,Company 84,enterprise ,Annual,Retail,100.0,2022-08-25,"$14,900",63
+A10622,Company 622,Basic,Monthly,Retail,4.0,2025-03-14,$116,79
+A11359,Company 1359,Pro,Monthly,Retail,22.0,2024-11-28,"$1,738",61
+A11460,Company 1460,Pro,Monthly,Retail,17.0,2024-06-24,"$1,343",62
+A12379,Company 2379,Enterprise,Annual,Professional services,104.0,2024-10-09,"$15,496",55
+A11095,Company 1095,Basic,Monthly,Professional services,,2024-09-05,$145,63
+A11302,Company 1302,Pro,Annual,Hospitality,24.0,2025-08-19,"$1,896",74
+A11125,Company 1125,Basic,Monthly,Health,3.0,2024-08-02,$87,66
+A12058,Company 2058,Pro,Annual,Hospitality,17.0,2024-06-01,"$1,343",53
+A11915,Company 1915,basic ,Annual,Retail,,2024-08-12,$87,78
+A11490,Company 1490,Pro,Annual,Construction,6.0,2025-01-13,$474,46
+A11155,Company 1155,Pro,month-to-month,Health,5.0,2026-03-15,$395,29
+A10897,Company 897,Basic,Annual,Construction,2.0,2022-04-26,$58,77
+A11801,Company 1801,Basic,Monthly,Health,5.0,2023-06-27,$145,54
+A11150,Company 1150,Enterprise,Monthly,Education,143.0,2024-10-23,"$21,307",44
+A12388,Company 2388,Basic,month-to-month,Education,5.0,2023-07-01,$145,76
+A20106,Former Co 106,Enterprise,Annual,Health,27.0,2022-03-01,"$4,023",50
+A11161,Company 1161,Basic,Monthly,Retail,5.0,2022-03-21,$145,66
+A11809,Company 1809,Enterprise,Annual,Health,93.0,2023-02-05,"$13,857",61
+A11795,Company 1795,Pro,Annual,Education,3.0,2025-12-17,$237,71
+A11974,Company 1974,Basic,Monthly,Hospitality,,2024-01-18,$58,54
+A11567,Company 1567,basic ,Monthly,Hospitality,1.0,2025-01-03,$29,66
+A11859,Company 1859,Basic,Monthly,Education,1.0,2022-10-05,$29,70
+A11347,Company 1347,Basic,Annual,Education,3.0,2024-06-02,$87,57
+A10004,Company 4,Basic,Annual,Professional services,1.0,2024-06-19,$29,80
+A10368,Company 368,Enterprise,month-to-month,Education,49.0,2023-04-22,"$7,301",92
+A10098,Company 98,Basic,Annual,Education,2.0,2026-03-24,$58,65
+A10273,Company 273,Basic,Monthly,Professional services,2.0,2022-11-27,$58,62
+A10093,Company 93,Pro,Monthly,Professional services,8.0,2022-08-02,$632,50
+A10265,Company 265,Basic,Monthly,Hospitality,1.0,2023-10-04,$29,78
+A11185,Company 1185,Pro,Annual,Health,13.0,2023-10-23,"$1,027",67
+A10037,Company 37,Pro,Annual,Retail,21.0,2023-07-11,"$1,659",86
+A10923,Company 923,Basic,Monthly,Hospitality,2.0,2024-11-14,$58,55
+A10659,Company 659,Pro,Annual,Hospitality,20.0,2023-01-07,"$1,580",64
+A11819,Company 1819,Basic,Annual,Education,4.0,2022-11-01,$116,62
+A10681,Company 681,Pro,month-to-month,Education,16.0,2023-05-15,"$1,264",65
+A10790,Company 790,Pro,Annual,Professional services,22.0,2023-08-26,"$1,738",71
+A10856,Company 856,Enterprise,Annual,Education,38.0,2022-08-10,"$5,662",70
+A10925,Company 925,Basic,Annual,Construction,1.0,2026-01-22,$29,62
+A11423,Company 1423,Basic,Monthly,Health,1.0,2025-06-06,$29,43
+A11602,Company 1602,BASIC,Monthly,Health,5.0,2025-08-06,$145,61
+A11012,Company 1012,Basic,Monthly,Retail,2.0,2023-08-22,$58,72
+A11223,Company 1223,Basic,month-to-month,Professional services,3.0,2022-10-12,$87,74
+A10960,Company 960,Enterprise,month-to-month,Education,81.0,2026-02-16,"$12,069",53
+A11504,Company 1504,basic ,month-to-month,Professional services,5.0,2022-10-03,$145,69
+A10981,Company 981,Basic,Annual,Education,4.0,2025-08-16,$116,67
+A11403,Company 1403,enterprise ,Annual,Retail,22.0,2023-07-25,"$3,278",69
+A10069,Company 69,Pro,Annual,Education,10.0,2022-02-09,$790,80
+A11470,Company 1470,Enterprise,Monthly,Professional services,75.0,2023-10-28,"$11,175",68
+A10312,Company 312,Basic,Annual,Education,5.0,2023-01-15,$145,64
+A12161,Company 2161,Basic,Monthly,Health,5.0,2024-11-02,$145,69
+A10529,Company 529,Pro,Monthly,Construction,14.0,2026-01-16,"$1,106",35
+A12122,Company 2122,Basic,Annual,Construction,2.0,2022-05-18,$58,64
+A10909,Company 909,Pro,Annual,Education,5.0,2024-12-16,$395,61
+A10997,Company 997,Pro,Annual,Health,20.0,2023-09-13,"$1,580",69
+A10418,Company 418,Pro,Annual,Retail,20.0,2025-02-07,"$1,580",30
+A20077,Former Co 77,Pro,Annual,Education,20.0,2022-03-01,"$1,580",90
+A11621,Company 1621,Basic,Monthly,Hospitality,,2024-06-25,$58,79
+A11074,Company 1074,Enterprise,Annual,Health,39.0,2025-12-26,"$5,811",80
+A11106,Company 1106,Pro,Annual,Health,,2024-01-03,"$1,106",67
+A12300,Company 2300,Pro,Monthly,Construction,6.0,2022-09-22,$474,70
+A20021,Former Co 21,Pro,Annual,Hospitality,22.0,2022-03-01,"$1,738",42
+A11784,Company 1784,Basic,Annual,Health,2.0,2023-04-11,$58,75
+A10744,Company 744,Basic,Monthly,Health,4.0,2022-02-28,$116,68
+A10341,Company 341,Pro,month-to-month,Education,7.0,2024-05-09,$553,54
+A10510,Company 510,Pro,Annual,Retail,21.0,2022-09-28,"$1,659",73
+A11500,Company 1500,PRO,Annual,Retail,25.0,2025-02-23,"$1,975",61
+A12233,Company 2233,Enterprise,Annual,Construction,57.0,2022-08-30,"$8,493",74
+A10263,Company 263,BASIC,Monthly,Professional services,5.0,2023-09-18,$145,69
+A10194,Company 194,Pro,Annual,Professional services,6.0,2025-11-02,$474,66
+A11928,Company 1928,Basic,Annual,Health,2.0,2025-08-06,$58,70
+A11824,Company 1824,Pro,Monthly,Hospitality,24.0,2022-07-16,"$1,896",63
+A11134,Company 1134,pro ,Annual,Health,9.0,2025-01-03,$711,62
+A10101,Company 101,Pro,Annual,Hospitality,18.0,2025-09-18,"$1,422",83
+A10781,Company 781,Basic,Monthly,Professional services,5.0,2023-04-19,$145,39
+A11283,Company 1283,Basic,Monthly,Education,5.0,2023-12-10,$145,50
+A10627,Company 627,Pro,Monthly,Hospitality,19.0,2025-01-27,"$1,501",58
+A12371,Company 2371,Pro,Annual,Health,13.0,2022-09-16,"$1,027",30
+A11228,Company 1228,Pro,Monthly,Hospitality,3.0,2026-03-26,$237,21
+A11838,Company 1838,Pro,Monthly,Education,17.0,2022-08-29,"$1,343",73
+A11892,Company 1892,Basic,Annual,Professional services,4.0,2022-01-05,$116,86
+A10095,Company 95,Pro,Annual,Health,15.0,2022-11-21,"$1,185",73
+A20049,Former Co 49,Basic,Monthly,Professional services,5.0,2022-03-01,$145,78
+A10649,Company 649,Pro,Annual,Retail,,2023-04-23,$632,76
+A10619,Company 619,Pro,Monthly,Education,3.0,2023-09-09,$237,58
+A10842,Company 842,Basic,Monthly,Professional services,2.0,2022-05-22,$58,76
+A12296,Company 2296,Pro,Annual,Health,24.0,2022-01-23,"$1,896",63
+A10695,Company 695,Basic,Monthly,Retail,2.0,2026-02-13,$58,74
+A11237,Company 1237,Basic,Monthly,Health,3.0,2023-08-11,$87,51
+A10614,Company 614,Basic,Annual,Education,4.0,2023-08-06,$116,42
+A10770,Company 770,PRO,Monthly,Health,16.0,2024-10-08,"$1,264",67
+A11379,Company 1379,Pro,Annual,Hospitality,9.0,2025-07-20,$711,60
+A11475,Company 1475,Pro,Annual,Retail,11.0,2022-09-18,$869,46
+A10848,Company 848,Basic,Monthly,Construction,1.0,2023-10-14,$29,71
+A12344,Company 2344,Pro,Annual,Construction,13.0,2025-04-15,"$1,027",75
+A10232,Company 232,Basic,Monthly,Professional services,2.0,2023-08-05,$58,25
+A11823,Company 1823,BASIC,Monthly,Health,5.0,2025-02-06,$145,32
+A11636,Company 1636,Basic,Monthly,Retail,4.0,2023-09-18,$116,69
+A11307,Company 1307,PRO,Monthly,Professional services,17.0,2025-04-09,"$1,343",72
+A10851,Company 851,BASIC,Monthly,Health,2.0,2023-02-21,$58,96
+A10916,Company 916,Enterprise,Annual,Hospitality,148.0,2025-12-14,"$22,052",74
+A12189,Company 2189,Basic,Monthly,Hospitality,1.0,2024-08-24,$29,77
+A11186,Company 1186,Enterprise,month-to-month,Education,150.0,2023-06-13,"$22,350",63
+A10068,Company 68,Enterprise,Annual,Retail,138.0,2025-04-09,"$20,562",78
+A12223,Company 2223,Basic,Monthly,Health,3.0,2024-07-16,$87,81
+A12193,Company 2193,Basic,Monthly,Education,4.0,2025-12-13,$116,77
+A11027,Company 1027,Pro,Annual,Retail,24.0,2025-12-30,"$1,896",68
+A10954,Company 954,Pro,Annual,Hospitality,14.0,2024-12-10,"$1,106",99
+A11459,Company 1459,Basic,Monthly,Education,4.0,2023-12-14,$116,81
+A20013,Former Co 13,Pro,Annual,Professional services,6.0,2022-03-01,$474,66
+A11476,Company 1476,Pro,Annual,Construction,25.0,2026-02-24,"$1,975",45
+A12251,Company 2251,Basic,Monthly,Professional services,2.0,2023-05-12,$58,65
+A12322,Company 2322,Pro,Monthly,Hospitality,14.0,2022-05-30,"$1,106",79
+A12012,Company 2012,Enterprise,Annual,Education,85.0,2022-09-26,"$12,665",82
+A10904,Company 904,Basic,Monthly,Retail,2.0,2022-12-18,$58,72
+A11611,Company 1611,Enterprise,Monthly,Professional services,101.0,2025-05-22,"$15,049",32
+A10606,Company 606,Pro,Annual,Retail,6.0,2025-08-07,$474,95
+A11464,Company 1464,Basic,Monthly,Hospitality,5.0,2022-07-07,$145,85
+A10917,Company 917,Pro,Annual,Retail,,2025-03-19,$711,81
+A10199,Company 199,Pro,Annual,Hospitality,4.0,2023-03-15,$316,68
+A10347,Company 347,pro ,Annual,Retail,4.0,2024-03-02,$316,80
+A10994,Company 994,Basic,Monthly,Hospitality,1.0,2023-10-30,$29,64
+A11076,Company 1076,ENTERPRISE,Monthly,Professional services,69.0,2024-07-04,"$10,281",28
+A11596,Company 1596,Basic,Monthly,Hospitality,1.0,2022-07-22,$29,79
+A11272,Company 1272,Basic,Monthly,Construction,4.0,2024-11-19,$116,76
+A11239,Company 1239,Pro,Annual,Health,15.0,2024-12-17,"$1,185",84
+A10920,Company 920,Pro,Monthly,Construction,10.0,2022-01-09,$790,49
+A11235,Company 1235,Basic,Annual,Professional services,1.0,2022-11-05,$29,52
+A20003,Former Co 3,Basic,month-to-month,Health,,2022-03-01,$87,28
+A10076,Company 76,Basic,Monthly,Construction,3.0,2022-07-12,$87,59
+A10468,Company 468,basic ,month-to-month,Construction,2.0,2025-03-20,$58,31
+A10503,Company 503,Basic,Monthly,Hospitality,5.0,2026-01-09,$145,79
+A11871,Company 1871,Basic,Annual,Retail,3.0,2023-07-12,$87,75
+A11825,Company 1825,Basic,Annual,Retail,5.0,2024-06-03,$145,62
+A10600,Company 600,Basic,month-to-month,Education,3.0,2025-05-27,$87,79
+A10584,Company 584,Pro,Annual,Construction,18.0,2025-08-13,"$1,422",60
+A10861,Company 861,Basic,Annual,Hospitality,,2023-02-05,$116,71
+A11536,Company 1536,Pro,Monthly,Education,18.0,2024-05-27,"$1,422",27
+A10463,Company 463,Basic,Monthly,Professional services,3.0,2022-10-22,$87,80
+A10103,Company 103,Basic,Monthly,Retail,3.0,2025-04-15,$87,53
+A11706,Company 1706,Basic,Monthly,Retail,1.0,2022-04-24,$29,27
+A12369,Company 2369,Enterprise,Annual,Hospitality,76.0,2023-05-28,"$11,324",35
+A10363,Company 363,Basic,Annual,Education,2.0,2024-01-28,$58,78
+A12374,Company 2374,Basic,Annual,Education,4.0,2022-10-11,$116,70
+A12245,Company 2245,Basic,Monthly,Hospitality,3.0,2023-01-18,$87,39
+A12014,Company 2014,Pro,Annual,Professional services,11.0,2024-06-17,$869,73
+A11689,Company 1689,Basic,Monthly,Health,4.0,2022-01-10,$116,57
+A11230,Company 1230,Basic,Annual,Professional services,2.0,2022-11-20,$58,77
+A11555,Company 1555,Pro,Monthly,Professional services,20.0,2024-09-30,"$1,580",70
+A10110,Company 110,Enterprise,Annual,Health,51.0,2022-04-23,"$7,599",63
+A11520,Company 1520,PRO,Monthly,Hospitality,,2023-08-27,$790,70
+A10642,Company 642,BASIC,Annual,Health,5.0,2025-07-17,$145,85
+A11516,Company 1516,Basic,Annual,Retail,3.0,2023-01-03,$87,64
+A11021,Company 1021,Basic,Annual,Professional services,1.0,2026-03-02,$29,76
+A10601,Company 601,Pro,Monthly,Health,18.0,2024-02-14,"$1,422",33
+A12219,Company 2219,PRO,month-to-month,Education,11.0,2024-11-23,$869,74
+A12005,Company 2005,Enterprise,Annual,Construction,45.0,2023-03-19,"$6,705",65
+A10426,Company 426,Pro,Annual,Professional services,9.0,2025-05-06,$711,61
+A20062,Former Co 62,Basic,Annual,Education,3.0,2022-03-01,$87,55
+A10063,Company 63,Pro,Annual,Construction,23.0,2022-03-19,"$1,817",74
+A10362,Company 362,Basic,Monthly,Education,3.0,2024-01-29,$87,60
+A11330,Company 1330,Enterprise,Annual,Construction,126.0,2025-02-19,"$18,774",83
+A10082,Company 82,BASIC,month-to-month,Construction,4.0,2023-01-14,$116,68
+A10846,Company 846,Enterprise,Annual,Retail,25.0,2025-12-12,"$3,725",68
+A12202,Company 2202,Pro,Monthly,Hospitality,19.0,2023-05-12,"$1,501",52
+A11335,Company 1335,Pro,Monthly,Professional services,24.0,2022-11-05,"$1,896",83
+A12258,Company 2258,Basic,Annual,Health,4.0,2022-07-18,$116,65
+A12302,Company 2302,Pro,Annual,Health,7.0,2022-08-20,$553,64
+A11460,Company 1460,Pro,Monthly,Retail,17.0,2024-06-24,"$1,343",62
+A12043,Company 2043,Basic,Monthly,Education,3.0,2022-12-31,$87,90
+A11521,Company 1521,Basic,Monthly,Hospitality,2.0,2024-02-17,$58,48
+A10526,Company 526,Pro,Annual,Construction,15.0,2025-09-24,"$1,185",70
+A11298,Company 1298,pro ,Monthly,Retail,,2025-01-18,"$1,027",49
+A12377,Company 2377,Basic,Annual,Construction,2.0,2023-08-27,$58,52
+A11794,Company 1794,Enterprise,month-to-month,Professional services,97.0,2022-01-18,"$14,453",62
+A20079,Former Co 79,Pro,Monthly,Health,20.0,2022-03-01,"$1,580",76
+A10551,Company 551,Pro,Annual,Education,19.0,2023-11-24,"$1,501",71
+A10054,Company 54,Pro,Monthly,Education,9.0,2022-02-07,$711,74
+A10456,Company 456,Pro,Annual,Education,6.0,2023-11-06,$474,69
+A12349,Company 2349,Basic,Monthly,Retail,3.0,2023-09-27,$87,62
+A12186,Company 2186,Basic,Monthly,Construction,1.0,2022-08-15,$29,76
+A11146,Company 1146,Basic,Monthly,Education,1.0,2025-09-04,$29,70
+A10585,Company 585,Basic,Monthly,Hospitality,5.0,2022-01-15,$145,64
+A11306,Company 1306,Basic,Monthly,Construction,2.0,2024-06-08,$58,83
+A11713,Company 1713,BASIC,Annual,Education,2.0,2022-09-06,$58,58
+A11304,Company 1304,Basic,month-to-month,Health,4.0,2023-11-30,$116,45
+A12209,Company 2209,PRO,Monthly,Professional services,18.0,2025-12-29,"$1,422",25
+A10990,Company 990,Basic,Monthly,Hospitality,4.0,2025-02-23,$116,68
+A10129,Company 129,Pro,Annual,Health,16.0,2024-12-05,"$1,264",67
+A10956,Company 956,Pro,Annual,Education,16.0,2022-04-15,"$1,264",77
+A11515,Company 1515,ENTERPRISE,Annual,Professional services,136.0,2023-01-12,"$20,264",74
+A10216,Company 216,Enterprise,Annual,Retail,66.0,2024-02-11,"$9,834",66
+A11912,Company 1912,Pro,Monthly,Professional services,5.0,2024-10-04,$395,70
+A12287,Company 2287,Basic,Annual,Education,1.0,2025-02-13,$29,85
+A10799,Company 799,Basic,Annual,Retail,2.0,2026-03-08,$58,93
+A10586,Company 586,BASIC,Annual,Education,1.0,2022-06-18,$29,70
+A11250,Company 1250,Pro,Annual,Construction,,2023-06-30,$948,82
+A20033,Former Co 33,Basic,Monthly,Construction,2.0,2022-03-01,$58,64
+A11820,Company 1820,Basic,month-to-month,Hospitality,4.0,2024-12-02,$116,68
+A12150,Company 2150,Basic,Monthly,Professional services,1.0,2025-10-24,$29,59
+A20015,Former Co 15,Pro,Monthly,Education,12.0,2022-03-01,$948,61
+A10323,Company 323,Pro,Monthly,Construction,6.0,2025-09-16,$474,67
+A11626,Company 1626,Pro,Monthly,Professional services,18.0,2023-09-24,"$1,422",71
+A11851,Company 1851,Enterprise,Annual,Health,111.0,2025-06-14,"$16,539",59
+A10241,Company 241,Basic,month-to-month,Health,5.0,2025-03-12,$145,70
+A10903,Company 903,Pro,Annual,Health,19.0,2026-02-25,"$1,501",62
+A20029,Former Co 29,Enterprise,Monthly,Professional services,143.0,2022-03-01,"$21,307",73
+A11041,Company 1041,Basic,month-to-month,Professional services,,2022-10-24,$87,70
+A12306,Company 2306,BASIC,Monthly,Retail,4.0,2022-04-15,$116,38
+A11381,Company 1381,Basic,Annual,Hospitality,1.0,2025-10-30,$29,17
+A11247,Company 1247,Basic,Monthly,Health,5.0,2022-12-13,$145,69
+A10665,Company 665,Basic,Monthly,Construction,1.0,2025-09-29,$29,49
+A10825,Company 825,Basic,Monthly,Construction,2.0,2025-12-08,$58,37
+A11162,Company 1162,Pro,Annual,Education,23.0,2022-09-24,"$1,817",66
+A12062,Company 2062,Enterprise,Monthly,Hospitality,43.0,2024-08-25,"$6,407",51
+A12185,Company 2185,Basic,Annual,Hospitality,1.0,2022-04-22,$29,74
+A11888,Company 1888,Pro,month-to-month,Professional services,10.0,2025-11-22,$790,64
+A10157,Company 157,Basic,Monthly,Retail,3.0,2023-07-28,$87,77
+A11564,Company 1564,Basic,Monthly,Retail,5.0,2022-04-30,$145,62
+A10928,Company 928,Pro,Annual,Professional services,16.0,2025-03-11,"$1,264",75
+A10476,Company 476,Pro,Annual,Construction,11.0,2025-03-01,$869,67
+A11754,Company 1754,Basic,Monthly,Health,1.0,2023-01-30,$29,44
+A11148,Company 1148,Pro,Monthly,Retail,5.0,2022-01-06,$395,70
+A11948,Company 1948,Pro,Monthly,Education,21.0,2025-12-06,"$1,659",68
+A10180,Company 180,Pro,Annual,Retail,17.0,2022-08-05,"$1,343",60
+A10349,Company 349,Basic,Monthly,Hospitality,2.0,2022-08-25,$58,32
+A12054,Company 2054,Basic,Annual,Health,5.0,2025-06-21,$145,84
+A11592,Company 1592,Basic,Monthly,Health,1.0,2022-06-22,$29,59
+A11031,Company 1031,basic ,Monthly,Professional services,3.0,2023-11-25,$87,44
+A12244,Company 2244,Enterprise,Annual,Education,55.0,2023-10-19,"$8,195",66
+A11339,Company 1339,Basic,Monthly,Professional services,3.0,2024-07-21,$87,66
+A11950,Company 1950,Pro,Annual,Retail,6.0,2025-09-16,$474,56
+A10329,Company 329,Pro,Monthly,Retail,12.0,2024-02-19,$948,48
+A10969,Company 969,Basic,Monthly,Education,2.0,2025-10-07,$58,94
+A10344,Company 344,BASIC,Monthly,Hospitality,1.0,2024-02-19,$29,69
+A10259,Company 259,Pro,Monthly,Professional services,23.0,2024-04-10,"$1,817",85
+A12399,Company 2399,Basic,Monthly,Construction,2.0,2023-04-05,$58,60
+A10218,Company 218,basic ,Annual,Professional services,1.0,2023-10-19,$29,85
+A10477,Company 477,Enterprise,Annual,Education,44.0,2025-08-10,"$6,556",54
+A11300,Company 1300,Basic,Monthly,Construction,1.0,2025-09-30,$29,84
+A11956,Company 1956,Basic,Annual,Health,3.0,2023-09-11,$87,57
+A11894,Company 1894,Pro,Monthly,Hospitality,22.0,2025-11-26,"$1,738",73
+A11771,Company 1771,Pro,Annual,Hospitality,10.0,2023-06-14,$790,57
+A10372,Company 372,Enterprise,Monthly,Retail,109.0,2024-02-16,"$16,241",53
+A10294,Company 294,Pro,Annual,Professional services,3.0,2024-04-16,$237,75
+A11846,Company 1846,Basic,Monthly,Construction,2.0,2024-04-29,$58,17
+A11116,Company 1116,Enterprise,Annual,Education,66.0,2025-06-13,"$9,834",76
+A11944,Company 1944,Basic,Monthly,Hospitality,1.0,2025-12-18,$29,67
+A10739,Company 739,Basic,Monthly,Health,1.0,2024-10-17,$29,62
+A10615,Company 615,Basic,Monthly,Professional services,1.0,2024-10-07,$29,75
+A11468,Company 1468,Basic,Monthly,Professional services,1.0,2024-08-30,$29,82
+A10587,Company 587,BASIC,Monthly,Retail,3.0,2022-11-07,$87,72
+A20032,Former Co 32,pro ,Annual,Professional services,12.0,2022-03-01,$948,64
+A10316,Company 316,Basic,Annual,Hospitality,2.0,2025-10-18,$58,79
+A20061,Former Co 61,BASIC,Monthly,Health,4.0,2022-03-01,$116,73
+A10270,Company 270,Pro,Annual,Hospitality,14.0,2022-11-20,"$1,106",65
+A10940,Company 940,Pro,Monthly,Construction,17.0,2023-10-26,"$1,343",23
+A11799,Company 1799,Enterprise,Annual,Retail,72.0,2023-08-28,"$10,728",69
+A11736,Company 1736,Pro,Annual,Retail,10.0,2026-02-15,$790,70
+A11946,Company 1946,Pro,Annual,Professional services,15.0,2024-11-25,"$1,185",20
+A11338,Company 1338,Basic,Monthly,Education,5.0,2022-09-12,$145,78
+A10765,Company 765,Enterprise,Annual,Construction,149.0,2023-09-20,"$22,201",66
+A11685,Company 1685,Basic,Annual,Hospitality,4.0,2023-10-17,$116,66
+A11266,Company 1266,Basic,Annual,Professional services,4.0,2022-04-15,$116,22
+A11876,Company 1876,Pro,Monthly,Professional services,3.0,2023-11-25,$237,51
+A11653,Company 1653,BASIC,Annual,Hospitality,2.0,2025-12-01,$58,35
+A11174,Company 1174,Basic,Monthly,Hospitality,1.0,2023-11-29,$29,81
+A12236,Company 2236,Pro,Annual,Health,16.0,2025-05-09,"$1,264",79
+A10185,Company 185,Enterprise,Annual,Professional services,107.0,2025-05-22,"$15,943",60
+A20024,Former Co 24,Pro,Monthly,Education,25.0,2022-03-01,"$1,975",44
+A11229,Company 1229,Basic,Monthly,Professional services,5.0,2024-12-31,$145,45
+A12176,Company 2176,Enterprise,Monthly,Construction,103.0,2024-10-16,"$15,347",47
+A11393,Company 1393,Basic,Monthly,Retail,4.0,2024-03-05,$116,82
+A11966,Company 1966,Basic,Monthly,Construction,1.0,2023-08-23,$29,65
+A11930,Company 1930,Pro,Annual,Education,14.0,2025-12-30,"$1,106",43
+A11054,Company 1054,Basic,Monthly,Professional services,5.0,2022-04-21,$145,70
+A10691,Company 691,Pro,Annual,Hospitality,22.0,2022-11-06,"$1,738",78
+A11978,Company 1978,Pro,Monthly,Retail,17.0,2025-10-20,"$1,343",72
+A12038,Company 2038,Basic,Monthly,Health,2.0,2024-08-30,$58,76
+A10807,Company 807,Pro,Annual,Retail,9.0,2024-05-12,$711,80
+A10492,Company 492,Basic,Annual,Retail,1.0,2022-03-02,$29,71
+A10886,Company 886,Basic,month-to-month,Professional services,4.0,2024-06-04,$116,39
+A10515,Company 515,Pro,Annual,Hospitality,13.0,2025-02-20,"$1,027",73
+A11068,Company 1068,Pro,Annual,Education,8.0,2025-03-08,$632,72
+A11267,Company 1267,Pro,Monthly,Professional services,16.0,2024-02-26,"$1,264",74
+A11356,Company 1356,ENTERPRISE,Annual,Hospitality,86.0,2022-03-27,"$12,814",72
+A11648,Company 1648,Basic,Annual,Education,3.0,2024-03-05,$87,75
+A12391,Company 2391,Enterprise,Annual,Hospitality,57.0,2023-06-26,"$8,493",54
+A11310,Company 1310,Enterprise,Annual,Health,62.0,2022-04-22,"$9,238",62
+A10874,Company 874,Basic,month-to-month,Health,1.0,2026-02-15,$29,74
+A12072,Company 2072,Basic,Annual,Professional services,4.0,2024-08-15,$116,86
+A10501,Company 501,Basic,Monthly,Hospitality,3.0,2025-05-22,$87,21
+A11532,Company 1532,Pro,Monthly,Retail,19.0,2024-03-16,"$1,501",73
+A11597,Company 1597,Basic,Monthly,Education,3.0,2023-07-20,$87,84
+A11864,Company 1864,Basic,Annual,Hospitality,3.0,2024-11-03,$87,55
+A11097,Company 1097,Basic,Annual,Hospitality,3.0,2023-06-14,$87,75
+A12368,Company 2368,Basic,Monthly,Professional services,5.0,2024-10-25,$145,67
+A11924,Company 1924,Basic,month-to-month,Retail,4.0,2026-01-26,$116,37
+A11357,Company 1357,Enterprise,Annual,Retail,123.0,2024-02-03,"$18,327",73
+A10833,Company 833,Pro,Monthly,Health,6.0,2022-11-24,$474,66
+A11603,Company 1603,Pro,Annual,Professional services,25.0,2025-12-08,"$1,975",82
+A10663,Company 663,Basic,Monthly,Professional services,2.0,2023-07-15,$58,72
+A11682,Company 1682,Basic,Monthly,Health,4.0,2025-08-01,$116,73
+A10310,Company 310,Basic,month-to-month,Construction,5.0,2026-02-08,$145,68
+A12267,Company 2267,Basic,month-to-month,Health,,2025-07-14,$87,28
+A11246,Company 1246,Basic,Monthly,Professional services,1.0,2025-07-17,$29,43
+A10287,Company 287,Pro,Annual,Education,18.0,2023-08-29,"$1,422",60
+A11958,Company 1958,Basic,month-to-month,Health,1.0,2022-03-21,$29,61
+A10728,Company 728,Pro,Annual,Construction,6.0,2025-06-09,$474,72
+A10735,Company 735,BASIC,Monthly,Hospitality,1.0,2025-06-28,$29,68
+A11314,Company 1314,Pro,Annual,Retail,20.0,2023-04-10,"$1,580",73
+A11353,Company 1353,ENTERPRISE,Annual,Professional services,48.0,2023-06-06,"$7,152",48
+A11749,Company 1749,Pro,Monthly,Retail,11.0,2022-03-02,$869,76
+A11455,Company 1455,Basic,Monthly,Construction,3.0,2025-05-03,$87,86
+A10785,Company 785,Basic,Monthly,Retail,3.0,2022-11-21,$87,66
+A11454,Company 1454,Pro,Monthly,Retail,4.0,2022-06-06,$316,73
+A12057,Company 2057,Basic,Monthly,Professional services,5.0,2024-08-03,$145,30
+A10315,Company 315,Enterprise,Annual,Construction,97.0,2022-12-05,"$14,453",44
+A11170,Company 1170,Enterprise,Annual,Education,76.0,2024-01-31,"$11,324",63
+A10071,Company 71,Enterprise,Annual,Hospitality,138.0,2024-04-17,"$20,562",73
+A10308,Company 308,Basic,Monthly,Education,5.0,2024-01-07,$145,72
+A10911,Company 911,Pro,Monthly,Professional services,6.0,2022-08-11,$474,67
+A12183,Company 2183,Basic,Annual,Education,2.0,2022-12-21,$58,87
+A11171,Company 1171,Basic,Monthly,Retail,5.0,2026-03-27,$145,37
+A11556,Company 1556,pro ,Annual,Professional services,12.0,2024-06-11,$948,64
+A11087,Company 1087,ENTERPRISE,Annual,Retail,73.0,2024-07-02,"$10,877",71
+A12140,Company 2140,Pro,month-to-month,Education,14.0,2023-01-22,"$1,106",54
+A10827,Company 827,Pro,Monthly,Health,3.0,2025-12-01,$237,74
+A20082,Former Co 82,Basic,Monthly,Health,2.0,2022-03-01,$58,37
+A11872,Company 1872,Pro,Annual,Hospitality,12.0,2023-09-10,$948,81
+A11744,Company 1744,Basic,Annual,Professional services,3.0,2022-10-21,$87,55
+A11101,Company 1101,Pro,Monthly,Education,8.0,2025-10-24,$632,76
+A10334,Company 334,Basic,Annual,Health,3.0,2023-12-20,$87,70
+A10123,Company 123,Pro,Annual,Professional services,5.0,2022-10-01,$395,75
+A12367,Company 2367,Basic,Monthly,Health,4.0,2025-12-25,$116,38
+A11857,Company 1857,Pro,Annual,Construction,13.0,2025-08-07,"$1,027",100
+A10200,Company 200,Pro,Monthly,Hospitality,13.0,2025-04-15,"$1,027",35
+A11415,Company 1415,Basic,Annual,Professional services,3.0,2025-05-07,$87,68
+A11543,Company 1543,Pro,Annual,Health,21.0,2023-09-05,"$1,659",53
+A10648,Company 648,Basic,Annual,Education,3.0,2022-05-17,$87,42
+A11431,Company 1431,Basic,Monthly,Hospitality,3.0,2023-11-22,$87,59
+A12172,Company 2172,Basic,Monthly,Education,5.0,2022-12-14,$145,23
+A12123,Company 2123,Basic,Monthly,Education,4.0,2022-02-08,$116,44
+A11311,Company 1311,Pro,Monthly,Hospitality,6.0,2023-03-16,$474,76
+A11595,Company 1595,Enterprise,Annual,Professional services,123.0,2022-08-25,"$18,327",54
+A11422,Company 1422,Pro,Monthly,Construction,15.0,2023-08-14,"$1,185",83
+A12145,Company 2145,Pro,Monthly,Retail,19.0,2024-07-15,"$1,501",67
+A12382,Company 2382,Pro,Annual,Construction,10.0,2024-12-22,$790,35
+A11686,Company 1686,Basic,month-to-month,Education,,2023-11-04,$29,82
+A11452,Company 1452,Pro,Annual,Hospitality,24.0,2022-10-24,"$1,896",71
+A12212,Company 2212,Pro,Monthly,Hospitality,21.0,2024-03-07,"$1,659",82
+A11143,Company 1143,Pro,Annual,Construction,22.0,2023-03-31,"$1,738",61
+A11107,Company 1107,Pro,Annual,Health,17.0,2022-01-29,"$1,343",59
+A12220,Company 2220,ENTERPRISE,Annual,Retail,139.0,2022-10-05,"$20,711",81
+A10732,Company 732,Enterprise,Annual,Retail,29.0,2022-04-17,"$4,321",66
+A12394,Company 2394,Basic,Monthly,Construction,,2022-06-14,$116,72
+A10711,Company 711,pro ,Annual,Health,3.0,2022-06-03,$237,69
+A10036,Company 36,Basic,Annual,Health,3.0,2022-07-14,$87,60
+A11696,Company 1696,Basic,Annual,Construction,3.0,2023-08-11,$87,84
+A11637,Company 1637,Pro,Annual,Hospitality,9.0,2022-07-19,$711,62
+A11775,Company 1775,Basic,Annual,Health,4.0,2023-01-21,$116,29
+A11972,Company 1972,Pro,Annual,Education,,2022-06-14,$632,67
+A11218,Company 1218,Pro,Annual,Construction,7.0,2024-03-10,$553,66
+A11003,Company 1003,Pro,Annual,Education,7.0,2022-04-24,$553,78
+A11865,Company 1865,basic ,Monthly,Hospitality,4.0,2023-04-11,$116,65
+A10530,Company 530,Basic,Monthly,Hospitality,4.0,2022-04-17,$116,64
+A12370,Company 2370,Pro,Annual,Construction,22.0,2022-04-18,"$1,738",81
+A11826,Company 1826,Basic,month-to-month,Education,4.0,2025-02-10,$116,52
+A10952,Company 952,Pro,Monthly,Construction,16.0,2025-10-07,"$1,264",40
+A10102,Company 102,Pro,Monthly,Retail,6.0,2023-06-06,$474,36
+A12390,Company 2390,Pro,Monthly,Construction,7.0,2022-03-30,$553,59
+A11964,Company 1964,Basic,Monthly,Professional services,3.0,2024-08-31,$87,34
+A11965,Company 1965,Basic,Annual,Health,3.0,2025-08-02,$87,40
+A11545,Company 1545,Basic,Monthly,Education,,2022-01-31,$87,64
+A11761,Company 1761,Pro,Monthly,Education,24.0,2022-09-25,"$1,896",47
+A10557,Company 557,Pro,Monthly,Education,7.0,2023-10-17,$553,68
+A11321,Company 1321,Basic,Monthly,Professional services,4.0,2022-03-06,$116,70
+A10272,Company 272,Enterprise,Annual,Construction,147.0,2023-06-15,"$21,903",65
+A12282,Company 2282,Basic,Annual,Health,4.0,2025-11-24,$116,32
+A10758,Company 758,Basic,Monthly,Hospitality,1.0,2025-06-21,$29,66
+A12030,Company 2030,basic ,Monthly,Hospitality,1.0,2022-02-27,$29,60
+A10166,Company 166,Basic,Annual,Retail,1.0,2022-08-24,$29,75
+A11983,Company 1983,Enterprise,Annual,Education,116.0,2022-06-12,"$17,284",73
+A11858,Company 1858,Pro,Annual,Education,13.0,2022-08-05,"$1,027",63
+A11069,Company 1069,Pro,Monthly,Construction,20.0,2022-08-01,"$1,580",86
+A10934,Company 934,pro ,Monthly,Health,23.0,2024-05-05,"$1,817",58
+A11089,Company 1089,Basic,Monthly,Retail,5.0,2022-06-10,$145,62
+A10564,Company 564,Basic,Monthly,Construction,5.0,2024-07-19,$145,53
+A11812,Company 1812,Basic,Annual,Retail,4.0,2025-07-23,$116,64
+A12195,Company 2195,PRO,Monthly,Construction,13.0,2023-02-11,"$1,027",45
+A12116,Company 2116,Basic,Annual,Hospitality,5.0,2022-11-04,$145,33
+A10611,Company 611,Basic,Annual,Education,3.0,2023-06-22,$87,64
+A12333,Company 2333,BASIC,Annual,Hospitality,4.0,2022-11-03,$116,66
+A11004,Company 1004,Pro,Monthly,Hospitality,5.0,2022-12-16,$395,76
+A11288,Company 1288,Pro,Monthly,Hospitality,3.0,2023-06-29,$237,82
+A20107,Former Co 107,Basic,Annual,Professional services,2.0,2022-03-01,$58,82
+A11025,Company 1025,Pro,Annual,Hospitality,3.0,2023-12-05,$237,81
+A10541,Company 541,Pro,Monthly,Professional services,5.0,2023-11-18,$395,71
+A12050,Company 2050,Basic,Monthly,Health,5.0,2022-11-08,$145,73
+A11741,Company 1741,Pro,Monthly,Education,7.0,2023-10-08,$553,63
+A10215,Company 215,Basic,Annual,Professional services,3.0,2023-09-06,$87,80
+A20017,Former Co 17,Pro,Annual,Professional services,17.0,2022-03-01,"$1,343",65
+A20041,Former Co 41,Basic,Annual,Education,5.0,2022-03-01,$145,61
+A12317,Company 2317,Pro,Monthly,Education,17.0,2025-04-29,"$1,343",87
+A11220,Company 1220,Basic,month-to-month,Retail,5.0,2023-04-15,$145,75
+A12112,Company 2112,Basic,Annual,Construction,3.0,2025-03-12,$87,74
+A11124,Company 1124,Pro,Monthly,Construction,12.0,2025-12-11,$948,68
+A10459,Company 459,Basic,Monthly,Retail,2.0,2025-04-19,$58,75
+A12131,Company 2131,Basic,Monthly,Construction,5.0,2022-10-05,$145,70
+A12007,Company 2007,Pro,Monthly,Hospitality,16.0,2025-02-13,"$1,264",66
+A10542,Company 542,Enterprise,Annual,Professional services,89.0,2023-11-15,"$13,261",81
+A11469,Company 1469,Enterprise,Annual,Health,105.0,2024-08-26,"$15,645",65
+A10269,Company 269,Basic,Annual,Construction,3.0,2024-01-26,$87,100
+A10256,Company 256,Basic,Monthly,Health,2.0,2023-03-13,$58,35
+A10370,Company 370,Pro,Monthly,Retail,4.0,2024-07-11,$316,31
+A10080,Company 80,Basic,Monthly,Professional services,3.0,2024-10-28,$87,31
+A11745,Company 1745,Pro,Monthly,Health,23.0,2023-09-26,"$1,817",90
+A10496,Company 496,Pro,month-to-month,Retail,5.0,2025-01-28,$395,59
+A11065,Company 1065,Pro,Annual,Construction,8.0,2025-02-26,$632,69
+A11980,Company 1980,Pro,Annual,Education,,2024-09-27,$395,65
+A11527,Company 1527,Pro,Annual,Construction,20.0,2022-02-01,"$1,580",69
+A10445,Company 445,Enterprise,Annual,Hospitality,33.0,2025-01-08,"$4,917",71
+A10539,Company 539,Basic,Annual,Health,2.0,2022-08-17,$58,77
+A10122,Company 122,Pro,Annual,Construction,24.0,2024-04-27,"$1,896",80
+A12366,Company 2366,Pro,Monthly,Construction,15.0,2023-07-24,"$1,185",81
+A11609,Company 1609,Pro,Annual,Construction,5.0,2024-09-25,$395,87
+A10798,Company 798,Basic,Monthly,Health,1.0,2023-09-29,$29,63
+A11380,Company 1380,Basic,Monthly,Hospitality,5.0,2025-03-09,$145,41
+A11293,Company 1293,basic ,Monthly,Hospitality,4.0,2023-11-09,$116,90
+A11971,Company 1971,Basic,Monthly,Health,2.0,2022-02-16,$58,75
+A12298,Company 2298,Basic,month-to-month,Hospitality,1.0,2022-06-27,$29,29
+A11092,Company 1092,Pro,Annual,Retail,14.0,2025-03-18,"$1,106",77
+A11263,Company 1263,PRO,Annual,Retail,16.0,2023-03-26,"$1,264",71
+A10432,Company 432,Basic,Monthly,Professional services,2.0,2024-11-21,$58,96
+A10061,Company 61,Pro,Annual,Construction,13.0,2023-01-05,"$1,027",28
+A11880,Company 1880,Pro,Monthly,Health,11.0,2025-06-13,$869,73
+A11297,Company 1297,Pro,Monthly,Hospitality,25.0,2023-03-22,"$1,975",66
+A20031,Former Co 31,Basic,Monthly,Health,3.0,2022-03-01,$87,67
+A10776,Company 776,Basic,Monthly,Retail,4.0,2022-07-25,$116,76
+A11157,Company 1157,Enterprise,Annual,Hospitality,43.0,2024-07-18,"$6,407",73
+A10143,Company 143,basic ,Monthly,Education,1.0,2022-10-20,$29,62
+A11707,Company 1707,Basic,Monthly,Health,2.0,2025-03-30,$58,66
+A11348,Company 1348,Basic,Annual,Hospitality,2.0,2022-11-10,$58,69
+A11102,Company 1102,Enterprise,Annual,Construction,103.0,2023-07-24,"$15,347",67
+A11136,Company 1136,PRO,Annual,Health,3.0,2022-03-16,$237,71
+A12040,Company 2040,Basic,Monthly,Education,5.0,2022-06-05,$145,25
+A10173,Company 173,Basic,Annual,Construction,1.0,2022-10-07,$29,65
+A10502,Company 502,Basic,Monthly,Retail,1.0,2024-04-16,$29,29
+A11827,Company 1827,Pro,Monthly,Construction,19.0,2025-08-03,"$1,501",73
+A11604,Company 1604,Basic,Monthly,Professional services,1.0,2026-02-14,$29,27
+A11435,Company 1435,Basic,month-to-month,Hospitality,2.0,2023-04-24,$58,70
+A12190,Company 2190,Basic,Monthly,Professional services,3.0,2025-09-08,$87,31
+A10335,Company 335,Basic,Annual,Construction,2.0,2025-03-11,$58,36
+A10787,Company 787,Pro,month-to-month,Hospitality,16.0,2024-03-08,"$1,264",79
+A10646,Company 646,Enterprise,Annual,Construction,28.0,2025-03-30,"$4,172",100
+A10540,Company 540,Enterprise,Annual,Professional services,119.0,2022-03-13,"$17,731",79
+A99903,test,Enterprise,Annual,Professional services,999.0,2023-01-01,$0,100
+A10831,Company 831,Pro,Annual,Retail,13.0,2022-04-30,"$1,027",65
+A11893,Company 1893,PRO,Monthly,Education,10.0,2026-01-14,$790,31
+A12138,Company 2138,Basic,Annual,Health,1.0,2023-06-23,$29,59
+A12326,Company 2326,Pro,Annual,Retail,13.0,2022-02-14,"$1,027",28
+A11436,Company 1436,Basic,Monthly,Professional services,5.0,2025-11-13,$145,78
+A12066,Company 2066,Basic,Monthly,Health,3.0,2023-11-05,$87,67
+A11572,Company 1572,Basic,Annual,Health,2.0,2024-02-16,$58,30
+A10006,Company 6,Basic,Annual,Professional services,1.0,2024-01-07,$29,48
+A11931,Company 1931,Basic,Monthly,Education,5.0,2025-03-30,$145,60
+A10977,Company 977,Basic,Annual,Health,5.0,2022-09-13,$145,64
+A10242,Company 242,Basic,Monthly,Health,2.0,2025-10-05,$58,36
+A11968,Company 1968,Basic,Monthly,Construction,5.0,2023-04-06,$145,29
+A10568,Company 568,Basic,Monthly,Professional services,3.0,2025-12-11,$87,81
+A11693,Company 1693,Pro,Annual,Education,,2022-04-08,"$1,580",64
+A12128,Company 2128,Basic,Monthly,Construction,5.0,2024-09-18,$145,65
+A11292,Company 1292,Pro,Monthly,Retail,22.0,2024-08-20,"$1,738",68
+A10391,Company 391,Enterprise,Annual,Professional services,125.0,2023-12-26,"$18,625",49
+A12221,Company 2221,Pro,Monthly,Construction,10.0,2022-10-13,$790,72
+A12381,Company 2381,Pro,Annual,Construction,11.0,2024-01-02,$869,59
+A11127,Company 1127,Pro,Annual,Professional services,16.0,2022-08-10,"$1,264",66
+A12198,Company 2198,PRO,Annual,Construction,7.0,2022-01-02,$553,76
+A10145,Company 145,Basic,month-to-month,Construction,1.0,2022-08-19,$29,18
+A10707,Company 707,Pro,Monthly,Professional services,16.0,2022-05-14,"$1,264",71
+A10891,Company 891,basic ,Monthly,Health,2.0,2023-01-02,$58,68
+A10288,Company 288,Basic,Monthly,Retail,5.0,2025-09-23,$145,66
+A10033,Company 33,Enterprise,Annual,Professional services,125.0,2023-09-02,"$18,625",74
+A11398,Company 1398,BASIC,Annual,Professional services,1.0,2025-04-07,$29,93
+A20090,Former Co 90,Pro,Monthly,Construction,15.0,2022-03-01,"$1,185",72
+A10559,Company 559,Pro,Monthly,Hospitality,22.0,2023-11-05,"$1,738",17
+A11196,Company 1196,Pro,Monthly,Construction,19.0,2024-08-20,"$1,501",72
+A10058,Company 58,Pro,Annual,Hospitality,25.0,2022-12-31,"$1,975",67
+A11833,Company 1833,Pro,Monthly,Health,23.0,2022-06-06,"$1,817",80
+A10220,Company 220,Pro,Monthly,Retail,12.0,2023-06-20,$948,59
+A11656,Company 1656,Basic,Annual,Education,4.0,2023-06-19,$116,60
+A12120,Company 2120,PRO,Annual,Health,12.0,2024-09-24,$948,70
+A10231,Company 231,Enterprise,Annual,Professional services,34.0,2026-03-02,"$5,066",22
+A11523,Company 1523,Enterprise,Annual,Education,91.0,2025-05-19,"$13,559",89
+A11291,Company 1291,Basic,Monthly,Health,1.0,2022-08-26,$29,34
+A10146,Company 146,Basic,Monthly,Professional services,5.0,2023-06-07,$145,76
+A11994,Company 1994,Basic,Monthly,Construction,5.0,2025-08-16,$145,78
+A10652,Company 652,Basic,Monthly,Construction,2.0,2025-05-21,$58,83
+A11438,Company 1438,Enterprise,Annual,Health,94.0,2024-07-15,"$14,006",65
+A11075,Company 1075,Pro,Monthly,Professional services,14.0,2026-02-12,"$1,106",68
+A10083,Company 83,Pro,Monthly,Retail,21.0,2025-09-09,"$1,659",69
+A10643,Company 643,Basic,month-to-month,Construction,3.0,2022-11-09,$87,70
+A12069,Company 2069,Basic,Monthly,Education,3.0,2024-07-09,$87,45
+A10243,Company 243,pro ,Monthly,Education,,2025-08-07,"$1,106",20
+A10957,Company 957,Pro,Annual,Hospitality,25.0,2025-01-29,"$1,975",74
+A20057,Former Co 57,Pro,Annual,Education,13.0,2022-03-01,"$1,027",63
+A11903,Company 1903,Basic,Monthly,Construction,2.0,2024-09-22,$58,35
+A10769,Company 769,Basic,month-to-month,Professional services,5.0,2024-08-19,$145,54
+A10284,Company 284,basic ,Monthly,Hospitality,1.0,2024-08-19,$29,77
+A10181,Company 181,Basic,Annual,Education,1.0,2024-08-27,$29,83
+A11850,Company 1850,Basic,Annual,Professional services,5.0,2026-01-08,$145,66
+A10008,Company 8,Pro,Monthly,Professional services,5.0,2024-04-06,$395,75
+A10575,Company 575,Enterprise,Annual,Health,106.0,2024-09-20,"$15,794",97
+A10268,Company 268,Pro,month-to-month,Health,16.0,2022-02-23,"$1,264",76
+A11929,Company 1929,Basic,Monthly,Hospitality,2.0,2024-06-19,$58,82
+A11528,Company 1528,Pro,Monthly,Hospitality,7.0,2022-06-25,$553,66
+A10454,Company 454,Basic,Monthly,Hospitality,1.0,2023-11-03,$29,81
+A12027,Company 2027,Pro,Annual,Education,3.0,2023-01-23,$237,72
+A11187,Company 1187,Basic,Monthly,Professional services,5.0,2023-03-05,$145,73
+A10840,Company 840,Basic,Monthly,Construction,3.0,2023-12-15,$87,42
+A11046,Company 1046,Basic,Monthly,Hospitality,3.0,2024-03-30,$87,64
+A10683,Company 683,Pro,Monthly,Education,19.0,2025-07-15,"$1,501",67
+A20105,Former Co 105,Basic,Annual,Professional services,1.0,2022-03-01,$29,48
+A11895,Company 1895,Pro,Monthly,Professional services,12.0,2022-06-03,$948,67
+A10826,Company 826,Pro,Annual,Health,23.0,2024-10-17,"$1,817",88
+A11248,Company 1248,Pro,Annual,Construction,11.0,2023-05-16,$869,70
+A11411,Company 1411,Basic,Annual,Construction,2.0,2025-04-25,$58,69
+A11891,Company 1891,Pro,Monthly,Professional services,14.0,2025-07-05,"$1,106",68
+A11528,Company 1528,Pro,Monthly,Hospitality,7.0,2022-06-25,$553,66
+A11426,Company 1426,Pro,Annual,Construction,10.0,2025-09-23,$790,63
+A11977,Company 1977,Pro,Monthly,Education,17.0,2022-02-03,"$1,343",66
+A12094,Company 2094,Basic,Annual,Hospitality,2.0,2025-06-01,$58,55
+A12359,Company 2359,Enterprise,Monthly,Health,128.0,2026-03-06,"$19,072",83
+A10736,Company 736,Pro,Monthly,Retail,10.0,2025-01-18,$790,88
+A10809,Company 809,Pro,month-to-month,Construction,18.0,2026-01-16,"$1,422",66
+A10464,Company 464,Pro,Annual,Hospitality,6.0,2025-03-11,$474,66
+A10914,Company 914,Pro,Monthly,Hospitality,18.0,2024-02-05,"$1,422",85
+A10260,Company 260,Enterprise,Annual,Retail,150.0,2025-11-07,"$22,350",97
+A10660,Company 660,Basic,Annual,Health,4.0,2025-11-18,$116,66
+A20016,Former Co 16,Pro,Annual,Hospitality,15.0,2022-03-01,"$1,185",71
+A12227,Company 2227,Pro,Annual,Health,25.0,2025-04-09,"$1,975",73
+A20014,Former Co 14,Basic,Monthly,Retail,4.0,2022-03-01,$116,80
+A12154,Company 2154,basic ,Monthly,Health,2.0,2026-01-31,$58,70
+A10993,Company 993,Basic,Monthly,Health,1.0,2022-06-27,$29,56
+A10382,Company 382,Enterprise,Monthly,Retail,109.0,2024-04-17,"$16,241",50
+A10460,Company 460,Basic,Monthly,Retail,5.0,2023-11-23,$145,34
+A12009,Company 2009,Enterprise,Monthly,Retail,85.0,2024-08-06,"$12,665",65
+A11874,Company 1874,Basic,Monthly,Hospitality,1.0,2023-08-12,$29,74
+A10749,Company 749,Basic,Monthly,Retail,1.0,2024-07-09,$29,34
+A12196,Company 2196,Enterprise,Monthly,Construction,113.0,2024-06-19,"$16,837",56
+A11208,Company 1208,Basic,Monthly,Hospitality,5.0,2024-03-25,$145,69
+A12077,Company 2077,Basic,Annual,Education,4.0,2023-10-17,$116,60
+A10499,Company 499,Pro,Annual,Construction,20.0,2025-02-08,"$1,580",70
+A10158,Company 158,pro ,Monthly,Hospitality,20.0,2025-11-01,"$1,580",79
+A11061,Company 1061,Basic,Monthly,Hospitality,1.0,2025-08-04,$29,77
+A10404,Company 404,Pro,Monthly,Hospitality,6.0,2024-06-16,$474,53
+A10429,Company 429,Basic,Monthly,Retail,1.0,2024-06-10,$29,40
+A10452,Company 452,Pro,Annual,Professional services,9.0,2024-02-23,$711,92
+A11329,Company 1329,Enterprise,Monthly,Hospitality,63.0,2025-02-04,"$9,387",64
+A20042,Former Co 42,Pro,Annual,Construction,24.0,2022-03-01,"$1,896",97
+A11904,Company 1904,Pro,Monthly,Education,25.0,2025-05-25,"$1,975",44
+A10156,Company 156,Enterprise,Annual,Hospitality,138.0,2024-11-23,"$20,562",93
+A10045,Company 45,Pro,Monthly,Retail,14.0,2024-08-14,"$1,106",82
+A11414,Company 1414,basic ,Annual,Professional services,5.0,2022-05-26,$145,64
+A10684,Company 684,Basic,Monthly,Education,3.0,2025-11-06,$87,37
+A12085,Company 2085,Basic,Monthly,Health,4.0,2025-05-27,$116,70
+A11770,Company 1770,Enterprise,Annual,Hospitality,50.0,2023-11-12,"$7,450",58
+A11156,Company 1156,Basic,Annual,Professional services,4.0,2022-11-27,$116,58
+A11782,Company 1782,Pro,Annual,Retail,22.0,2025-05-27,"$1,738",61
+A11951,Company 1951,PRO,Monthly,Education,13.0,2022-04-01,"$1,027",74
+A11748,Company 1748,Enterprise,Annual,Education,121.0,2024-10-26,"$18,029",46
+A11383,Company 1383,PRO,Annual,Construction,15.0,2025-04-04,"$1,185",63
+A11732,Company 1732,Pro,Annual,Construction,3.0,2024-08-23,$237,68
+A11166,Company 1166,Enterprise,Annual,Hospitality,96.0,2023-04-03,"$14,304",70
+A10365,Company 365,Pro,Monthly,Education,13.0,2024-07-07,"$1,027",52
+A10527,Company 527,Basic,Monthly,Education,1.0,2022-12-23,$29,64
+A11072,Company 1072,Enterprise,Annual,Retail,129.0,2022-12-21,"$19,221",63
+A11649,Company 1649,Pro,Monthly,Professional services,6.0,2026-02-27,$474,66
+A12167,Company 2167,Basic,Monthly,Retail,2.0,2024-03-16,$58,57
+A10481,Company 481,Basic,Monthly,Hospitality,2.0,2023-01-01,$58,59
+A12207,Company 2207,BASIC,Monthly,Education,5.0,2022-09-02,$145,71
+A11630,Company 1630,Basic,Monthly,Retail,4.0,2024-04-10,$116,34
+A11512,Company 1512,Pro,Annual,Professional services,14.0,2025-02-15,"$1,106",68
+A10563,Company 563,Basic,Monthly,Professional services,1.0,2025-06-20,$29,72
+A11722,Company 1722,Enterprise,Annual,Construction,27.0,2022-09-02,"$4,023",38
+A10984,Company 984,Pro,Monthly,Professional services,20.0,2023-10-19,"$1,580",69
+A10466,Company 466,Pro,Annual,Construction,17.0,2024-06-19,"$1,343",70
+A12034,Company 2034,Pro,Monthly,Construction,16.0,2025-04-30,"$1,264",61
+A10448,Company 448,Basic,Monthly,Retail,5.0,2025-01-20,$145,47
+A11139,Company 1139,Pro,Monthly,Professional services,12.0,2024-11-05,$948,79
+A10651,Company 651,PRO,Annual,Health,11.0,2026-01-14,$869,65
+A10161,Company 161,Pro,Monthly,Education,12.0,2023-09-20,$948,80
+A11467,Company 1467,Pro,Annual,Construction,8.0,2024-06-24,$632,63
+A10505,Company 505,Pro,Annual,Construction,5.0,2024-06-01,$395,59
+A11571,Company 1571,Basic,month-to-month,Construction,1.0,2023-07-07,$29,88
+A11719,Company 1719,Basic,Monthly,Hospitality,4.0,2026-01-14,$116,73
+A10729,Company 729,Pro,Annual,Education,23.0,2025-11-12,"$1,817",71
+A10176,Company 176,Basic,Monthly,Professional services,,2025-02-12,$87,41
+A10608,Company 608,Basic,Monthly,Hospitality,5.0,2024-11-15,$145,93
+A12210,Company 2210,Enterprise,Annual,Professional services,112.0,2023-07-26,"$16,688",65
+A11638,Company 1638,Pro,Annual,Retail,15.0,2022-05-14,"$1,185",80
+A11581,Company 1581,Basic,Monthly,Professional services,4.0,2025-05-24,$116,74
+A11131,Company 1131,Basic,Annual,Health,4.0,2025-04-15,$116,68
+A11514,Company 1514,Pro,Annual,Construction,24.0,2024-07-29,"$1,896",83
+A11975,Company 1975,Basic,Monthly,Construction,2.0,2026-01-27,$58,34
+A11730,Company 1730,Pro,Annual,Professional services,3.0,2025-08-18,$237,70
+A10039,Company 39,Basic,Monthly,Health,5.0,2024-05-24,$145,80
+A12325,Company 2325,Pro,Annual,Hospitality,24.0,2022-01-28,"$1,896",85
+A11364,Company 1364,Basic,Monthly,Retail,4.0,2024-04-27,$116,63
+A11441,Company 1441,Enterprise,Annual,Education,62.0,2024-04-23,"$9,238",63
+A10731,Company 731,Pro,Monthly,Education,11.0,2024-03-22,$869,80
+A10753,Company 753,Basic,Monthly,Health,5.0,2022-12-21,$145,27
+A10401,Company 401,Basic,Monthly,Health,3.0,2023-08-24,$87,50
+A11294,Company 1294,Pro,month-to-month,Health,9.0,2022-02-05,$711,90
+A10108,Company 108,Basic,Monthly,Professional services,,2022-02-15,$87,91
+A11261,Company 1261,Pro,Monthly,Retail,17.0,2024-01-27,"$1,343",80
+A11852,Company 1852,basic ,Monthly,Health,4.0,2023-12-16,$116,72
+A10387,Company 387,Pro,Monthly,Health,5.0,2022-07-06,$395,68
+A11080,Company 1080,Pro,Annual,Health,9.0,2025-01-07,$711,69
+A12051,Company 2051,Basic,Monthly,Hospitality,4.0,2026-02-06,$116,90
+A11642,Company 1642,Basic,Annual,Health,3.0,2025-12-16,$87,93
+A11317,Company 1317,Basic,Monthly,Retail,3.0,2023-11-21,$87,51
+A10376,Company 376,Basic,Monthly,Hospitality,2.0,2024-08-22,$58,77
+A12194,Company 2194,Enterprise,Annual,Professional services,44.0,2025-02-10,"$6,556",71
+A10313,Company 313,Enterprise,Annual,Education,108.0,2025-04-30,"$16,092",85
+A10248,Company 248,Basic,Monthly,Hospitality,2.0,2023-07-25,$58,86
+A11252,Company 1252,Basic,Annual,Professional services,1.0,2022-10-07,$29,71
+A12228,Company 2228,Pro,Annual,Construction,13.0,2024-06-25,"$1,027",84
+A10239,Company 239,Pro,Monthly,Retail,20.0,2022-12-06,"$1,580",81
+A11448,Company 1448,Pro,Annual,Professional services,11.0,2025-05-10,$869,62
+A20117,Former Co 117,Pro,Monthly,Health,9.0,2022-03-01,$711,82
+A10730,Company 730,Enterprise,Monthly,Construction,24.0,2025-01-26,"$3,576",80
+A11215,Company 1215,Pro,Annual,Construction,7.0,2024-10-23,$553,72
+A10455,Company 455,Pro,Annual,Education,10.0,2023-03-11,$790,82
+A12119,Company 2119,Pro,Annual,Retail,15.0,2022-04-06,"$1,185",66
+A10571,Company 571,Pro,Annual,Professional services,23.0,2023-02-07,"$1,817",77
+A11781,Company 1781,Pro,Annual,Professional services,4.0,2022-01-08,$316,53
+A11551,Company 1551,Pro,Annual,Health,15.0,2022-07-04,"$1,185",67
+A11296,Company 1296,Pro,Annual,Health,8.0,2025-02-13,$632,68
+A12139,Company 2139,Pro,month-to-month,Hospitality,17.0,2024-09-25,"$1,343",90
+A11752,Company 1752,BASIC,Annual,Retail,3.0,2022-12-04,$87,82
+A11885,Company 1885,Enterprise,Monthly,Education,52.0,2025-06-23,"$7,748",77
+A10829,Company 829,Basic,Monthly,Health,1.0,2022-04-25,$29,73
+A12260,Company 2260,Basic,Monthly,Construction,4.0,2025-10-29,$116,78
+A12229,Company 2229,Basic,Monthly,Retail,2.0,2024-08-28,$58,63
+A10114,Company 114,Basic,Monthly,Hospitality,4.0,2022-04-18,$116,42
+A12059,Company 2059,Enterprise,Annual,Construction,143.0,2024-10-04,"$21,307",74
+A11287,Company 1287,PRO,Annual,Hospitality,6.0,2022-08-18,$474,65
+A11088,Company 1088,Basic,Monthly,Retail,2.0,2026-01-05,$58,18
+A20020,Former Co 20,Pro,Annual,Hospitality,16.0,2022-03-01,"$1,264",81
+A10996,Company 996,Basic,Monthly,Professional services,2.0,2024-08-13,$58,26
+A12299,Company 2299,enterprise ,Annual,Health,80.0,2023-12-06,"$11,920",66
+A11594,Company 1594,Basic,Monthly,Health,4.0,2024-02-25,$116,41
+A12387,Company 2387,Basic,month-to-month,Hospitality,1.0,2025-08-07,$29,70
+A10169,Company 169,Pro,Annual,Retail,14.0,2024-06-03,"$1,106",74
+A10748,Company 748,Basic,Annual,Hospitality,3.0,2022-06-17,$87,71
+A11873,Company 1873,enterprise ,Monthly,Retail,84.0,2024-06-07,"$12,516",84
+A12385,Company 2385,Basic,Annual,Hospitality,5.0,2024-08-24,$145,70
+A11006,Company 1006,Pro,Monthly,Professional services,17.0,2023-01-31,"$1,343",85
+A10522,Company 522,Basic,Monthly,Education,4.0,2024-08-02,$116,35
+A10292,Company 292,BASIC,Annual,Education,4.0,2025-08-13,$116,79
+A11026,Company 1026,Basic,Annual,Retail,3.0,2022-07-13,$87,71
+A11828,Company 1828,Enterprise,Annual,Education,110.0,2025-05-26,"$16,390",70
+A11842,Company 1842,Basic,month-to-month,Retail,2.0,2025-05-19,$58,77
+A10712,Company 712,Basic,Annual,Education,2.0,2022-06-19,$58,76
+A10332,Company 332,Basic,Monthly,Construction,4.0,2023-09-05,$116,83
+A11836,Company 1836,pro ,Monthly,Construction,,2023-03-01,"$1,027",45
+A10336,Company 336,basic ,Monthly,Health,5.0,2023-02-08,$145,79
+A11176,Company 1176,Basic,month-to-month,Education,1.0,2022-10-12,$29,59
+A10570,Company 570,Pro,Monthly,Education,18.0,2023-08-26,"$1,422",77
+A10803,Company 803,Basic,Monthly,Health,1.0,2026-01-10,$29,67
+A10043,Company 43,Pro,Annual,Construction,21.0,2025-07-12,"$1,659",77
+A11917,Company 1917,Enterprise,Annual,Hospitality,86.0,2023-01-01,"$12,814",73
+A10524,Company 524,Pro,Monthly,Education,18.0,2025-04-22,"$1,422",64
+A10658,Company 658,Enterprise,Annual,Health,136.0,2022-12-27,"$20,264",70
+A11190,Company 1190,Pro,Monthly,Health,10.0,2025-02-28,$790,79
+A10015,Company 15,Enterprise,Annual,Education,66.0,2024-10-19,"$9,834",84
+A10721,Company 721,Basic,Monthly,Retail,1.0,2024-10-29,$29,77
+A11755,Company 1755,Basic,Monthly,Education,3.0,2026-01-30,$87,43
+A11569,Company 1569,Basic,Monthly,Construction,1.0,2022-10-04,$29,56
+A10745,Company 745,Pro,Annual,Education,20.0,2025-05-19,"$1,580",90
+A11419,Company 1419,Basic,Annual,Retail,3.0,2024-05-25,$87,64
+A10470,Company 470,BASIC,Monthly,Health,4.0,2023-09-28,$116,67
+A11678,Company 1678,PRO,Monthly,Construction,24.0,2022-01-09,"$1,896",67
+A10337,Company 337,Basic,Monthly,Construction,2.0,2025-09-08,$58,95
+A10566,Company 566,Basic,Monthly,Retail,4.0,2022-09-15,$116,54
+A11322,Company 1322,Basic,Annual,Retail,5.0,2024-02-29,$145,81
+A11427,Company 1427,Basic,Monthly,Professional services,1.0,2023-02-20,$29,74
+A11342,Company 1342,Enterprise,Annual,Hospitality,125.0,2024-12-14,"$18,625",75
+A11830,Company 1830,Enterprise,Annual,Construction,70.0,2025-04-26,"$10,430",56
+A12010,Company 2010,Pro,Monthly,Professional services,4.0,2024-03-24,$316,70
+A11724,Company 1724,Enterprise,Annual,Hospitality,34.0,2022-08-04,"$5,066",64
+A10217,Company 217,Basic,Monthly,Retail,4.0,2024-09-23,$116,73
+A10625,Company 625,Pro,Annual,Professional services,5.0,2022-02-24,$395,46
+A10052,Company 52,Pro,Monthly,Education,16.0,2026-01-17,"$1,264",42
+A11992,Company 1992,BASIC,Monthly,Hospitality,4.0,2025-11-29,$116,28
+A20078,Former Co 78,PRO,month-to-month,Construction,20.0,2022-03-01,"$1,580",67
+A10195,Company 195,Pro,Monthly,Hospitality,13.0,2025-02-15,"$1,027",79
+A12044,Company 2044,Enterprise,Annual,Retail,114.0,2024-10-10,"$16,986",85
+A12246,Company 2246,Basic,Monthly,Education,2.0,2022-03-29,$58,67
+A12345,Company 2345,Basic,Monthly,Construction,2.0,2022-03-16,$58,80
+A10644,Company 644,Basic,Annual,Professional services,4.0,2025-02-14,$116,80
+A10065,Company 65,Basic,Annual,Professional services,5.0,2023-03-14,$145,54
+A12262,Company 2262,Pro,Annual,Construction,13.0,2023-07-04,"$1,027",70
+A11725,Company 1725,Pro,Annual,Health,13.0,2022-03-07,"$1,027",77
+A11445,Company 1445,Basic,Annual,Retail,4.0,2025-09-02,$116,71
+A10423,Company 423,Basic,Annual,Retail,5.0,2025-05-28,$145,85
+A10398,Company 398,Pro,Monthly,Health,22.0,2022-04-25,"$1,738",64
+A10783,Company 783,Pro,Annual,Retail,8.0,2025-02-03,$632,64
+A12126,Company 2126,Pro,Monthly,Hospitality,7.0,2023-08-13,$553,41
+A10283,Company 283,Basic,Monthly,Health,3.0,2025-01-13,$87,52
+A12006,Company 2006,pro ,Monthly,Education,15.0,2025-02-17,"$1,185",76
+A11632,Company 1632,Enterprise,Monthly,Retail,47.0,2023-05-01,"$7,003",70
+A11855,Company 1855,Basic,Monthly,Retail,3.0,2024-11-19,$87,68
+A11658,Company 1658,Basic,Annual,Hospitality,5.0,2023-05-11,$145,58
+A10972,Company 972,Pro,Annual,Education,13.0,2026-03-18,"$1,027",57
+A12208,Company 2208,Basic,month-to-month,Health,5.0,2023-05-14,$145,73
+A11959,Company 1959,Pro,Monthly,Health,6.0,2022-10-23,$474,70
+A10038,Company 38,Pro,Monthly,Education,25.0,2024-10-09,"$1,975",53
+A11877,Company 1877,Pro,Monthly,Professional services,24.0,2024-02-12,"$1,896",55
+A11860,Company 1860,Pro,Monthly,Health,13.0,2024-06-19,"$1,027",26
+A10127,Company 127,Basic,Annual,Hospitality,2.0,2024-08-11,$58,78
+A10306,Company 306,Enterprise,Monthly,Hospitality,133.0,2022-11-29,"$19,817",54
+A11062,Company 1062,Basic,Annual,Hospitality,3.0,2025-08-18,$87,42
+A11574,Company 1574,Pro,Annual,Construction,20.0,2023-05-02,"$1,580",70
+A11104,Company 1104,Basic,Annual,Professional services,2.0,2025-08-28,$58,82
+A10738,Company 738,Pro,Annual,Professional services,20.0,2024-05-17,"$1,580",66
+A12168,Company 2168,PRO,Monthly,Construction,14.0,2023-01-03,"$1,106",81
+A11130,Company 1130,Pro,Annual,Professional services,8.0,2022-11-14,$632,60
+A12125,Company 2125,Pro,Monthly,Construction,10.0,2025-07-11,$790,64
+A10688,Company 688,Basic,Monthly,Construction,,2022-06-11,$145,60
+A10117,Company 117,Enterprise,Annual,Hospitality,50.0,2025-03-05,"$7,450",75
+A10768,Company 768,Pro,Annual,Professional services,6.0,2024-07-12,$474,67
+A11743,Company 1743,Basic,Monthly,Construction,1.0,2023-01-11,$29,58
+A10953,Company 953,Pro,Monthly,Retail,3.0,2022-03-17,$237,52
+A12398,Company 2398,Basic,Monthly,Construction,,2024-11-26,$87,32
+A11167,Company 1167,basic ,month-to-month,Hospitality,1.0,2024-04-04,$29,81
+A12395,Company 2395,Pro,Annual,Education,16.0,2025-01-03,"$1,264",40
+A11953,Company 1953,Pro,Annual,Hospitality,15.0,2025-05-05,"$1,185",81
+A11268,Company 1268,Pro,Annual,Health,5.0,2022-04-25,$395,70
+A10226,Company 226,PRO,Monthly,Hospitality,21.0,2023-09-12,"$1,659",80
+A11165,Company 1165,Pro,Monthly,Hospitality,24.0,2023-12-09,"$1,896",68
+A10794,Company 794,Pro,Monthly,Professional services,3.0,2022-12-29,$237,56
+A10958,Company 958,Pro,Annual,Health,18.0,2024-03-22,"$1,422",48
+A10552,Company 552,Pro,Annual,Professional services,11.0,2025-08-20,$869,89
+A11236,Company 1236,Basic,Monthly,Education,1.0,2022-05-14,$29,62
+A10828,Company 828,Pro,Monthly,Professional services,4.0,2026-02-12,$316,70
+A11935,Company 1935,Basic,Annual,Professional services,5.0,2023-08-09,$145,70
+A10197,Company 197,Basic,Annual,Health,1.0,2025-02-18,$29,72
+A11716,Company 1716,Basic,Monthly,Retail,4.0,2022-11-04,$116,79
+A12032,Company 2032,Basic,Annual,Health,2.0,2024-03-29,$58,44
+A12089,Company 2089,Pro,Annual,Retail,15.0,2025-02-05,"$1,185",79
+A10473,Company 473,basic ,Annual,Construction,1.0,2026-03-10,$29,26
+A12157,Company 2157,PRO,Monthly,Construction,17.0,2024-06-16,"$1,343",88
+A10491,Company 491,Pro,Annual,Professional services,23.0,2026-03-07,"$1,817",73
+A10580,Company 580,Basic,Annual,Retail,5.0,2024-10-02,$145,76
+A11453,Company 1453,Pro,Annual,Hospitality,20.0,2023-04-21,"$1,580",71
+A11142,Company 1142,Basic,Monthly,Health,4.0,2022-01-15,$116,72
+A10119,Company 119,Pro,Monthly,Retail,11.0,2024-03-31,$869,69
+A12013,Company 2013,Basic,month-to-month,Professional services,1.0,2026-03-01,$29,72
+A10581,Company 581,ENTERPRISE,Annual,Health,21.0,2025-02-04,"$3,129",72
+A11624,Company 1624,Pro,Annual,Education,9.0,2026-01-07,$711,84
+A11780,Company 1780,Pro,Annual,Professional services,13.0,2024-08-15,"$1,027",64
+A11079,Company 1079,Pro,Monthly,Hospitality,,2025-03-02,$474,65
+A10733,Company 733,Pro,Monthly,Hospitality,5.0,2025-12-28,$395,78
+A11353,Company 1353,ENTERPRISE,Annual,Professional services,48.0,2023-06-06,"$7,152",48
+A10275,Company 275,Pro,Monthly,Health,9.0,2022-04-20,$711,82
+A12250,Company 2250,Pro,Monthly,Construction,3.0,2022-03-15,$237,64
+A12000,Company 2000,BASIC,Monthly,Health,4.0,2023-04-24,$116,81
+A11703,Company 1703,Basic,Monthly,Hospitality,2.0,2024-01-13,$58,75
+A10386,Company 386,Pro,Monthly,Health,20.0,2022-06-16,"$1,580",31
+A11837,Company 1837,Basic,Annual,Hospitality,4.0,2022-10-30,$116,85
+A12353,Company 2353,Basic,Annual,Professional services,5.0,2023-11-28,$145,76
+A11409,Company 1409,Basic,Monthly,Education,,2022-04-15,$87,78
+A11257,Company 1257,Enterprise,Annual,Professional services,87.0,2022-10-10,"$12,963",64
+A10804,Company 804,Pro,Annual,Education,18.0,2026-02-27,"$1,422",81
+A10492,Company 492,Basic,Annual,Retail,1.0,2022-03-02,$29,71
+A11108,Company 1108,Enterprise,Monthly,Education,40.0,2023-08-17,"$5,960",72
+A10696,Company 696,Basic,Monthly,Hospitality,5.0,2025-08-02,$145,99
+A11756,Company 1756,PRO,Annual,Construction,25.0,2022-03-26,"$1,975",69
+A11834,Company 1834,Basic,Monthly,Education,2.0,2022-01-20,$58,37
+A10165,Company 165,Pro,Annual,Education,21.0,2024-02-19,"$1,659",70
+A10467,Company 467,Basic,Monthly,Education,,2025-01-27,$116,77
+A12252,Company 2252,Basic,month-to-month,Health,2.0,2023-01-10,$58,75
+A11242,Company 1242,Basic,Annual,Hospitality,5.0,2022-11-01,$145,58
+A12309,Company 2309,Pro,Annual,Professional services,23.0,2023-08-22,"$1,817",56
+A11008,Company 1008,Enterprise,Annual,Construction,,2024-03-16,"$19,072",70
+A12147,Company 2147,Basic,Monthly,Hospitality,3.0,2024-10-18,$87,84
+A10246,Company 246,Pro,Annual,Construction,13.0,2024-03-03,"$1,027",75
+A11549,Company 1549,Pro,Annual,Professional services,18.0,2022-07-13,"$1,422",86
+A20080,Former Co 80,Pro,Annual,Construction,24.0,2022-03-01,"$1,896",74
+A10154,Company 154,Pro,Annual,Health,7.0,2022-10-30,$553,67
+A12159,Company 2159,Pro,Monthly,Construction,22.0,2022-01-20,"$1,738",82
+A10591,Company 591,BASIC,Monthly,Construction,1.0,2024-10-13,$29,69
+A10547,Company 547,Basic,Monthly,Retail,5.0,2022-10-26,$145,70
+A11613,Company 1613,Pro,Annual,Retail,11.0,2025-04-01,$869,47
+A10929,Company 929,Enterprise,Annual,Professional services,61.0,2024-11-12,"$9,089",73
+A11098,Company 1098,Basic,Annual,Health,4.0,2024-08-16,$116,67
+A11739,Company 1739,Pro,month-to-month,Retail,20.0,2022-06-08,"$1,580",76
+A10003,Company 3,Pro,Annual,Retail,14.0,2022-03-28,"$1,106",85
+A12078,Company 2078,Pro,Annual,Hospitality,18.0,2026-02-26,"$1,422",52
+A11940,Company 1940,Basic,month-to-month,Professional services,2.0,2022-10-25,$58,28
+A10027,Company 27,Pro,Monthly,Education,13.0,2024-03-30,"$1,027",63
+A10066,Company 66,Pro,month-to-month,Health,16.0,2025-05-27,"$1,264",52
+A10118,Company 118,Pro,Annual,Construction,4.0,2022-03-13,$316,71
+A11757,Company 1757,Basic,Annual,Health,3.0,2023-08-17,$87,81
+A10002,Company 2,Pro,Annual,Education,8.0,2023-12-18,$632,78
+A11590,Company 1590,Basic,Monthly,Construction,4.0,2023-06-07,$116,76
+A11090,Company 1090,ENTERPRISE,Annual,Education,39.0,2024-02-07,"$5,811",20
+A11901,Company 1901,Pro,Monthly,Construction,3.0,2022-12-07,$237,67
+A12205,Company 2205,Basic,Annual,Hospitality,5.0,2025-07-14,$145,84
+A20000,Former Co 0,Basic,Annual,Hospitality,2.0,2022-03-01,$58,69
+A20081,Former Co 81,Pro,Monthly,Retail,5.0,2022-03-01,$395,66
+A10411,Company 411,Enterprise,Annual,Construction,59.0,2022-05-27,"$8,791",79
+A10549,Company 549,Pro,Monthly,Health,15.0,2025-10-15,"$1,185",72
+A11599,Company 1599,Basic,Monthly,Health,4.0,2025-04-17,$116,33
+A20001,Former Co 1,basic ,month-to-month,Construction,2.0,2022-03-01,$58,31
+A10834,Company 834,Pro,Annual,Hospitality,21.0,2022-09-21,"$1,659",69
+A10517,Company 517,Basic,Monthly,Education,4.0,2023-06-29,$116,51
+A11792,Company 1792,Pro,Annual,Hospitality,3.0,2022-10-28,$237,84
+A10369,Company 369,Pro,Monthly,Construction,17.0,2025-10-24,"$1,343",70
+A10837,Company 837,Enterprise,Annual,Retail,68.0,2022-01-31,"$10,132",73
+A10249,Company 249,Pro,Monthly,Health,,2025-01-31,"$1,659",69
+A10385,Company 385,Basic,Monthly,Hospitality,4.0,2022-12-28,$116,27
+A11290,Company 1290,Pro,Annual,Retail,19.0,2023-07-12,"$1,501",70
+A11177,Company 1177,PRO,Annual,Education,13.0,2025-03-20,"$1,027",57
+A10532,Company 532,Enterprise,Annual,Education,107.0,2023-01-20,"$15,943",70
+A20036,Former Co 36,Basic,Monthly,Hospitality,5.0,2022-03-01,$145,81
+A12003,Company 2003,Pro,Annual,Retail,24.0,2023-09-13,"$1,896",72
+A10271,Company 271,PRO,Annual,Construction,8.0,2025-07-21,$632,60
+A10343,Company 343,Basic,Monthly,Professional services,1.0,2022-09-12,$29,67
+A10277,Company 277,Pro,Annual,Professional services,3.0,2024-04-03,$237,58
+A10465,Company 465,Pro,Monthly,Education,21.0,2024-04-08,"$1,659",70
+A11253,Company 1253,Enterprise,Annual,Hospitality,147.0,2022-03-14,"$21,903",75
+A10305,Company 305,Pro,Annual,Hospitality,14.0,2024-01-14,"$1,106",79
+A10573,Company 573,Pro,Monthly,Retail,18.0,2022-10-07,"$1,422",78
+A10279,Company 279,Enterprise,Annual,Hospitality,127.0,2025-01-03,"$18,923",65
+A10734,Company 734,Basic,Annual,Construction,3.0,2024-06-26,$87,68
+A12376,Company 2376,Basic,Annual,Education,2.0,2023-05-03,$58,76
+A10367,Company 367,Pro,Monthly,Hospitality,16.0,2026-02-13,"$1,264",75
+A11916,Company 1916,Enterprise,Annual,Construction,45.0,2022-05-24,"$6,705",70
+A10759,Company 759,Enterprise,Annual,Retail,133.0,2026-01-01,"$19,817",65
+A12307,Company 2307,Enterprise,Annual,Health,73.0,2023-12-10,"$10,877",65
+A10757,Company 757,Basic,Annual,Retail,2.0,2024-12-09,$58,59
+A10086,Company 86,Basic,month-to-month,Construction,2.0,2024-02-02,$58,61
+A10835,Company 835,Pro,Monthly,Education,15.0,2023-09-14,"$1,185",79
+A10786,Company 786,Basic,Monthly,Construction,1.0,2023-04-15,$29,78
+A10085,Company 85,Pro,Monthly,Professional services,19.0,2025-01-03,"$1,501",57
+A10844,Company 844,Basic,Monthly,Education,3.0,2023-04-17,$87,78
+A12016,Company 2016,Basic,Annual,Retail,,2023-06-25,$29,80
+A11606,Company 1606,Basic,Monthly,Hospitality,3.0,2022-04-12,$87,56
+A11488,Company 1488,Enterprise,Annual,Health,99.0,2025-03-09,"$14,751",68
+A20037,Former Co 37,BASIC,Monthly,Professional services,1.0,2022-03-01,$29,79
+A10116,Company 116,Pro,Monthly,Professional services,20.0,2026-01-30,"$1,580",73
+A11767,Company 1767,Pro,Annual,Health,14.0,2022-12-02,"$1,106",71
+A10034,Company 34,Basic,Monthly,Construction,2.0,2024-10-14,$58,43
+A10352,Company 352,Basic,Monthly,Hospitality,,2023-07-24,$145,40
+A12286,Company 2286,Enterprise,Annual,Professional services,47.0,2025-10-25,"$7,003",19
+A11395,Company 1395,Pro,Monthly,Education,22.0,2023-03-27,"$1,738",81
+A11050,Company 1050,Pro,Monthly,Retail,6.0,2024-10-12,$474,91
+A11962,Company 1962,Pro,Annual,Health,19.0,2022-06-19,"$1,501",64
+A99902,Internal - Sales demo,Enterprise,Annual,Professional services,999.0,2023-01-01,$0,100
+A12063,Company 2063,Enterprise,Annual,Professional services,122.0,2025-02-13,"$18,178",60
+A10007,Company 7,Basic,Monthly,Hospitality,5.0,2025-02-22,$145,63
+A12100,Company 2100,Basic,Monthly,Health,3.0,2022-07-11,$87,44
+A12378,Company 2378,basic ,Monthly,Retail,1.0,2022-10-25,$29,41
+A11981,Company 1981,Basic,Monthly,Education,5.0,2022-07-04,$145,34
+A11496,Company 1496,Basic,Monthly,Hospitality,4.0,2025-01-02,$116,68
+A10484,Company 484,pro ,month-to-month,Health,22.0,2025-04-30,"$1,738",35
+A11118,Company 1118,Pro,Monthly,Construction,8.0,2023-04-17,$632,79
+A11207,Company 1207,PRO,Annual,Hospitality,14.0,2024-02-01,"$1,106",69
+A10171,Company 171,Pro,Monthly,Professional services,8.0,2024-05-22,$632,70
+A10511,Company 511,Enterprise,Annual,Health,90.0,2022-10-10,"$13,410",75
+A12117,Company 2117,Basic,Monthly,Health,4.0,2022-11-17,$116,61
+A12338,Company 2338,Basic,Annual,Professional services,5.0,2023-06-10,$145,83
+A12313,Company 2313,basic ,Monthly,Professional services,5.0,2022-09-18,$145,70
+A10235,Company 235,Pro,Monthly,Hospitality,19.0,2022-06-08,"$1,501",73
+A12311,Company 2311,pro ,Monthly,Health,12.0,2023-10-04,$948,35
+A11718,Company 1718,Pro,Annual,Health,18.0,2024-05-11,"$1,422",68
+A12165,Company 2165,Basic,Annual,Health,2.0,2025-06-01,$58,96
+A10949,Company 949,Basic,Monthly,Hospitality,4.0,2022-04-29,$116,58
+A10836,Company 836,Pro,Annual,Education,23.0,2025-07-23,"$1,817",66
+A10961,Company 961,Basic,Monthly,Health,2.0,2023-06-23,$58,53
+A11277,Company 1277,Pro,month-to-month,Retail,12.0,2026-01-06,$948,36
+A11477,Company 1477,Basic,Monthly,Health,3.0,2022-04-25,$87,30
+A10538,Company 538,Basic,Annual,Health,4.0,2022-07-15,$116,69
+A11056,Company 1056,pro ,Annual,Health,21.0,2026-02-17,"$1,659",60
+A11540,Company 1540,Enterprise,Monthly,Education,66.0,2022-12-02,"$9,834",79
+A12088,Company 2088,Basic,Monthly,Professional services,2.0,2022-02-20,$58,79
+A12304,Company 2304,Basic,Monthly,Hospitality,4.0,2023-02-05,$116,54
+A10763,Company 763,pro ,Monthly,Construction,21.0,2024-07-20,"$1,659",52
+A11524,Company 1524,Basic,Annual,Professional services,5.0,2025-03-03,$145,72
+A10871,Company 871,Basic,Monthly,Hospitality,3.0,2024-12-31,$87,60
+A11591,Company 1591,Pro,Annual,Hospitality,6.0,2023-07-24,$474,71
+A11563,Company 1563,Enterprise,Annual,Health,69.0,2022-08-22,"$10,281",72
+A10975,Company 975,Pro,Monthly,Professional services,9.0,2022-11-13,$711,60
+A10888,Company 888,Basic,Monthly,Construction,2.0,2026-02-13,$58,79
+A12218,Company 2218,Basic,Monthly,Education,4.0,2023-01-10,$116,80
+A11635,Company 1635,Pro,Annual,Professional services,23.0,2022-07-23,"$1,817",83
+A20067,Former Co 67,PRO,Annual,Hospitality,13.0,2022-03-01,"$1,027",66
+A10632,Company 632,Pro,Annual,Construction,24.0,2025-07-11,"$1,896",74
+A11772,Company 1772,Pro,Annual,Retail,7.0,2023-09-25,$553,51
+A11221,Company 1221,Enterprise,Annual,Hospitality,37.0,2026-01-07,"$5,513",82
+A10885,Company 885,Basic,Annual,Retail,1.0,2023-09-05,$29,70
+A10141,Company 141,Pro,Monthly,Health,19.0,2025-01-15,"$1,501",63
+A10815,Company 815,Pro,Monthly,Retail,13.0,2022-07-05,"$1,027",82
+A10081,Company 81,Basic,Monthly,Hospitality,4.0,2024-10-20,$116,91
+A10155,Company 155,Enterprise,Monthly,Health,99.0,2022-12-06,"$14,751",73
+A11040,Company 1040,Pro,Monthly,Health,20.0,2023-10-24,"$1,580",23
+A12121,Company 2121,Enterprise,Monthly,Health,36.0,2023-12-05,"$5,364",60
+A11923,Company 1923,Pro,month-to-month,Hospitality,,2025-09-05,$948,76
+A12364,Company 2364,Basic,Monthly,Health,3.0,2022-01-29,$87,71
+A11939,Company 1939,Basic,Monthly,Professional services,4.0,2023-06-17,$116,74
+A11265,Company 1265,Basic,Annual,Construction,5.0,2024-03-01,$145,85
+A10183,Company 183,Pro,Annual,Professional services,7.0,2023-03-13,$553,64
+A10610,Company 610,Pro,Monthly,Education,4.0,2025-10-24,$316,85
+A10617,Company 617,Basic,Monthly,Retail,4.0,2022-12-16,$116,68
+A10880,Company 880,PRO,Monthly,Retail,23.0,2025-01-18,"$1,817",91
+A12226,Company 2226,Basic,Annual,Health,3.0,2024-02-17,$87,44
+A10318,Company 318,Basic,Monthly,Health,4.0,2023-12-18,$116,77
+A11200,Company 1200,Basic,Monthly,Construction,2.0,2022-03-12,$58,70
+A10160,Company 160,Basic,Annual,Education,3.0,2022-11-02,$87,75
+A10361,Company 361,Enterprise,Monthly,Professional services,48.0,2026-01-17,"$7,152",62
+A20074,Former Co 74,Pro,Annual,Construction,9.0,2022-03-01,$711,89
+A10094,Company 94,Pro,Monthly,Education,15.0,2022-11-06,"$1,185",74
+A12283,Company 2283,Pro,Monthly,Retail,19.0,2025-06-13,"$1,501",78
+A20084,Former Co 84,Basic,Annual,Health,4.0,2022-03-01,$116,78
+A10333,Company 333,Pro,Annual,Hospitality,16.0,2023-12-10,"$1,264",76
+A12200,Company 2200,BASIC,Monthly,Retail,3.0,2026-01-05,$87,53
+A10458,Company 458,Pro,Annual,Health,11.0,2024-02-17,$869,78
+A12279,Company 2279,Basic,Monthly,Retail,1.0,2024-04-14,$29,60
+A12133,Company 2133,Basic,Monthly,Hospitality,5.0,2024-04-11,$145,64
+A12105,Company 2105,BASIC,Annual,Construction,1.0,2025-08-01,$29,67
+A10508,Company 508,Basic,Monthly,Hospitality,1.0,2022-04-23,$29,74
+A11209,Company 1209,Pro,Annual,Professional services,7.0,2025-04-15,$553,72
+A10447,Company 447,Basic,Monthly,Education,3.0,2022-09-07,$87,62
+A10446,Company 446,Enterprise,Annual,Education,113.0,2024-01-31,"$16,837",63
+A10974,Company 974,Pro,month-to-month,Professional services,14.0,2023-12-02,"$1,106",68
+A10778,Company 778,basic ,Monthly,Health,1.0,2022-10-05,$29,66
+A11044,Company 1044,Basic,Annual,Health,,2025-05-13,$87,58
+A12171,Company 2171,Basic,month-to-month,Retail,2.0,2024-08-29,$58,56
+A11437,Company 1437,Basic,month-to-month,Construction,5.0,2024-05-03,$145,81
+A10346,Company 346,Pro,Monthly,Professional services,16.0,2023-03-12,"$1,264",42
+A20103,Former Co 103,Pro,Monthly,Health,19.0,2022-03-01,"$1,501",90
+A11537,Company 1537,Basic,Monthly,Education,5.0,2022-01-13,$145,64
+A10339,Company 339,Pro,Monthly,Professional services,23.0,2024-12-13,"$1,817",84
+A11442,Company 1442,basic ,Annual,Hospitality,5.0,2024-06-23,$145,71
+A11018,Company 1018,Basic,Monthly,Construction,5.0,2022-04-12,$145,75
+A10973,Company 973,Pro,Annual,Construction,4.0,2023-01-24,$316,58
+A11038,Company 1038,Enterprise,Monthly,Construction,75.0,2022-07-18,"$11,175",56
+A10550,Company 550,Basic,Annual,Construction,1.0,2026-02-09,$29,76
+A11492,Company 1492,BASIC,Annual,Construction,5.0,2025-05-26,$145,78
+A11486,Company 1486,Basic,Monthly,Education,3.0,2023-05-05,$87,49
+A11766,Company 1766,Pro,Monthly,Hospitality,21.0,2022-05-07,"$1,659",17
+A11986,Company 1986,Pro,Annual,Professional services,9.0,2022-07-29,$711,79
+A10887,Company 887,Basic,Monthly,Professional services,2.0,2025-05-26,$58,24
+A10400,Company 400,Basic,Monthly,Hospitality,2.0,2022-01-22,$58,73
+A11796,Company 1796,ENTERPRISE,Annual,Education,141.0,2025-04-14,"$21,009",72
+A12156,Company 2156,Pro,Monthly,Retail,13.0,2024-09-16,"$1,027",76
+A11818,Company 1818,Basic,Monthly,Hospitality,1.0,2024-07-23,$29,82
+A10991,Company 991,Pro,month-to-month,Professional services,17.0,2025-11-19,"$1,343",89
+A10820,Company 820,Pro,month-to-month,Education,21.0,2025-02-17,"$1,659",62
+A11763,Company 1763,Enterprise,Annual,Health,93.0,2025-12-07,"$13,857",75
+A10943,Company 943,Pro,Annual,Retail,7.0,2024-04-24,$553,67
+A10450,Company 450,Basic,Monthly,Construction,2.0,2022-06-22,$58,48
+A20068,Former Co 68,Basic,Annual,Health,1.0,2022-03-01,$29,36
+A20096,Former Co 96,Basic,Monthly,Retail,2.0,2022-03-01,$58,72
+A11702,Company 1702,Basic,Annual,Hospitality,2.0,2025-04-06,$58,67
+A10393,Company 393,basic ,Monthly,Education,1.0,2022-12-06,$29,80
+A20058,Former Co 58,Enterprise,Annual,Retail,134.0,2022-03-01,"$19,966",56
+A11264,Company 1264,Basic,Monthly,Retail,2.0,2023-01-04,$58,71
+A10675,Company 675,Basic,Monthly,Retail,5.0,2025-03-19,$145,66
+A10823,Company 823,Basic,Annual,Retail,2.0,2023-11-10,$58,82
+A10589,Company 589,Basic,Monthly,Retail,4.0,2024-11-24,$116,66
+A11804,Company 1804,Basic,Monthly,Retail,2.0,2023-03-18,$58,39
+A10301,Company 301,Basic,month-to-month,Professional services,1.0,2026-01-27,$29,38
+A11751,Company 1751,Pro,Annual,Health,4.0,2024-09-23,$316,70
+A10479,Company 479,Basic,Monthly,Retail,2.0,2024-08-30,$58,59
+A11152,Company 1152,Basic,Monthly,Hospitality,4.0,2022-07-14,$116,78
+A10560,Company 560,Pro,Annual,Hospitality,3.0,2025-09-18,$237,46
+A11881,Company 1881,Basic,Monthly,Professional services,5.0,2025-02-07,$145,64
+A20076,Former Co 76,Basic,Monthly,Hospitality,4.0,2022-03-01,$116,92
+A11817,Company 1817,Basic,month-to-month,Construction,4.0,2024-01-30,$116,58
+A10772,Company 772,Pro,Annual,Construction,21.0,2025-10-17,"$1,659",28
+A11927,Company 1927,Pro,Annual,Retail,21.0,2023-07-07,"$1,659",79
+A11485,Company 1485,Pro,Monthly,Retail,19.0,2024-02-21,"$1,501",73
+A10841,Company 841,Basic,Monthly,Education,2.0,2023-04-16,$58,70
+A12285,Company 2285,Pro,Annual,Health,10.0,2022-06-30,$790,63
+A12327,Company 2327,Pro,Annual,Education,6.0,2023-10-27,$474,74
+A12383,Company 2383,Basic,month-to-month,Professional services,2.0,2023-07-20,$58,76
+A11762,Company 1762,Basic,Annual,Education,5.0,2022-03-18,$145,68
+A10040,Company 40,Pro,Annual,Retail,4.0,2022-05-04,$316,63
+A12290,Company 2290,BASIC,Annual,Professional services,1.0,2025-10-08,$29,72
+A12343,Company 2343,Pro,Annual,Health,5.0,2024-11-15,$395,72
+A11654,Company 1654,Basic,Monthly,Retail,5.0,2025-08-29,$145,38
+A10662,Company 662,basic ,month-to-month,Construction,3.0,2022-11-04,$87,87
+A11014,Company 1014,Basic,Monthly,Health,5.0,2022-06-17,$145,90
+A10583,Company 583,PRO,Annual,Hospitality,23.0,2026-02-23,"$1,817",79
+A11479,Company 1479,Pro,Monthly,Professional services,13.0,2022-09-13,"$1,027",66
+A20004,Former Co 4,Pro,Annual,Retail,7.0,2022-03-01,$553,67
+A20089,Former Co 89,BASIC,Annual,Construction,5.0,2022-03-01,$145,75
+A10358,Company 358,Pro,Annual,Construction,19.0,2025-11-18,"$1,501",63
+A10852,Company 852,Basic,Monthly,Construction,5.0,2024-01-19,$145,65
+A10104,Company 104,Basic,Monthly,Hospitality,5.0,2025-03-20,$145,42
+A10234,Company 234,BASIC,Annual,Professional services,2.0,2023-12-05,$58,67
+A10694,Company 694,Pro,Monthly,Hospitality,6.0,2024-12-17,$474,68
+A10193,Company 193,Pro,Monthly,Education,23.0,2023-07-05,"$1,817",64
+A10616,Company 616,Basic,Monthly,Retail,2.0,2024-03-30,$58,72
+A11343,Company 1343,Basic,month-to-month,Education,3.0,2022-04-06,$87,70
+A11048,Company 1048,Basic,Monthly,Retail,4.0,2023-02-12,$116,73
+A11055,Company 1055,Pro,Monthly,Construction,8.0,2025-06-29,$632,58
+A12224,Company 2224,Basic,month-to-month,Professional services,3.0,2024-05-14,$87,61
+A11843,Company 1843,Enterprise,Annual,Professional services,141.0,2025-05-09,"$21,009",81
+A10633,Company 633,Basic,month-to-month,Professional services,3.0,2022-05-18,$87,69
+A10384,Company 384,Basic,Annual,Professional services,5.0,2025-10-12,$145,70
+A10849,Company 849,Basic,Monthly,Education,4.0,2026-01-13,$116,71
+A11868,Company 1868,Pro,Monthly,Education,21.0,2024-03-13,"$1,659",57
+A10713,Company 713,Basic,Annual,Hospitality,2.0,2024-12-19,$58,61
+A12314,Company 2314,Enterprise,Monthly,Professional services,62.0,2024-07-28,"$9,238",20
+A10089,Company 89,Basic,Annual,Retail,4.0,2026-02-16,$116,63
+A11853,Company 1853,PRO,Annual,Education,12.0,2023-11-26,$948,61
+A10307,Company 307,BASIC,Monthly,Education,1.0,2025-07-19,$29,53
+A20044,Former Co 44,Pro,Monthly,Hospitality,22.0,2022-03-01,"$1,738",17
+A10742,Company 742,Enterprise,Annual,Professional services,40.0,2023-01-26,"$5,960",78
+A10921,Company 921,Pro,Monthly,Construction,19.0,2024-11-22,"$1,501",37
+A10210,Company 210,Basic,Monthly,Construction,4.0,2022-05-24,$116,65
+A10383,Company 383,Pro,Annual,Construction,3.0,2024-05-11,$237,78
+A10690,Company 690,Enterprise,Annual,Retail,141.0,2022-01-07,"$21,009",66
+A10708,Company 708,Pro,Annual,Construction,20.0,2025-08-16,"$1,580",53
+A10402,Company 402,Basic,Monthly,Retail,3.0,2023-07-16,$87,77
+A11650,Company 1650,Basic,Monthly,Retail,2.0,2023-05-06,$58,81
+A11684,Company 1684,Pro,Annual,Construction,8.0,2024-09-05,$632,69
+A10998,Company 998,Pro,Annual,Construction,16.0,2023-07-01,"$1,264",85
+A11529,Company 1529,Pro,Monthly,Retail,5.0,2023-10-23,$395,74
+A12270,Company 2270,Pro,Monthly,Education,17.0,2023-09-18,"$1,343",68
+A10403,Company 403,Basic,month-to-month,Professional services,5.0,2022-06-02,$145,59
+A12271,Company 2271,Pro,Annual,Education,20.0,2024-09-28,"$1,580",61
+A11082,Company 1082,Pro,Annual,Health,4.0,2022-03-06,$316,67
+A11389,Company 1389,Enterprise,Annual,Professional services,34.0,2025-10-23,"$5,066",71
+A10441,Company 441,Basic,Monthly,Hospitality,2.0,2025-08-21,$58,23
+A11699,Company 1699,Basic,Annual,Education,1.0,2023-08-10,$29,79
+A11382,Company 1382,Basic,Monthly,Retail,5.0,2025-11-11,$145,37
+A10558,Company 558,Pro,Monthly,Education,25.0,2023-06-14,"$1,975",64
+A10860,Company 860,Basic,Monthly,Retail,4.0,2022-05-11,$116,61
+A11133,Company 1133,Enterprise,Monthly,Professional services,39.0,2023-11-26,"$5,811",71
+A20009,Former Co 9,Basic,Monthly,Professional services,3.0,2022-03-01,$87,31
+A11886,Company 1886,Basic,Annual,Hospitality,3.0,2024-08-22,$87,62
+A10086,Company 86,Basic,month-to-month,Construction,2.0,2024-02-02,$58,61
+A12351,Company 2351,Basic,Monthly,Hospitality,2.0,2024-12-27,$58,72
+A12375,Company 2375,Basic,Monthly,Health,5.0,2024-10-22,$145,63
+A10462,Company 462,Basic,Monthly,Education,2.0,2025-01-05,$58,58
+A10814,Company 814,Pro,Monthly,Professional services,23.0,2024-06-05,"$1,817",24
+A10853,Company 853,Basic,Annual,Construction,3.0,2022-06-19,$87,34
+A11005,Company 1005,Basic,Annual,Construction,1.0,2024-06-06,$29,57
+A12024,Company 2024,Pro,Annual,Hospitality,15.0,2025-04-22,"$1,185",71
+A11633,Company 1633,Basic,Monthly,Construction,5.0,2023-10-29,$145,50
+A10188,Company 188,Pro,month-to-month,Retail,11.0,2022-09-18,$869,81
+A11505,Company 1505,Basic,Monthly,Professional services,1.0,2025-12-03,$29,86
+A10613,Company 613,Basic,Monthly,Health,4.0,2026-03-02,$116,65
+A10436,Company 436,Basic,Monthly,Professional services,3.0,2025-06-03,$87,26
+A12004,Company 2004,Pro,Annual,Hospitality,4.0,2025-08-21,$316,73
+A11918,Company 1918,Pro,Monthly,Hospitality,9.0,2024-01-17,$711,65
+A11199,Company 1199,Enterprise,Annual,Professional services,22.0,2022-03-14,"$3,278",78
+A10819,Company 819,Basic,month-to-month,Retail,3.0,2023-07-28,$87,57
+A20093,Former Co 93,Basic,Monthly,Retail,4.0,2022-03-01,$116,79
+A10775,Company 775,Enterprise,Monthly,Professional services,115.0,2022-10-16,"$17,135",37
+A11461,Company 1461,Pro,Annual,Education,10.0,2023-05-15,$790,85
+A12025,Company 2025,Pro,Monthly,Professional services,12.0,2024-10-14,$948,71
+A10486,Company 486,Pro,Monthly,Education,4.0,2025-06-14,$316,79
+A12332,Company 2332,Pro,Annual,Professional services,6.0,2025-05-06,$474,60
+A10792,Company 792,Basic,Monthly,Health,2.0,2023-04-02,$58,24
+A12141,Company 2141,BASIC,Annual,Health,1.0,2022-12-20,$29,80
+A10582,Company 582,Pro,Annual,Professional services,24.0,2024-08-12,"$1,896",25
+A10577,Company 577,Pro,month-to-month,Construction,15.0,2025-03-31,"$1,185",38
+A10747,Company 747,Basic,Monthly,Hospitality,3.0,2025-09-08,$87,59
+A20097,Former Co 97,Pro,Annual,Construction,25.0,2022-03-01,"$1,975",45
+A11720,Company 1720,Basic,Monthly,Construction,1.0,2025-05-07,$29,43
+A11279,Company 1279,basic ,Monthly,Retail,3.0,2022-04-11,$87,86
+A12037,Company 2037,Pro,Annual,Hospitality,3.0,2025-09-09,$237,90
+A12008,Company 2008,Enterprise,Annual,Hospitality,131.0,2022-08-24,"$19,519",45
+A11313,Company 1313,Enterprise,Monthly,Construction,81.0,2023-06-19,"$12,069",87
+A11289,Company 1289,Basic,Monthly,Hospitality,4.0,2024-08-02,$116,45
+A10579,Company 579,Pro,Monthly,Construction,8.0,2025-12-26,$632,85
+A20071,Former Co 71,Enterprise,Annual,Health,38.0,2022-03-01,"$5,662",55
+A10802,Company 802,Pro,Annual,Construction,23.0,2026-01-02,"$1,817",60
+A10258,Company 258,Basic,Monthly,Retail,2.0,2024-11-20,$58,65
+A10457,Company 457,BASIC,Monthly,Construction,4.0,2025-03-30,$116,71
+A10724,Company 724,Pro,month-to-month,Construction,14.0,2024-01-24,"$1,106",86
+A10115,Company 115,Basic,Annual,Hospitality,3.0,2024-04-01,$87,81
+A12136,Company 2136,Pro,Monthly,Health,8.0,2023-07-02,$632,60
+A11103,Company 1103,Pro,Monthly,Hospitality,3.0,2023-09-29,$237,62
+A12363,Company 2363,pro ,Annual,Hospitality,14.0,2026-01-02,"$1,106",64
+A11315,Company 1315,Basic,Monthly,Hospitality,5.0,2025-01-07,$145,25
+A10546,Company 546,Pro,month-to-month,Education,16.0,2024-11-11,"$1,264",72
+A11256,Company 1256,Enterprise,Monthly,Professional services,66.0,2026-03-29,"$9,834",24
+A12114,Company 2114,Pro,Monthly,Professional services,10.0,2024-07-20,$790,64
+A10417,Company 417,Pro,Monthly,Education,17.0,2024-11-14,"$1,343",69
+A10046,Company 46,Pro,month-to-month,Health,25.0,2024-05-25,"$1,975",46
+A10309,Company 309,Basic,Monthly,Education,5.0,2022-12-11,$145,46
+A10877,Company 877,Pro,Annual,Professional services,25.0,2025-07-20,"$1,975",63
+A11589,Company 1589,Basic,Monthly,Construction,5.0,2023-01-30,$145,98
+A12084,Company 2084,Pro,Annual,Health,19.0,2023-05-12,"$1,501",76
+A12002,Company 2002,Basic,month-to-month,Retail,5.0,2025-02-04,$145,81
+A11308,Company 1308,Enterprise,Annual,Professional services,54.0,2025-04-02,"$8,046",68
+A11777,Company 1777,Basic,Monthly,Construction,3.0,2022-02-01,$87,82
+A11212,Company 1212,Enterprise,Monthly,Retail,79.0,2023-10-02,"$11,771",78
+A10407,Company 407,Pro,Monthly,Professional services,25.0,2022-11-04,"$1,975",38
+A12064,Company 2064,Pro,Annual,Retail,21.0,2022-06-11,"$1,659",62
+A10805,Company 805,Basic,Monthly,Retail,3.0,2022-06-25,$87,57
+A11955,Company 1955,Basic,Monthly,Education,1.0,2022-12-24,$29,78
+A10624,Company 624,Basic,Annual,Education,3.0,2025-11-13,$87,41
+A20048,Former Co 48,Pro,Annual,Retail,7.0,2022-03-01,$553,60
+A11344,Company 1344,Basic,Annual,Construction,5.0,2025-12-01,$145,60
+A11614,Company 1614,Basic,Monthly,Construction,5.0,2023-04-22,$145,34
+A10192,Company 192,Pro,Monthly,Construction,9.0,2024-03-17,$711,70
+A12074,Company 2074,Basic,Monthly,Construction,2.0,2024-08-28,$58,48
+A10121,Company 121,Pro,Annual,Hospitality,20.0,2022-05-05,"$1,580",65
+A10311,Company 311,Basic,Annual,Education,1.0,2026-03-04,$29,62
+A11081,Company 1081,Pro,Annual,Professional services,20.0,2023-03-13,"$1,580",78
+A11042,Company 1042,Pro,Annual,Education,7.0,2024-07-02,$553,63
+A10740,Company 740,Pro,Annual,Education,16.0,2022-10-06,"$1,264",66
+A10882,Company 882,Basic,Annual,Health,5.0,2024-07-14,$145,69
+A12018,Company 2018,Pro,Annual,Retail,11.0,2022-04-30,$869,87
+A12253,Company 2253,Pro,Annual,Construction,17.0,2025-08-16,"$1,343",94
+A11325,Company 1325,Enterprise,Annual,Hospitality,146.0,2024-02-18,"$21,754",68
+A12292,Company 2292,Pro,Monthly,Professional services,19.0,2022-01-29,"$1,501",40
+A10017,Company 17,Pro,Annual,Hospitality,16.0,2024-11-12,"$1,264",81
+A10353,Company 353,Basic,Monthly,Health,3.0,2025-01-02,$87,85
+A20072,Former Co 72,BASIC,Annual,Education,4.0,2022-03-01,$116,79
+A11262,Company 1262,Enterprise,Monthly,Hospitality,47.0,2025-05-12,"$7,003",27
+A10862,Company 862,Basic,Monthly,Health,3.0,2024-03-02,$87,94
+A12104,Company 2104,Basic,Monthly,Construction,1.0,2022-11-23,$29,81
+A10059,Company 59,Basic,Annual,Hospitality,1.0,2022-10-01,$29,84
+A11424,Company 1424,Basic,Monthly,Professional services,3.0,2025-02-18,$87,32
+A11733,Company 1733,Basic,Monthly,Education,3.0,2022-11-29,$87,70
+A11094,Company 1094,Enterprise,Annual,Health,59.0,2025-05-22,"$8,791",46
+A11731,Company 1731,Basic,month-to-month,Education,4.0,2022-01-19,$116,78
+A10421,Company 421,Pro,Monthly,Retail,3.0,2022-05-08,$237,81
+A12144,Company 2144,Pro,Annual,Professional services,7.0,2025-01-21,$553,75
+A12026,Company 2026,Pro,month-to-month,Education,9.0,2025-12-02,$711,66
+A11305,Company 1305,Basic,Monthly,Hospitality,5.0,2022-02-09,$145,61
+A10371,Company 371,Basic,Monthly,Education,1.0,2023-01-14,$29,26
+A10388,Company 388,Pro,Annual,Education,5.0,2025-11-10,$395,70
+A12106,Company 2106,Pro,Monthly,Health,13.0,2026-02-26,"$1,027",21
+A10419,Company 419,Pro,Annual,Health,13.0,2025-06-11,"$1,027",48
+A11735,Company 1735,Pro,Annual,Education,15.0,2024-07-07,"$1,185",67
+A10937,Company 937,Basic,Monthly,Construction,3.0,2024-11-24,$87,40
+A10493,Company 493,Basic,Annual,Construction,5.0,2025-03-23,$145,64
+A12052,Company 2052,Basic,Monthly,Health,2.0,2022-01-09,$58,61
+A20022,Former Co 22,Pro,month-to-month,Education,14.0,2022-03-01,"$1,106",54
+A11688,Company 1688,Basic,Monthly,Professional services,4.0,2024-06-29,$116,82
+A10427,Company 427,Basic,Annual,Construction,1.0,2024-09-08,$29,55
+A11861,Company 1861,Enterprise,Annual,Retail,122.0,2024-04-30,"$18,178",64
+A10304,Company 304,Basic,Annual,Retail,1.0,2023-08-21,$29,82
+A11625,Company 1625,Basic,Monthly,Retail,3.0,2022-05-11,$87,74
+A11645,Company 1645,Pro,month-to-month,Health,16.0,2024-02-12,"$1,264",75
+A10715,Company 715,PRO,Monthly,Professional services,8.0,2024-12-15,$632,30
+A10980,Company 980,Basic,Monthly,Health,3.0,2025-04-11,$87,71
+A10919,Company 919,Pro,Monthly,Hospitality,23.0,2025-12-12,"$1,817",67
+A10087,Company 87,Pro,Annual,Construction,22.0,2022-12-30,"$1,738",57
+A20011,Former Co 11,Pro,Annual,Construction,7.0,2022-03-01,$553,72
+A10512,Company 512,Enterprise,Monthly,Construction,138.0,2022-03-22,"$20,562",28
+A10109,Company 109,Basic,Annual,Retail,4.0,2023-10-10,$116,57
+A10679,Company 679,Basic,Monthly,Professional services,5.0,2024-06-09,$145,35
+A11354,Company 1354,Basic,Annual,Health,1.0,2025-01-18,$29,53
+A11667,Company 1667,Basic,Monthly,Health,5.0,2022-07-20,$145,82
+A11273,Company 1273,Basic,Monthly,Construction,5.0,2022-11-16,$145,53
+A11412,Company 1412,Basic,Annual,Hospitality,2.0,2022-04-08,$58,83
+A12199,Company 2199,Enterprise,Monthly,Health,28.0,2023-08-26,"$4,172",79
+A11387,Company 1387,Enterprise,Annual,Professional services,54.0,2023-08-09,"$8,046",71
+A10661,Company 661,Basic,Monthly,Health,2.0,2022-07-05,$58,68
+A11847,Company 1847,Pro,Monthly,Retail,22.0,2022-12-04,"$1,738",37
+A11501,Company 1501,Pro,Annual,Professional services,22.0,2022-08-29,"$1,738",56
+A11913,Company 1913,Basic,Monthly,Retail,5.0,2022-05-14,$145,72
+A10737,Company 737,Basic,Monthly,Health,2.0,2022-07-23,$58,46
+A11800,Company 1800,Basic,Annual,Hospitality,4.0,2024-02-01,$116,49
+A20019,Former Co 19,Basic,Monthly,Retail,3.0,2022-03-01,$87,74
+A12098,Company 2098,Basic,Annual,Hospitality,5.0,2024-06-02,$145,72
+A11376,Company 1376,Basic,Monthly,Health,1.0,2023-06-27,$29,67
+A10678,Company 678,Basic,Monthly,Retail,5.0,2022-02-27,$145,65
+A10821,Company 821,Basic,Monthly,Education,1.0,2024-10-18,$29,84
+A11324,Company 1324,Enterprise,Annual,Hospitality,133.0,2024-04-05,"$19,817",26
+A10041,Company 41,Pro,Annual,Retail,8.0,2024-07-28,$632,78
+A12256,Company 2256,Pro,Annual,Retail,,2024-11-15,$237,58
+A10212,Company 212,pro ,Monthly,Health,23.0,2024-06-14,"$1,817",63
+A10771,Company 771,Basic,Annual,Health,1.0,2022-07-20,$29,67
+A10322,Company 322,Pro,Monthly,Construction,21.0,2024-05-30,"$1,659",86
+A11641,Company 1641,Enterprise,Annual,Retail,132.0,2025-07-20,"$19,668",24
+A11997,Company 1997,Pro,Annual,Professional services,9.0,2023-04-05,$711,74
+A10930,Company 930,Basic,Monthly,Education,4.0,2024-03-23,$116,55
+A10978,Company 978,Enterprise,Monthly,Professional services,,2022-02-22,"$12,069",43
+A10302,Company 302,Basic,month-to-month,Professional services,5.0,2023-02-16,$145,69
+A12213,Company 2213,Pro,Monthly,Health,6.0,2023-04-04,$474,80
+A11259,Company 1259,PRO,Annual,Hospitality,25.0,2026-01-20,"$1,975",58
+A10091,Company 91,Basic,Monthly,Health,4.0,2024-09-25,$116,67
+A11043,Company 1043,Basic,Monthly,Construction,2.0,2024-09-05,$58,74
+A11206,Company 1206,Pro,Monthly,Construction,13.0,2023-10-18,"$1,027",56
+A10021,Company 21,Enterprise,Monthly,Education,107.0,2023-10-22,"$15,943",62
+A20063,Former Co 63,Pro,Annual,Retail,21.0,2022-03-01,"$1,659",62
+A10948,Company 948,BASIC,Monthly,Construction,3.0,2023-11-17,$87,65
+A11105,Company 1105,Basic,Monthly,Construction,5.0,2022-02-21,$145,81
+A11583,Company 1583,Pro,Annual,Construction,21.0,2024-12-11,"$1,659",90
+A10422,Company 422,Basic,Monthly,Construction,5.0,2023-07-29,$145,65
+A11934,Company 1934,Basic,Monthly,Health,1.0,2023-08-10,$29,72
+A11610,Company 1610,Basic,Annual,Health,3.0,2026-03-16,$87,78
+A11286,Company 1286,Basic,Monthly,Professional services,1.0,2024-05-01,$29,36
+A10207,Company 207,Basic,Monthly,Construction,1.0,2024-05-12,$29,27
+A10498,Company 498,Pro,Monthly,Retail,14.0,2022-03-11,"$1,106",53
+A10070,Company 70,Pro,Annual,Hospitality,14.0,2024-09-23,"$1,106",80
+A11998,Company 1998,Basic,Annual,Hospitality,3.0,2024-02-10,$87,68
+A20034,Former Co 34,Basic,Monthly,Retail,5.0,2022-03-01,$145,62
+A12372,Company 2372,Basic,Annual,Health,2.0,2023-09-03,$58,73
+A10020,Company 20,Basic,Monthly,Construction,4.0,2024-02-21,$116,81
+A10924,Company 924,Basic,Annual,Hospitality,3.0,2026-02-21,$87,45
+A11037,Company 1037,Enterprise,Monthly,Construction,91.0,2024-04-16,"$13,559",79
+A10612,Company 612,Basic,Monthly,Construction,5.0,2022-04-11,$145,64
+A11309,Company 1309,Pro,month-to-month,Professional services,8.0,2022-11-26,$632,57
+A11355,Company 1355,Basic,Annual,Professional services,2.0,2026-02-25,$58,82
+A10044,Company 44,Basic,Monthly,Education,5.0,2026-02-10,$145,76
+A20066,Former Co 66,Basic,Monthly,Education,1.0,2022-03-01,$29,49
+A12346,Company 2346,Basic,Monthly,Education,,2024-09-24,$116,53
+A11557,Company 1557,basic ,Monthly,Education,3.0,2025-08-14,$87,29
+A11856,Company 1856,Pro,Monthly,Professional services,6.0,2023-09-21,$474,65
+A10128,Company 128,Basic,Annual,Professional services,5.0,2023-01-15,$145,75
+A11559,Company 1559,Pro,Annual,Health,21.0,2025-11-28,"$1,659",73
+A10238,Company 238,Basic,Monthly,Education,4.0,2025-11-12,$116,62
+A12048,Company 2048,pro ,Annual,Retail,25.0,2025-02-03,"$1,975",82
+A11096,Company 1096,Basic,Monthly,Health,5.0,2023-07-13,$145,13
+A10664,Company 664,Basic,Monthly,Professional services,2.0,2025-03-27,$58,41
+A10453,Company 453,Pro,Annual,Education,20.0,2022-04-07,"$1,580",62
+A11394,Company 1394,Basic,Monthly,Professional services,5.0,2022-07-10,$145,57
+A11920,Company 1920,Pro,month-to-month,Hospitality,5.0,2024-11-10,$395,68
+A10686,Company 686,Enterprise,Annual,Education,48.0,2023-10-28,"$7,152",76
+A11019,Company 1019,Pro,Monthly,Education,19.0,2024-11-22,"$1,501",16
+A11002,Company 1002,Pro,Monthly,Education,13.0,2023-07-01,"$1,027",69
+A10519,Company 519,Pro,Annual,Health,13.0,2024-05-29,"$1,027",68
+A10177,Company 177,Pro,Annual,Hospitality,16.0,2026-03-15,"$1,264",38
+A20069,Former Co 69,Basic,Monthly,Hospitality,5.0,2022-03-01,$145,93
+A10203,Company 203,Pro,Annual,Retail,12.0,2026-01-02,$948,67
+A11990,Company 1990,Basic,Monthly,Professional services,,2025-12-30,$145,66
+A11365,Company 1365,Pro,Monthly,Health,21.0,2024-05-24,"$1,659",67
+A12193,Company 2193,Basic,Monthly,Education,4.0,2025-12-13,$116,77
+A11129,Company 1129,Pro,Annual,Hospitality,22.0,2025-02-01,"$1,738",29
+A10289,Company 289,PRO,Monthly,Construction,4.0,2022-10-02,$316,25
+A10047,Company 47,Basic,Annual,Construction,2.0,2024-02-12,$58,65
+A10159,Company 159,enterprise ,Annual,Construction,51.0,2025-12-31,"$7,599",59
+A12329,Company 2329,Pro,Annual,Hospitality,8.0,2022-06-22,$632,30
+A11481,Company 1481,Basic,Annual,Education,3.0,2022-02-01,$87,59
+A11195,Company 1195,Enterprise,Annual,Education,135.0,2022-08-14,"$20,115",72
+A11573,Company 1573,Pro,Annual,Education,7.0,2022-06-03,$553,37
+A10067,Company 67,Basic,Monthly,Professional services,1.0,2025-03-10,$29,42
+A11715,Company 1715,Basic,Monthly,Construction,5.0,2025-12-07,$145,67
+A11890,Company 1890,Pro,Monthly,Hospitality,8.0,2022-01-10,$632,73
+A11988,Company 1988,Basic,Annual,Professional services,3.0,2024-02-05,$87,34
+A11967,Company 1967,Basic,Monthly,Construction,5.0,2025-09-23,$145,67
+A20047,Former Co 47,Pro,Annual,Construction,20.0,2022-03-01,"$1,580",70
+A12336,Company 2336,Basic,Monthly,Health,3.0,2022-11-23,$87,79
+A10405,Company 405,basic ,Monthly,Education,1.0,2023-11-25,$29,71
+A11303,Company 1303,Basic,Annual,Education,1.0,2022-12-07,$29,60
+A10285,Company 285,Pro,month-to-month,Health,6.0,2025-01-21,$474,57
+A11760,Company 1760,Basic,Monthly,Professional services,3.0,2025-03-30,$87,67
+A10945,Company 945,Basic,Monthly,Hospitality,2.0,2025-09-12,$58,81
+A20075,Former Co 75,Pro,Annual,Education,15.0,2022-03-01,"$1,185",73
+A11932,Company 1932,Basic,Monthly,Construction,1.0,2022-01-20,$29,55
+A11183,Company 1183,Pro,Annual,Hospitality,22.0,2024-01-03,"$1,738",42
+A12011,Company 2011,Basic,Monthly,Construction,1.0,2023-10-21,$29,34
+A11153,Company 1153,Basic,Monthly,Hospitality,2.0,2024-11-21,$58,61
+A12060,Company 2060,Basic,Monthly,Professional services,1.0,2024-12-20,$29,65
+A11805,Company 1805,Enterprise,Annual,Education,87.0,2026-03-19,"$12,963",71
+A11961,Company 1961,Pro,Annual,Construction,6.0,2024-10-15,$474,76
+A10666,Company 666,Basic,Monthly,Education,4.0,2024-09-07,$116,79
+A10251,Company 251,Pro,Annual,Education,22.0,2024-03-25,"$1,738",83
+A11640,Company 1640,PRO,Annual,Education,17.0,2022-07-30,"$1,343",58
+A11734,Company 1734,Basic,Annual,Education,4.0,2024-09-25,$116,66
+A20086,Former Co 86,Basic,Annual,Professional services,4.0,2022-03-01,$116,80
+A10603,Company 603,Basic,Monthly,Hospitality,5.0,2025-04-24,$145,59
+A10985,Company 985,Enterprise,Annual,Construction,21.0,2024-03-14,"$3,129",88
+A12348,Company 2348,Pro,Annual,Retail,16.0,2025-10-08,"$1,264",77
+A10905,Company 905,Pro,Annual,Professional services,14.0,2022-08-14,"$1,106",76
+A10525,Company 525,Basic,Monthly,Health,2.0,2022-08-06,$58,37
+A11193,Company 1193,Basic,Annual,Retail,4.0,2023-05-08,$116,68
+A11768,Company 1768,Pro,Monthly,Education,24.0,2022-01-26,"$1,896",69
+A10544,Company 544,Pro,Annual,Education,5.0,2023-12-24,$395,66
+A20115,Former Co 115,Basic,Monthly,Retail,1.0,2022-03-01,$29,62
+A20002,Former Co 2,Basic,Monthly,Education,2.0,2022-03-01,$58,64
+A11835,Company 1835,PRO,Annual,Construction,24.0,2023-05-23,"$1,896",66
+A12249,Company 2249,Basic,Monthly,Hospitality,3.0,2023-04-02,$87,86
+A12350,Company 2350,Basic,Monthly,Retail,4.0,2025-01-27,$116,34
+A11550,Company 1550,Basic,Monthly,Health,2.0,2024-03-07,$58,57
+A11224,Company 1224,Enterprise,Annual,Professional services,32.0,2022-02-11,"$4,768",55
+A10672,Company 672,Pro,Monthly,Professional services,12.0,2023-01-24,$948,74
+A10761,Company 761,Pro,Annual,Health,22.0,2025-03-19,"$1,738",67
+A10377,Company 377,Basic,Annual,Education,5.0,2024-08-09,$145,67
+A12384,Company 2384,Basic,Monthly,Professional services,1.0,2023-07-08,$29,49
+A20030,Former Co 30,Pro,Monthly,Education,18.0,2022-03-01,"$1,422",27
+A10743,Company 743,Basic,Monthly,Construction,1.0,2022-02-28,$29,57
+A11067,Company 1067,Pro,Monthly,Retail,23.0,2026-02-11,"$1,817",94
+A10653,Company 653,Basic,Annual,Construction,1.0,2024-12-04,$29,74
+A11816,Company 1816,Basic,Monthly,Retail,3.0,2023-05-17,$87,34
+A11849,Company 1849,Pro,Annual,Retail,25.0,2022-09-28,"$1,975",65
+A10867,Company 867,Basic,Monthly,Retail,5.0,2022-07-19,$145,43
+A12137,Company 2137,basic ,Monthly,Professional services,5.0,2024-05-04,$145,13
+A10847,Company 847,Basic,Monthly,Education,1.0,2023-02-19,$29,87
+A11091,Company 1091,ENTERPRISE,Annual,Professional services,61.0,2023-12-02,"$9,089",79
+A10955,Company 955,BASIC,Monthly,Professional services,2.0,2022-03-26,$58,70
+A99901,TEST ACCOUNT,Enterprise,Annual,Professional services,999.0,2023-01-01,$0,100
+A11443,Company 1443,Basic,Monthly,Hospitality,4.0,2024-12-16,$116,65
+A10138,Company 138,Basic,Annual,Professional services,3.0,2025-03-01,$87,61
+A10325,Company 325,Basic,Annual,Construction,5.0,2025-06-24,$145,56
+A12046,Company 2046,Pro,Monthly,Education,8.0,2025-05-05,$632,42
+A10553,Company 553,Pro,Annual,Health,16.0,2025-10-08,"$1,264",74
+A11039,Company 1039,Pro,Annual,Education,12.0,2023-11-21,$948,66
+A11182,Company 1182,Basic,Monthly,Hospitality,4.0,2023-03-31,$116,61
+A11580,Company 1580,Basic,month-to-month,Health,4.0,2025-09-21,$116,77
+A12386,Company 2386,Pro,Monthly,Retail,3.0,2023-05-25,$237,40
+A11869,Company 1869,BASIC,Annual,Retail,3.0,2024-09-21,$87,34
+A11691,Company 1691,Enterprise,Annual,Health,137.0,2022-03-23,"$20,413",80
+A12174,Company 2174,Basic,Monthly,Education,3.0,2024-06-19,$87,76
+A11278,Company 1278,Pro,Annual,Professional services,10.0,2024-03-03,$790,74
+A11083,Company 1083,Basic,Annual,Retail,4.0,2022-03-06,$116,76
+A12180,Company 2180,Basic,Monthly,Professional services,3.0,2024-10-15,$87,46
+A11617,Company 1617,PRO,month-to-month,Construction,20.0,2025-10-15,"$1,580",67
+A11526,Company 1526,Basic,Annual,Hospitality,3.0,2024-01-23,$87,63
+A10327,Company 327,Pro,Annual,Health,17.0,2023-12-05,"$1,343",54
+A11433,Company 1433,Enterprise,Annual,Retail,91.0,2025-08-06,"$13,559",66
+A10099,Company 99,Basic,Monthly,Retail,2.0,2023-02-17,$58,42
+A10328,Company 328,Basic,Monthly,Health,4.0,2024-11-07,$116,65
+A11787,Company 1787,Basic,Monthly,Professional services,4.0,2023-08-23,$116,44
+A11202,Company 1202,BASIC,Monthly,Construction,1.0,2022-04-25,$29,75
+A10595,Company 595,Enterprise,Annual,Construction,61.0,2023-05-28,"$9,089",75
+A10590,Company 590,Basic,Monthly,Professional services,1.0,2025-07-04,$29,73
+A10999,Company 999,Pro,Monthly,Hospitality,3.0,2023-03-17,$237,69
+A10824,Company 824,Basic,Annual,Education,1.0,2022-10-03,$29,70
+A11417,Company 1417,Pro,Annual,Professional services,14.0,2025-03-25,"$1,106",84
+A12149,Company 2149,Pro,Monthly,Professional services,19.0,2025-07-07,"$1,501",67
+A11163,Company 1163,Basic,Monthly,Health,4.0,2025-10-17,$116,75
+A10808,Company 808,Pro,Annual,Health,,2024-03-05,$553,78
+A10727,Company 727,Basic,Monthly,Health,5.0,2023-10-08,$145,55
+A11284,Company 1284,Pro,Annual,Education,25.0,2025-06-05,"$1,975",68
+A11672,Company 1672,Basic,Monthly,Construction,1.0,2026-01-09,$29,36
+A11938,Company 1938,Pro,Annual,Education,11.0,2025-05-03,$869,52
+A12297,Company 2297,Pro,Monthly,Education,17.0,2022-11-19,"$1,343",39
+A20027,Former Co 27,Basic,Monthly,Health,4.0,2022-03-01,$116,65
+A11077,Company 1077,BASIC,Monthly,Health,1.0,2026-03-13,$29,46
+A20092,Former Co 92,Enterprise,Annual,Retail,138.0,2022-03-01,"$20,562",62
+A10182,Company 182,Basic,month-to-month,Hospitality,3.0,2026-02-19,$87,32
+A10374,Company 374,Basic,Monthly,Health,1.0,2022-12-27,$29,79
+A10855,Company 855,Pro,Monthly,Health,8.0,2023-11-19,$632,80
+A12315,Company 2315,Basic,month-to-month,Construction,3.0,2022-11-02,$87,90
+A11495,Company 1495,Pro,Monthly,Health,15.0,2025-05-30,"$1,185",71
+A10578,Company 578,Basic,month-to-month,Retail,2.0,2022-02-12,$58,36
+A12045,Company 2045,Pro,Monthly,Hospitality,22.0,2025-04-24,"$1,738",73
+A11051,Company 1051,Pro,Annual,Hospitality,19.0,2025-08-10,"$1,501",61
+A10789,Company 789,Enterprise,Monthly,Hospitality,38.0,2022-08-22,"$5,662",80
+A12001,Company 2001,Basic,Annual,Retail,4.0,2022-05-30,$116,80
+A10941,Company 941,Basic,Monthly,Hospitality,4.0,2023-12-04,$116,70
+A10172,Company 172,basic ,Monthly,Professional services,5.0,2025-05-31,$145,39
+A12225,Company 2225,Pro,Monthly,Construction,12.0,2023-10-21,$948,2
+A10330,Company 330,Basic,Monthly,Construction,1.0,2022-10-04,$29,55
+A10951,Company 951,Basic,Monthly,Education,3.0,2023-07-17,$87,82
+A10487,Company 487,Basic,Annual,Hospitality,4.0,2022-10-29,$116,74
+A10796,Company 796,Basic,Annual,Construction,4.0,2022-01-14,$116,64
+A12152,Company 2152,Basic,Monthly,Retail,4.0,2023-05-30,$116,50
+A11369,Company 1369,Basic,Monthly,Retail,1.0,2022-01-21,$29,62
+A12316,Company 2316,Basic,Annual,Education,5.0,2022-12-15,$145,62
+A10593,Company 593,Basic,month-to-month,Professional services,3.0,2023-09-11,$87,76
+A10469,Company 469,Pro,month-to-month,Professional services,22.0,2024-06-02,"$1,738",63
+A12393,Company 2393,BASIC,Annual,Retail,1.0,2022-05-23,$29,68
+A11530,Company 1530,Enterprise,Annual,Health,22.0,2022-06-18,"$3,278",62
+A20023,Former Co 23,Enterprise,Monthly,Professional services,142.0,2022-03-01,"$21,158",51
+A11399,Company 1399,Basic,Monthly,Hospitality,1.0,2024-04-26,$29,73
+A10321,Company 321,Basic,Annual,Health,1.0,2024-12-18,$29,36
+A12073,Company 2073,Basic,Monthly,Construction,3.0,2026-03-21,$87,65
+A11900,Company 1900,Pro,Monthly,Retail,24.0,2024-09-02,"$1,896",41
+A11420,Company 1420,Pro,Monthly,Education,9.0,2023-03-28,$711,48
+A12093,Company 2093,Enterprise,Annual,Hospitality,94.0,2024-05-27,"$14,006",56
+A10907,Company 907,Basic,Monthly,Health,3.0,2022-04-16,$87,47
+A12352,Company 2352,Basic,month-to-month,Education,5.0,2023-09-25,$145,69
+A10782,Company 782,Pro,Annual,Education,22.0,2023-10-21,"$1,738",69
+A10164,Company 164,Enterprise,Annual,Retail,114.0,2022-06-13,"$16,986",70
+A11484,Company 1484,Basic,Monthly,Professional services,2.0,2025-03-05,$58,70
+A10250,Company 250,Pro,Monthly,Professional services,25.0,2024-10-14,"$1,975",62
+A11439,Company 1439,Basic,Annual,Professional services,5.0,2025-01-07,$145,78
+A11084,Company 1084,Pro,Annual,Professional services,16.0,2023-06-28,"$1,264",65
+A10201,Company 201,BASIC,Monthly,Education,2.0,2022-03-13,$58,65
+A10777,Company 777,Basic,Monthly,Retail,3.0,2025-10-20,$87,24
+A12263,Company 2263,pro ,Annual,Health,4.0,2025-10-10,$316,62
+A10779,Company 779,Basic,Monthly,Education,1.0,2025-11-26,$29,98
+A10399,Company 399,Basic,Annual,Education,5.0,2023-06-22,$145,29
+A10801,Company 801,Pro,Annual,Education,25.0,2022-11-26,"$1,975",69
+A20040,Former Co 40,Enterprise,Annual,Hospitality,96.0,2022-03-01,"$14,304",70
+A10813,Company 813,Pro,Monthly,Health,11.0,2025-03-03,$869,83
+A12178,Company 2178,Pro,month-to-month,Education,9.0,2023-03-28,$711,77
+A10028,Company 28,Basic,Monthly,Construction,1.0,2025-08-05,$29,66
+A10641,Company 641,Pro,Annual,Construction,15.0,2023-08-03,"$1,185",58
+A10752,Company 752,PRO,Monthly,Health,7.0,2025-12-30,$553,68
+A11644,Company 1644,Basic,Annual,Hospitality,,2022-08-25,$87,65
+A10926,Company 926,Basic,Monthly,Education,3.0,2022-03-29,$87,67
+A11560,Company 1560,Basic,Monthly,Education,1.0,2024-05-21,$29,25
+A11060,Company 1060,BASIC,Monthly,Health,4.0,2023-11-30,$116,72
+A11561,Company 1561,Basic,Annual,Hospitality,3.0,2024-12-29,$87,70
+A10451,Company 451,Pro,Annual,Education,8.0,2026-03-10,$632,45
+A11697,Company 1697,Pro,Monthly,Construction,19.0,2023-10-12,"$1,501",85
+A20073,Former Co 73,Enterprise,Annual,Construction,103.0,2022-03-01,"$15,347",67
+A10126,Company 126,Basic,Monthly,Construction,1.0,2024-07-10,$29,21
+A12076,Company 2076,PRO,Annual,Education,5.0,2024-12-22,$395,57
+A11371,Company 1371,Basic,Monthly,Professional services,5.0,2023-09-23,$145,61
+A10932,Company 932,Basic,Annual,Education,3.0,2022-07-17,$87,73
+A11694,Company 1694,Basic,Annual,Retail,3.0,2023-06-17,$87,64
+A11023,Company 1023,Pro,Annual,Health,5.0,2025-08-15,$395,67
+A10705,Company 705,Pro,Annual,Professional services,15.0,2025-05-11,"$1,185",80
+A11140,Company 1140,Pro,Monthly,Health,6.0,2022-10-02,$474,71
+A11128,Company 1128,Enterprise,month-to-month,Construction,57.0,2024-05-10,"$8,493",70
+A11281,Company 1281,Pro,Annual,Professional services,20.0,2022-07-22,"$1,580",71
+A10379,Company 379,Pro,Monthly,Professional services,22.0,2024-08-29,"$1,738",62
+A10535,Company 535,basic ,Monthly,Retail,2.0,2023-10-27,$58,79
+A10351,Company 351,Enterprise,Annual,Retail,27.0,2023-10-19,"$4,023",72
+A10293,Company 293,Basic,Monthly,Construction,2.0,2024-07-23,$58,71
+A12134,Company 2134,Pro,Annual,Retail,22.0,2023-05-20,"$1,738",78
+A12019,Company 2019,Basic,Annual,Professional services,5.0,2024-01-27,$145,57
+A11416,Company 1416,Pro,Annual,Construction,3.0,2022-10-07,$237,55
+A11168,Company 1168,Basic,Monthly,Hospitality,4.0,2025-12-06,$116,62
+A10884,Company 884,Basic,Monthly,Education,2.0,2023-06-04,$58,31
+A11115,Company 1115,Enterprise,Annual,Education,63.0,2025-07-26,"$9,387",48
+A12177,Company 2177,Enterprise,Annual,Education,125.0,2025-09-16,"$18,625",81
+A11022,Company 1022,Basic,Annual,Hospitality,1.0,2023-09-18,$29,58
+A10023,Company 23,Basic,Monthly,Retail,3.0,2022-11-19,$87,78
+A11867,Company 1867,Basic,Monthly,Education,3.0,2024-05-14,$87,66
+A12095,Company 2095,Enterprise,Annual,Education,135.0,2022-10-15,"$20,115",72
+A10755,Company 755,Pro,Monthly,Professional services,25.0,2023-05-15,"$1,975",70
+A10090,Company 90,Pro,Annual,Health,6.0,2025-08-27,$474,75
+A10959,Company 959,PRO,Monthly,Education,23.0,2024-11-09,"$1,817",65
+A11158,Company 1158,Pro,Annual,Education,8.0,2023-03-02,$632,39
+A11017,Company 1017,Basic,Monthly,Construction,5.0,2023-02-14,$145,39
+A10523,Company 523,Basic,Monthly,Construction,,2026-03-07,$29,35
+A10000,Company 0,Basic,month-to-month,Retail,,2022-12-17,$116,75
+A11370,Company 1370,Basic,Monthly,Hospitality,4.0,2025-11-26,$116,92
+A10682,Company 682,Pro,Monthly,Health,23.0,2023-06-27,"$1,817",58
+A12015,Company 2015,BASIC,month-to-month,Hospitality,4.0,2023-09-02,$116,17
+A10381,Company 381,Basic,Monthly,Health,1.0,2025-01-25,$29,80
+A12276,Company 2276,Basic,Monthly,Professional services,5.0,2023-06-14,$145,70
+A11491,Company 1491,Pro,Monthly,Hospitality,4.0,2022-01-12,$316,56
+A11677,Company 1677,Basic,Monthly,Professional services,3.0,2023-12-16,$87,55
+A11251,Company 1251,Basic,Annual,Health,5.0,2023-07-08,$145,68
+A12130,Company 2130,Pro,Annual,Health,12.0,2025-10-05,$948,61
+A10915,Company 915,Basic,Annual,Retail,2.0,2023-05-09,$58,80
+A10704,Company 704,Pro,Annual,Education,25.0,2023-01-08,"$1,975",61
+A12257,Company 2257,Pro,Annual,Professional services,17.0,2024-04-10,"$1,343",68
+A11999,Company 1999,Basic,Monthly,Health,1.0,2025-03-03,$29,59
+A11711,Company 1711,Basic,Monthly,Construction,4.0,2022-03-26,$116,82
+A10597,Company 597,Basic,Annual,Construction,1.0,2024-03-05,$29,55
+A11712,Company 1712,Pro,Annual,Construction,5.0,2026-01-01,$395,63
+A11421,Company 1421,Basic,Monthly,Construction,1.0,2026-01-16,$29,79
+A11726,Company 1726,Basic,Monthly,Health,5.0,2025-01-09,$145,26
+A10223,Company 223,Pro,Monthly,Retail,10.0,2026-03-20,$790,35
+A10133,Company 133,Basic,Monthly,Hospitality,5.0,2022-12-12,$145,71
+A12358,Company 2358,Pro,Monthly,Education,24.0,2023-06-10,"$1,896",70
+A10213,Company 213,Enterprise,Annual,Hospitality,35.0,2023-11-02,"$5,215",76
+A11879,Company 1879,Basic,Monthly,Hospitality,,2022-09-21,$29,78
+A10572,Company 572,pro ,Annual,Professional services,18.0,2025-06-06,"$1,422",68
+A11683,Company 1683,Basic,Monthly,Professional services,3.0,2025-07-10,$87,65
+A11544,Company 1544,Enterprise,Monthly,Construction,73.0,2024-03-13,"$10,877",76
+A10202,Company 202,basic ,month-to-month,Construction,3.0,2026-03-21,$87,67
+A10077,Company 77,Basic,Monthly,Health,4.0,2022-08-18,$116,72
+A11746,Company 1746,Enterprise,Annual,Education,141.0,2022-05-21,"$21,009",70
+A20065,Former Co 65,Basic,Monthly,Hospitality,5.0,2022-03-01,$145,77
+A11412,Company 1412,Basic,Annual,Hospitality,2.0,2022-04-08,$58,83
+A11791,Company 1791,Basic,Monthly,Education,3.0,2023-08-07,$87,68
+A10439,Company 439,Basic,Monthly,Health,2.0,2025-06-26,$58,20
+A11742,Company 1742,Basic,Annual,Education,3.0,2025-12-09,$87,83
+A10174,Company 174,Pro,Annual,Education,5.0,2025-09-22,$395,18
+A12242,Company 2242,Pro,Annual,Construction,22.0,2025-09-07,"$1,738",69
+A11457,Company 1457,Basic,Monthly,Health,3.0,2025-07-29,$87,62
+A10342,Company 342,Basic,Monthly,Construction,3.0,2023-11-21,$87,66
+A11032,Company 1032,Basic,Monthly,Retail,1.0,2024-10-15,$29,75
+A20104,Former Co 104,Basic,Monthly,Construction,1.0,2022-03-01,$29,65
+A11575,Company 1575,BASIC,Monthly,Professional services,5.0,2023-10-22,$145,78
+A10252,Company 252,Pro,Annual,Retail,7.0,2023-06-08,$553,67
+A10297,Company 297,Pro,Monthly,Professional services,19.0,2022-10-25,"$1,501",40
+A10545,Company 545,Basic,Monthly,Education,5.0,2022-04-29,$145,36
+A10543,Company 543,Enterprise,Annual,Education,25.0,2024-09-08,"$3,725",50
+A12277,Company 2277,Pro,Annual,Professional services,16.0,2024-03-18,"$1,264",89
+A20054,Former Co 54,Pro,Monthly,Retail,4.0,2022-03-01,$316,31
+A11346,Company 1346,Basic,Annual,Hospitality,4.0,2025-12-02,$116,62
+A10594,Company 594,Basic,Monthly,Health,1.0,2024-07-29,$29,46
+A10908,Company 908,Basic,Monthly,Education,2.0,2022-06-22,$58,74
+A11902,Company 1902,Enterprise,Annual,Retail,133.0,2025-02-14,"$19,817",40
+A10490,Company 490,Basic,Monthly,Hospitality,,2023-05-02,$29,72
+A12108,Company 2108,Basic,Monthly,Professional services,3.0,2024-12-02,$87,63
+A11960,Company 1960,basic ,month-to-month,Health,3.0,2025-04-29,$87,65
+A12240,Company 2240,Basic,Monthly,Professional services,2.0,2022-09-26,$58,71
+A12238,Company 2238,Enterprise,Monthly,Construction,106.0,2026-01-21,"$15,794",48
+A12265,Company 2265,Basic,Annual,Health,2.0,2025-05-18,$58,66
+A10394,Company 394,Basic,Monthly,Construction,4.0,2024-12-19,$116,70
+A11729,Company 1729,Basic,Annual,Retail,3.0,2023-12-02,$87,94
+A10685,Company 685,Enterprise,Annual,Education,135.0,2022-08-11,"$20,115",79
+A11320,Company 1320,Enterprise,Annual,Hospitality,131.0,2025-12-03,"$19,519",63
+A10788,Company 788,Pro,Monthly,Education,4.0,2024-02-07,$316,57
+A12323,Company 2323,Enterprise,Annual,Hospitality,59.0,2023-10-19,"$8,791",64
+A10254,Company 254,Basic,Monthly,Health,5.0,2024-08-19,$145,44
+A11848,Company 1848,Basic,Annual,Construction,4.0,2023-12-09,$116,71
+A12373,Company 2373,Basic,Monthly,Education,3.0,2025-03-06,$87,20
+A11269,Company 1269,Enterprise,Monthly,Professional services,143.0,2023-11-20,"$21,307",73
+A10475,Company 475,Basic,Monthly,Education,4.0,2026-02-08,$116,41
+A12335,Company 2335,Basic,Monthly,Hospitality,5.0,2022-05-08,$145,77
+A10408,Company 408,Basic,Monthly,Professional services,4.0,2023-01-10,$116,38
+A11875,Company 1875,Pro,Annual,Education,11.0,2025-06-03,$869,78
+A10357,Company 357,Pro,Monthly,Health,15.0,2025-11-04,"$1,185",76
+A11222,Company 1222,Basic,Monthly,Hospitality,1.0,2022-05-24,$29,39
+A10629,Company 629,Basic,Annual,Construction,2.0,2022-10-23,$58,76
+A10701,Company 701,Basic,month-to-month,Construction,2.0,2026-03-07,$58,64
+A10295,Company 295,Basic,month-to-month,Professional services,3.0,2023-04-04,$87,62
+A10709,Company 709,Basic,Monthly,Education,2.0,2026-01-05,$58,85
+A12293,Company 2293,Basic,Monthly,Education,5.0,2026-02-28,$145,33
+A10011,Company 11,Pro,Monthly,Hospitality,25.0,2023-10-17,"$1,975",64
+A10640,Company 640,Basic,Monthly,Construction,1.0,2026-03-26,$29,79
+A12321,Company 2321,Pro,Monthly,Hospitality,8.0,2023-01-17,$632,49
+A11333,Company 1333,basic ,Monthly,Education,1.0,2026-03-01,$29,47
+A12187,Company 2187,Basic,Monthly,Hospitality,3.0,2024-07-21,$87,77
+A11447,Company 1447,basic ,Monthly,Construction,3.0,2024-02-03,$87,55
+A10281,Company 281,Pro,Monthly,Education,21.0,2025-08-24,"$1,659",58
+A11036,Company 1036,BASIC,Annual,Construction,5.0,2022-03-30,$145,75
+A10946,Company 946,Pro,Monthly,Hospitality,17.0,2022-05-23,"$1,343",70
+A10516,Company 516,Pro,Annual,Health,17.0,2023-11-26,"$1,343",30
+A10922,Company 922,Basic,month-to-month,Education,3.0,2024-05-18,$87,36
+A10618,Company 618,Basic,Annual,Professional services,2.0,2025-04-21,$58,40
+A10148,Company 148,Basic,Monthly,Health,1.0,2026-03-13,$29,74
+A10397,Company 397,Pro,Annual,Hospitality,9.0,2024-07-27,$711,70
+A11810,Company 1810,Basic,Monthly,Hospitality,5.0,2022-09-09,$145,25
+A11727,Company 1727,Pro,Annual,Health,8.0,2023-11-13,$632,63
+A11351,Company 1351,Basic,Monthly,Health,4.0,2024-04-16,$116,42
+A10719,Company 719,Pro,Annual,Construction,8.0,2025-08-29,$632,67
+A11510,Company 1510,Pro,month-to-month,Hospitality,10.0,2022-04-17,$790,74
+A11601,Company 1601,Enterprise,Annual,Retail,71.0,2025-10-17,"$10,579",81
+A11773,Company 1773,Enterprise,Annual,Education,114.0,2023-11-30,"$16,986",64
+A11546,Company 1546,BASIC,Monthly,Professional services,1.0,2024-07-27,$29,79
+A12065,Company 2065,Basic,Annual,Hospitality,2.0,2025-08-24,$58,35
+A11709,Company 1709,enterprise ,Annual,Health,67.0,2024-10-16,"$9,983",60
+A11295,Company 1295,Pro,Annual,Construction,,2024-05-31,"$1,027",60
+A11723,Company 1723,Basic,Annual,Construction,2.0,2023-10-20,$58,78
+A10655,Company 655,Pro,Annual,Health,14.0,2023-11-29,"$1,106",59
+A10626,Company 626,BASIC,Monthly,Hospitality,5.0,2025-02-20,$145,62
+A10555,Company 555,Enterprise,Monthly,Retail,125.0,2022-10-02,"$18,625",73
+A11110,Company 1110,Basic,Annual,Health,4.0,2025-11-19,$116,66
+A11188,Company 1188,Enterprise,Annual,Health,27.0,2022-05-07,"$4,023",50
+A12318,Company 2318,Enterprise,Annual,Education,70.0,2026-03-29,"$10,430",79
+A11120,Company 1120,Pro,Annual,Construction,7.0,2024-09-24,$553,75
+A11144,Company 1144,Enterprise,Annual,Hospitality,37.0,2024-04-14,"$5,513",75
+A10637,Company 637,Basic,Annual,Construction,4.0,2022-07-05,$116,78
+A20101,Former Co 101,Basic,Annual,Construction,2.0,2022-03-01,$58,65
+A20045,Former Co 45,Basic,Annual,Retail,3.0,2022-03-01,$87,64
+A11217,Company 1217,Pro,Monthly,Health,5.0,2022-04-17,$395,74
+A11798,Company 1798,Enterprise,Annual,Construction,37.0,2022-11-11,"$5,513",70
+A10326,Company 326,Basic,Monthly,Health,2.0,2022-04-26,$58,77
+A11367,Company 1367,Basic,Monthly,Education,5.0,2025-08-16,$145,78
+A11132,Company 1132,Basic,Monthly,Construction,1.0,2024-01-23,$29,62
+A11179,Company 1179,Pro,Annual,Health,8.0,2022-09-25,$632,72
+A11554,Company 1554,Pro,Annual,Construction,23.0,2023-01-20,"$1,817",69
+A12295,Company 2295,Basic,Annual,Construction,3.0,2022-03-03,$87,34
+A10667,Company 667,Pro,Annual,Hospitality,10.0,2025-01-13,$790,54
+A10873,Company 873,Pro,Monthly,Retail,,2022-07-16,"$1,738",57
+A10375,Company 375,Pro,Monthly,Retail,19.0,2023-08-16,"$1,501",65
+A11854,Company 1854,Basic,Monthly,Construction,2.0,2024-02-04,$58,79
+A11646,Company 1646,Basic,Monthly,Construction,2.0,2022-05-20,$58,74
+A11053,Company 1053,Basic,Monthly,Education,4.0,2025-09-05,$116,42
+A10480,Company 480,Pro,Monthly,Construction,15.0,2024-12-14,"$1,185",72
+A10986,Company 986,Pro,Monthly,Retail,20.0,2023-04-09,"$1,580",61
+A10596,Company 596,Pro,Annual,Construction,9.0,2025-06-03,$711,75
+A11502,Company 1502,Pro,Monthly,Health,24.0,2023-11-06,"$1,896",35
+A11372,Company 1372,Pro,Annual,Hospitality,9.0,2024-10-28,$711,27
+A20039,Former Co 39,Basic,Annual,Construction,2.0,2022-03-01,$58,36
+A10720,Company 720,Pro,Annual,Construction,19.0,2024-11-18,"$1,501",87
+A11509,Company 1509,Basic,Annual,Construction,1.0,2024-06-10,$29,72
+A12294,Company 2294,pro ,Annual,Professional services,17.0,2022-11-21,"$1,343",72
+A10471,Company 471,BASIC,Annual,Hospitality,4.0,2023-02-28,$116,27
+A11386,Company 1386,Basic,Monthly,Education,5.0,2024-10-30,$145,66
+A10016,Company 16,Basic,Monthly,Construction,3.0,2025-08-07,$87,35
+A11884,Company 1884,basic ,Monthly,Construction,2.0,2024-08-18,$58,56
+A11797,Company 1797,Pro,Monthly,Professional services,22.0,2023-04-13,"$1,738",73
+A10075,Company 75,Basic,Annual,Hospitality,3.0,2023-08-19,$87,79
+A10134,Company 134,Basic,Monthly,Health,4.0,2024-06-15,$116,77
+A10001,Company 1,Basic,Monthly,Retail,5.0,2022-07-15,$145,62
+A10762,Company 762,Pro,Annual,Professional services,14.0,2022-03-30,"$1,106",71
+A10437,Company 437,Pro,Annual,Construction,6.0,2023-03-30,$474,76
+A12115,Company 2115,Pro,Monthly,Professional services,20.0,2022-08-16,"$1,580",63
+A20050,Former Co 50,Basic,Annual,Hospitality,4.0,2022-03-01,$116,85
+A10319,Company 319,PRO,Monthly,Hospitality,19.0,2023-05-10,"$1,501",55
+A11710,Company 1710,Enterprise,Monthly,Retail,23.0,2023-10-14,"$3,427",38
+A12118,Company 2118,basic ,Annual,Education,2.0,2022-10-07,$58,72
+A10931,Company 931,basic ,Monthly,Retail,2.0,2024-09-23,$58,44
+A12049,Company 2049,Enterprise,Annual,Retail,47.0,2024-12-22,"$7,003",76
+A10518,Company 518,Pro,Annual,Health,5.0,2024-01-02,$395,91
+A10689,Company 689,Pro,Annual,Education,11.0,2022-08-30,$869,90
+A11970,Company 1970,Basic,Monthly,Hospitality,2.0,2022-07-05,$58,64
+A10699,Company 699,Basic,Monthly,Hospitality,5.0,2022-06-29,$145,66
+A11345,Company 1345,Enterprise,Annual,Professional services,85.0,2023-12-27,"$12,665",83
+A10567,Company 567,Basic,Monthly,Education,4.0,2024-07-10,$116,42
+A12031,Company 2031,PRO,Monthly,Retail,20.0,2025-12-06,"$1,580",64
+A11275,Company 1275,PRO,Annual,Health,20.0,2022-07-16,"$1,580",82
+A10378,Company 378,Basic,Annual,Education,1.0,2022-08-01,$29,82
+A11191,Company 1191,Basic,Monthly,Health,,2025-10-05,$29,70
+A11558,Company 1558,Basic,Monthly,Health,4.0,2023-09-21,$116,84
+A11086,Company 1086,Enterprise,Monthly,Education,57.0,2023-11-02,"$8,493",71
+A12071,Company 2071,Basic,Monthly,Hospitality,4.0,2024-10-31,$116,72
+A10982,Company 982,BASIC,Monthly,Professional services,5.0,2024-08-09,$145,64
+A11113,Company 1113,Basic,Annual,Professional services,4.0,2022-10-27,$116,77
+A11907,Company 1907,Pro,Annual,Professional services,20.0,2025-09-11,"$1,580",51
+A11887,Company 1887,Basic,Monthly,Education,,2026-01-05,$87,73
+A11180,Company 1180,Enterprise,Annual,Hospitality,61.0,2022-01-26,"$9,089",63
+A11465,Company 1465,Basic,Annual,Hospitality,4.0,2025-11-25,$116,61
+A11618,Company 1618,Enterprise,Annual,Health,50.0,2022-11-01,"$7,450",56
+A11845,Company 1845,Pro,Monthly,Health,,2023-06-03,"$1,738",89
+A10414,Company 414,Basic,Monthly,Retail,3.0,2022-12-12,$87,73
+A12389,Company 2389,Basic,Annual,Retail,3.0,2023-11-29,$87,63
+A11698,Company 1698,Pro,Monthly,Hospitality,18.0,2025-04-27,"$1,422",73
+A20038,Former Co 38,Pro,Annual,Education,23.0,2022-03-01,"$1,817",66
+A11576,Company 1576,basic ,Annual,Construction,2.0,2023-10-12,$58,66
+A11535,Company 1535,Basic,Annual,Health,3.0,2024-12-18,$87,80
+A11007,Company 1007,BASIC,Monthly,Construction,3.0,2025-04-17,$87,39
+A10647,Company 647,Pro,Annual,Professional services,3.0,2025-02-13,$237,81
+A10706,Company 706,Pro,Monthly,Construction,13.0,2023-04-24,"$1,027",64
+A10521,Company 521,Pro,Monthly,Retail,14.0,2024-12-11,"$1,106",76
+A10717,Company 717,Basic,Monthly,Construction,1.0,2024-05-17,$29,55
+A11714,Company 1714,Basic,Monthly,Professional services,3.0,2026-03-17,$87,39
+A11154,Company 1154,Basic,Monthly,Construction,5.0,2025-02-21,$145,24
+A10924,Company 924,Basic,Annual,Hospitality,3.0,2026-02-21,$87,45
+A20056,Former Co 56,Pro,Annual,Retail,24.0,2022-03-01,"$1,896",68
+A12278,Company 2278,Pro,Monthly,Health,20.0,2023-09-25,"$1,580",76
+A10870,Company 870,Enterprise,Annual,Hospitality,98.0,2025-08-17,"$14,602",65
+A11497,Company 1497,Basic,Monthly,Retail,1.0,2025-05-07,$29,49
+A11137,Company 1137,PRO,Monthly,Construction,20.0,2025-09-23,"$1,580",73
+A12035,Company 2035,Pro,Monthly,Construction,14.0,2022-11-15,"$1,106",53
+A10767,Company 767,Basic,Monthly,Retail,4.0,2025-03-29,$116,69
+A10189,Company 189,Pro,Annual,Professional services,5.0,2023-08-23,$395,66
+A10634,Company 634,Pro,Annual,Education,19.0,2024-01-16,"$1,501",68
+A11204,Company 1204,Enterprise,Annual,Health,102.0,2024-06-27,"$15,198",67
+A10179,Company 179,Pro,Annual,Education,22.0,2023-05-23,"$1,738",64
+A10149,Company 149,Basic,Monthly,Retail,5.0,2023-05-08,$145,67
+A11121,Company 1121,Basic,Monthly,Health,1.0,2023-04-15,$29,80
+A11778,Company 1778,Enterprise,Monthly,Education,33.0,2022-01-02,"$4,917",62
+A12113,Company 2113,PRO,Annual,Construction,24.0,2026-02-24,"$1,896",30
+A20112,Former Co 112,Pro,Monthly,Professional services,8.0,2022-03-01,$632,70
+A11728,Company 1728,Pro,Annual,Professional services,24.0,2022-02-07,"$1,896",57
+A10863,Company 863,Enterprise,Annual,Hospitality,145.0,2023-04-25,"$21,605",62
+A12360,Company 2360,PRO,month-to-month,Hospitality,17.0,2024-05-03,"$1,343",74
+A11656,Company 1656,Basic,Annual,Education,4.0,2023-06-19,$116,60
+A11616,Company 1616,Pro,Monthly,Retail,13.0,2022-03-07,"$1,027",67
+A10345,Company 345,Basic,Monthly,Health,2.0,2022-04-24,$58,41
+A12361,Company 2361,Basic,Monthly,Retail,2.0,2024-06-14,$58,40
+A11274,Company 1274,ENTERPRISE,Annual,Professional services,35.0,2024-10-27,"$5,215",42
+A11319,Company 1319,basic ,month-to-month,Health,3.0,2023-06-16,$87,71
+A11660,Company 1660,Pro,Annual,Retail,21.0,2025-11-24,"$1,659",69
+A10050,Company 50,Basic,Annual,Professional services,4.0,2023-07-27,$116,80
+A12132,Company 2132,Basic,Monthly,Professional services,4.0,2022-05-04,$116,76
+A11807,Company 1807,pro ,Annual,Construction,3.0,2026-02-18,$237,72
+A10968,Company 968,Enterprise,Annual,Construction,65.0,2022-07-12,"$9,685",87
+A10262,Company 262,Basic,Monthly,Professional services,5.0,2025-08-02,$145,20
+A10120,Company 120,Enterprise,Monthly,Professional services,142.0,2025-03-26,"$21,158",51
+A10987,Company 987,BASIC,month-to-month,Health,2.0,2024-09-26,$58,67
+A11316,Company 1316,Pro,Monthly,Retail,7.0,2022-04-12,$553,59
+A11815,Company 1815,Basic,Monthly,Retail,5.0,2025-05-31,$145,69
+A10219,Company 219,Basic,Monthly,Health,5.0,2022-08-07,$145,43
+A10267,Company 267,Basic,Monthly,Professional services,5.0,2024-03-06,$145,100
+A11392,Company 1392,Enterprise,Annual,Construction,97.0,2024-01-14,"$14,453",67
+A11216,Company 1216,Pro,Annual,Education,4.0,2025-06-10,$316,67
+A10843,Company 843,Enterprise,Annual,Construction,113.0,2022-10-21,"$16,837",96
+A10290,Company 290,Pro,Monthly,Professional services,23.0,2024-09-15,"$1,817",71
+A10692,Company 692,Enterprise,Annual,Education,143.0,2025-06-01,"$21,307",66
+A10697,Company 697,Enterprise,Annual,Construction,97.0,2025-09-10,"$14,453",74
+A11285,Company 1285,BASIC,Monthly,Education,1.0,2025-11-02,$29,73
+A10478,Company 478,Pro,Annual,Health,7.0,2023-05-09,$553,68
+A11413,Company 1413,Basic,Annual,Retail,5.0,2025-12-10,$145,39
+A10716,Company 716,BASIC,Monthly,Retail,4.0,2023-05-25,$116,62
+A12264,Company 2264,Enterprise,Annual,Health,129.0,2023-05-31,"$19,221",54
+A11570,Company 1570,Basic,month-to-month,Health,3.0,2025-07-25,$87,66
+A10074,Company 74,BASIC,Monthly,Health,4.0,2025-10-14,$116,65
+A11210,Company 1210,Pro,Monthly,Construction,19.0,2025-07-03,"$1,501",45
+A10574,Company 574,Basic,Annual,Education,5.0,2025-06-25,$145,71
+A12305,Company 2305,Pro,Annual,Professional services,,2025-06-01,"$1,580",62
+A11456,Company 1456,Pro,Annual,Construction,13.0,2023-06-24,"$1,027",76
+A11538,Company 1538,basic ,Monthly,Health,2.0,2025-09-22,$58,68
+A11803,Company 1803,Enterprise,Annual,Professional services,115.0,2024-04-03,"$17,135",90
+A11620,Company 1620,Pro,Monthly,Retail,19.0,2026-01-27,"$1,501",78
+A10773,Company 773,Pro,Monthly,Health,15.0,2025-10-05,"$1,185",71
+A20070,Former Co 70,Pro,Monthly,Retail,11.0,2022-03-01,$869,69
+A11035,Company 1035,PRO,Annual,Health,23.0,2023-09-18,"$1,817",65
+A11789,Company 1789,Basic,Annual,Retail,3.0,2024-09-05,$87,67
+A10317,Company 317,Enterprise,Annual,Education,137.0,2023-01-17,"$20,413",80
+A10963,Company 963,Pro,Monthly,Hospitality,12.0,2025-05-04,$948,73
+A10654,Company 654,Basic,Annual,Education,4.0,2025-03-25,$116,63
+A11020,Company 1020,Pro,Annual,Professional services,19.0,2025-08-13,"$1,501",79
+A11249,Company 1249,Pro,Monthly,Education,12.0,2024-08-08,$948,61
+A12203,Company 2203,Basic,month-to-month,Health,3.0,2023-06-03,$87,63
+A11866,Company 1866,Enterprise,Monthly,Education,83.0,2023-03-02,"$12,367",58
+A11692,Company 1692,Pro,Annual,Retail,23.0,2024-12-24,"$1,817",77
+A11233,Company 1233,Pro,month-to-month,Retail,21.0,2025-04-30,"$1,659",28
+A20109,Former Co 109,Basic,Monthly,Hospitality,5.0,2022-03-01,$145,86
+A10955,Company 955,BASIC,Monthly,Professional services,2.0,2022-03-26,$58,70
+A11925,Company 1925,Pro,Monthly,Hospitality,10.0,2023-06-01,$790,56
+A11489,Company 1489,Basic,Annual,Hospitality,3.0,2024-04-24,$87,45
+A11203,Company 1203,Pro,Annual,Retail,,2025-10-30,"$1,422",92
+A10901,Company 901,Basic,Monthly,Construction,3.0,2023-09-13,$87,33
+A11670,Company 1670,BASIC,Monthly,Construction,4.0,2025-11-01,$116,30
+A10513,Company 513,Basic,Monthly,Retail,3.0,2024-08-28,$87,66
+A11336,Company 1336,Enterprise,Annual,Professional services,123.0,2023-09-01,"$18,327",60
+A10440,Company 440,Pro,Annual,Retail,4.0,2023-10-18,$316,79
+A10621,Company 621,Basic,Annual,Retail,2.0,2022-07-09,$58,62
+A11184,Company 1184,Enterprise,Annual,Education,80.0,2022-04-16,"$11,920",56
+A10983,Company 983,Enterprise,Annual,Professional services,118.0,2025-05-01,"$17,582",70
+A11993,Company 1993,Pro,Annual,Retail,15.0,2025-10-16,"$1,185",75
+A11400,Company 1400,Enterprise,Annual,Construction,40.0,2022-01-11,"$5,960",79
+A10205,Company 205,Pro,Annual,Professional services,11.0,2022-01-26,$869,31
+A12036,Company 2036,Pro,month-to-month,Professional services,6.0,2024-01-03,$474,23
+A11312,Company 1312,Pro,Annual,Education,10.0,2023-11-06,$790,58
+A10056,Company 56,Pro,Monthly,Health,19.0,2022-07-22,"$1,501",90
+A11708,Company 1708,Basic,Monthly,Hospitality,5.0,2022-07-09,$145,62
+A11408,Company 1408,Basic,Annual,Health,2.0,2025-10-12,$58,73
+A10500,Company 500,Enterprise,Annual,Retail,22.0,2023-01-11,"$3,278",30
+A11159,Company 1159,Basic,Monthly,Professional services,4.0,2024-03-30,$116,42
+A11985,Company 1985,Pro,Monthly,Retail,8.0,2024-09-25,$632,68
+A11255,Company 1255,Basic,Monthly,Professional services,5.0,2023-10-31,$145,81
+A10531,Company 531,Basic,Monthly,Hospitality,5.0,2024-03-28,$145,72
+A10425,Company 425,Basic,Monthly,Hospitality,3.0,2023-05-11,$87,74
+A11674,Company 1674,Pro,Monthly,Construction,11.0,2024-09-28,$869,74
+A10741,Company 741,Basic,Monthly,Professional services,5.0,2025-04-01,$145,66
+A12231,Company 2231,Pro,Monthly,Construction,20.0,2022-01-23,"$1,580",41
+A12275,Company 2275,Basic,Monthly,Retail,3.0,2025-09-13,$87,36
+A11334,Company 1334,Pro,Annual,Health,6.0,2026-03-24,$474,72
+A10589,Company 589,Basic,Monthly,Retail,4.0,2024-11-24,$116,66
+A10237,Company 237,Enterprise,Annual,Construction,145.0,2026-03-20,"$21,605",66
+A11260,Company 1260,pro ,Annual,Professional services,22.0,2023-01-06,"$1,738",84
+A11450,Company 1450,Basic,Monthly,Hospitality,3.0,2023-02-04,$87,81
+A11164,Company 1164,Basic,Monthly,Hospitality,2.0,2022-02-13,$58,59
+A11173,Company 1173,Pro,Monthly,Construction,14.0,2023-11-14,"$1,106",69
+A11605,Company 1605,Pro,Monthly,Retail,16.0,2025-09-03,"$1,264",86
+A10605,Company 605,PRO,Monthly,Hospitality,15.0,2024-01-26,"$1,185",75
+A20059,Former Co 59,PRO,Annual,Education,13.0,2022-03-01,"$1,027",57
+A10175,Company 175,Basic,Monthly,Retail,5.0,2022-05-25,$145,36
+A11737,Company 1737,Pro,Monthly,Retail,15.0,2025-12-28,"$1,185",59
+A11034,Company 1034,Basic,Monthly,Hospitality,2.0,2023-12-11,$58,30
+A11213,Company 1213,Basic,Annual,Hospitality,2.0,2024-09-02,$58,54
+A11783,Company 1783,Pro,month-to-month,Education,11.0,2025-10-22,$869,71
+A11480,Company 1480,Basic,Monthly,Construction,3.0,2023-02-22,$87,72
+A11941,Company 1941,Basic,Monthly,Professional services,1.0,2023-11-28,$29,72
+A11434,Company 1434,Pro,Monthly,Education,21.0,2025-01-25,"$1,659",82
+A12055,Company 2055,Basic,month-to-month,Professional services,2.0,2025-01-07,$58,70
+A11390,Company 1390,Enterprise,Annual,Hospitality,47.0,2026-01-10,"$7,003",80
+A11341,Company 1341,Basic,month-to-month,Education,3.0,2025-07-27,$87,80
+A11517,Company 1517,Basic,Monthly,Professional services,1.0,2022-01-04,$29,74
+A12090,Company 2090,Pro,Monthly,Education,6.0,2023-06-09,$474,19
+A11695,Company 1695,Pro,Annual,Retail,17.0,2022-04-17,"$1,343",68
+A12109,Company 2109,Pro,Annual,Education,8.0,2022-08-07,$632,70
+A10152,Company 152,Basic,Annual,Construction,1.0,2025-05-05,$29,65
+A11582,Company 1582,Pro,Annual,Professional services,23.0,2025-05-15,"$1,817",76
+A20113,Former Co 113,Pro,Annual,Education,3.0,2022-03-01,$237,71
+A10211,Company 211,Pro,Annual,Hospitality,17.0,2024-04-20,"$1,343",59
+A12354,Company 2354,Enterprise,Monthly,Professional services,63.0,2024-12-10,"$9,387",77
+A12083,Company 2083,Pro,Monthly,Health,7.0,2026-02-15,$553,38
+A10859,Company 859,Enterprise,Annual,Retail,138.0,2024-04-05,"$20,562",62
+A12356,Company 2356,Pro,Monthly,Hospitality,20.0,2022-01-09,"$1,580",62
+A10348,Company 348,Basic,month-to-month,Construction,,2025-01-03,$116,64
+A11776,Company 1776,Basic,Monthly,Health,5.0,2022-09-29,$145,67
+A12319,Company 2319,Basic,Annual,Education,3.0,2023-03-14,$87,55
+A20046,Former Co 46,Pro,Annual,Retail,4.0,2022-03-01,$316,63
+A10883,Company 883,Pro,Annual,Construction,,2024-09-23,"$1,264",52
+A20026,Former Co 26,Pro,Annual,Education,23.0,2022-03-01,"$1,817",66
+A20064,Former Co 64,Pro,Annual,Retail,18.0,2022-03-01,"$1,422",64
+A12392,Company 2392,Pro,Annual,Professional services,3.0,2024-12-07,$237,64
+A10264,Company 264,Pro,Monthly,Professional services,12.0,2025-09-15,$948,77
+A10291,Company 291,Pro,Annual,Hospitality,14.0,2024-05-29,"$1,106",58
+A10253,Company 253,Basic,Annual,Education,1.0,2025-11-12,$29,50
+A11908,Company 1908,Basic,Annual,Education,5.0,2023-06-27,$145,61
+A11623,Company 1623,Basic,Annual,Construction,1.0,2022-06-22,$29,67
+A12204,Company 2204,Basic,Monthly,Professional services,3.0,2024-01-18,$87,70
+A11178,Company 1178,basic ,Monthly,Hospitality,1.0,2024-05-07,$29,78
+A11430,Company 1430,Pro,Annual,Health,20.0,2022-07-12,"$1,580",56
+A10022,Company 22,Basic,Monthly,Retail,1.0,2025-03-06,$29,33
+A11991,Company 1991,Basic,Monthly,Professional services,1.0,2025-06-24,$29,66
+A12222,Company 2222,Enterprise,Annual,Professional services,48.0,2022-06-29,"$7,152",50
+A10700,Company 700,Basic,Monthly,Hospitality,5.0,2026-03-30,$145,80
+A10881,Company 881,Pro,Annual,Construction,11.0,2024-11-18,$869,43
+A10338,Company 338,Pro,Monthly,Health,20.0,2024-05-15,"$1,580",82
+A12191,Company 2191,Basic,Annual,Retail,3.0,2022-04-28,$87,70
+A11430,Company 1430,Pro,Annual,Health,20.0,2022-07-12,"$1,580",56
+A11933,Company 1933,Basic,Monthly,Construction,1.0,2025-11-05,$29,34
+A11282,Company 1282,Pro,Monthly,Health,6.0,2022-03-21,$474,52
+A10227,Company 227,Basic,month-to-month,Retail,1.0,2023-07-11,$29,60
+A20095,Former Co 95,Pro,month-to-month,Health,6.0,2022-03-01,$474,57
+A11487,Company 1487,Pro,Annual,Construction,24.0,2023-12-15,"$1,896",97
+A10107,Company 107,Pro,Annual,Education,15.0,2026-02-11,"$1,185",73
+A11388,Company 1388,Pro,Annual,Construction,19.0,2022-06-09,"$1,501",49
+A11404,Company 1404,Basic,Monthly,Construction,5.0,2022-06-03,$145,52
+A11451,Company 1451,Basic,Monthly,Professional services,5.0,2022-12-30,$145,62
+A12362,Company 2362,Basic,Monthly,Hospitality,5.0,2023-06-03,$145,77
+A20119,Former Co 119,Enterprise,Monthly,Construction,24.0,2022-03-01,"$3,576",80
+A11680,Company 1680,Basic,month-to-month,Education,4.0,2022-07-04,$116,77
+A11189,Company 1189,Basic,Monthly,Hospitality,5.0,2024-12-15,$145,59
+A10857,Company 857,Pro,month-to-month,Professional services,7.0,2024-02-06,$553,84
+A10592,Company 592,Basic,Monthly,Education,4.0,2023-01-16,$116,53
+A11634,Company 1634,ENTERPRISE,Annual,Hospitality,112.0,2024-08-09,"$16,688",67
+A11031,Company 1031,basic ,Monthly,Professional services,3.0,2023-11-25,$87,44
+A11548,Company 1548,Pro,Monthly,Health,6.0,2024-04-19,$474,83
+A10030,Company 30,Basic,Monthly,Professional services,5.0,2022-03-30,$145,57
+A10010,Company 10,Basic,Monthly,Construction,5.0,2023-08-13,$145,46
+A11628,Company 1628,Basic,Monthly,Retail,2.0,2025-11-04,$58,57
+A10438,Company 438,Pro,Monthly,Construction,3.0,2023-01-25,$237,52
+A11366,Company 1366,PRO,Monthly,Hospitality,4.0,2023-02-21,$316,26
+A10971,Company 971,Pro,Annual,Education,17.0,2023-09-15,"$1,343",80
+A10710,Company 710,basic ,Monthly,Retail,1.0,2022-07-16,$29,37
+A11984,Company 1984,Basic,Monthly,Hospitality,1.0,2023-04-03,$29,53
+A11482,Company 1482,Basic,month-to-month,Professional services,4.0,2023-11-11,$116,71
+A11987,Company 1987,Pro,Annual,Retail,10.0,2022-06-19,$790,59
+A10669,Company 669,Enterprise,Annual,Construction,26.0,2022-04-24,"$3,874",57
+A10866,Company 866,Basic,Monthly,Health,2.0,2025-10-31,$58,60
+A11192,Company 1192,Pro,Monthly,Education,17.0,2024-03-31,"$1,343",61
+A10845,Company 845,Basic,Annual,Education,3.0,2024-05-21,$87,82
+A10125,Company 125,Basic,Monthly,Retail,3.0,2024-12-07,$87,65
+A10257,Company 257,Basic,Annual,Construction,4.0,2023-04-23,$116,27
+A12273,Company 2273,Pro,Monthly,Health,7.0,2024-01-14,$553,43
+A11976,Company 1976,Enterprise,Monthly,Retail,133.0,2023-04-05,"$19,817",20
+A11926,Company 1926,Basic,Monthly,Construction,3.0,2023-03-31,$87,79
+A11337,Company 1337,Pro,Annual,Construction,4.0,2023-04-14,$316,37
+A12023,Company 2023,Enterprise,month-to-month,Health,122.0,2025-10-02,"$18,178",22
+A11160,Company 1160,Pro,Annual,Construction,,2024-03-11,$632,81
+A11028,Company 1028,pro ,Monthly,Construction,12.0,2023-02-11,$948,68
+A11059,Company 1059,BASIC,Monthly,Construction,1.0,2024-11-25,$29,92
+A10198,Company 198,Pro,Annual,Hospitality,25.0,2024-09-05,"$1,975",78
+A10628,Company 628,Pro,Monthly,Retail,21.0,2023-12-12,"$1,659",69
+A10409,Company 409,Basic,Monthly,Hospitality,1.0,2025-09-21,$29,70
+A12337,Company 2337,Basic,Annual,Education,4.0,2024-06-21,$116,78
+A11740,Company 1740,Pro,Monthly,Retail,15.0,2023-06-24,"$1,185",49
+A12080,Company 2080,Pro,Monthly,Education,6.0,2025-02-08,$474,72
+A11198,Company 1198,Basic,Monthly,Construction,4.0,2023-06-15,$116,77
+A10282,Company 282,Basic,Monthly,Professional services,4.0,2023-10-27,$116,55
+A12175,Company 2175,basic ,Monthly,Hospitality,4.0,2024-09-19,$116,72
+A10839,Company 839,Basic,Monthly,Retail,1.0,2024-07-17,$29,77
+A11493,Company 1493,Basic,Monthly,Retail,3.0,2024-07-30,$87,84
+A11226,Company 1226,Basic,Monthly,Hospitality,1.0,2025-05-04,$29,38
+A10639,Company 639,Pro,Annual,Professional services,18.0,2025-06-24,"$1,422",83
+A11619,Company 1619,Pro,Annual,Professional services,24.0,2024-02-14,"$1,896",52
+A10631,Company 631,Basic,Annual,Retail,3.0,2023-03-27,$87,69
+A11201,Company 1201,Basic,Monthly,Health,5.0,2023-09-01,$145,75
+A11299,Company 1299,Enterprise,Annual,Professional services,92.0,2024-01-10,"$13,708",66
+A12041,Company 2041,Basic,Monthly,Retail,3.0,2022-06-11,$87,76
+A10412,Company 412,Basic,Monthly,Retail,2.0,2022-12-09,$58,78
+A10013,Company 13,Pro,Monthly,Education,12.0,2025-11-07,$948,76
+A10483,Company 483,Basic,Monthly,Health,5.0,2024-05-11,$145,77
+A20110,Former Co 110,Pro,Annual,Health,19.0,2022-03-01,"$1,501",76
+A11058,Company 1058,Pro,Monthly,Retail,13.0,2024-06-18,"$1,027",79
+A10475,Company 475,Basic,Monthly,Education,4.0,2026-02-08,$116,41
+A12230,Company 2230,Pro,Annual,Professional services,15.0,2023-09-17,"$1,185",71
+A11562,Company 1562,Basic,Monthly,Hospitality,3.0,2022-04-26,$87,83
+A11639,Company 1639,Basic,Annual,Professional services,2.0,2023-11-17,$58,57
+A10656,Company 656,Enterprise,Annual,Professional services,31.0,2022-11-28,"$4,619",70
+A11141,Company 1141,Enterprise,Annual,Education,67.0,2025-05-10,"$9,983",71
+A10536,Company 536,Basic,Monthly,Professional services,1.0,2023-12-29,$29,76
+A10967,Company 967,Basic,Monthly,Retail,1.0,2023-07-31,$29,76
+A12206,Company 2206,Basic,month-to-month,Health,3.0,2024-10-13,$87,89
+A20055,Former Co 55,Pro,Annual,Health,9.0,2022-03-01,$711,68
+A11665,Company 1665,Basic,Annual,Retail,1.0,2022-09-17,$29,85
+A10602,Company 602,Pro,Monthly,Education,13.0,2023-12-30,"$1,027",65
+A11647,Company 1647,Basic,Annual,Retail,1.0,2025-10-25,$29,70
+A11662,Company 1662,Basic,Monthly,Professional services,,2022-11-10,$29,88
+A12033,Company 2033,Basic,Monthly,Education,1.0,2023-07-12,$29,72
+A10163,Company 163,Pro,Monthly,Hospitality,18.0,2024-09-10,"$1,422",80
+A11135,Company 1135,Basic,Monthly,Professional services,1.0,2025-03-15,$29,59
+A11368,Company 1368,Pro,Annual,Hospitality,4.0,2024-10-18,$316,87
+A11593,Company 1593,Pro,Monthly,Education,12.0,2023-03-01,$948,60
+A11458,Company 1458,BASIC,Monthly,Health,2.0,2026-03-26,$58,29
+A10482,Company 482,Basic,Annual,Health,3.0,2024-01-08,$87,52
+A11244,Company 1244,Pro,Annual,Construction,25.0,2022-07-05,"$1,975",65
+A12081,Company 2081,Basic,Monthly,Education,3.0,2023-11-06,$87,79
+A10130,Company 130,basic ,Monthly,Hospitality,4.0,2022-05-23,$116,75
+A12070,Company 2070,Basic,Annual,Education,3.0,2022-01-21,$87,76
+A11063,Company 1063,Pro,Monthly,Professional services,14.0,2022-12-10,"$1,106",46
+A10233,Company 233,Pro,Monthly,Education,23.0,2022-06-07,"$1,817",82
+A11362,Company 1362,Basic,Monthly,Hospitality,3.0,2024-06-05,$87,68
+A12039,Company 2039,Basic,Monthly,Education,4.0,2024-07-30,$116,19
+A12216,Company 2216,Basic,Monthly,Hospitality,5.0,2022-08-23,$145,27
+A12160,Company 2160,Basic,Monthly,Retail,2.0,2022-06-01,$58,63
+A10072,Company 72,Pro,Monthly,Professional services,20.0,2025-12-27,"$1,580",73
+A10514,Company 514,Basic,Monthly,Hospitality,5.0,2025-03-19,$145,86
+A12079,Company 2079,Enterprise,Annual,Health,78.0,2024-07-08,"$11,622",63
+A11539,Company 1539,Basic,Monthly,Education,3.0,2025-05-26,$87,79
+A11578,Company 1578,Basic,Monthly,Retail,5.0,2024-10-25,$145,46
+A12162,Company 2162,Enterprise,month-to-month,Professional services,105.0,2022-06-08,"$15,645",85
+A10012,Company 12,Basic,Monthly,Education,1.0,2025-01-27,$29,74
+A11471,Company 1471,Basic,Monthly,Retail,3.0,2023-05-13,$87,75
+A12320,Company 2320,Basic,Monthly,Health,,2022-07-23,$58,51
+A20001,Former Co 1,basic ,month-to-month,Construction,2.0,2022-03-01,$58,31
+A12274,Company 2274,Basic,Monthly,Retail,5.0,2023-04-07,$145,84
+A10208,Company 208,Basic,Annual,Construction,3.0,2022-09-29,$87,72
+A10303,Company 303,Enterprise,Annual,Professional services,23.0,2022-12-05,"$3,427",68
+A11600,Company 1600,Pro,Annual,Retail,10.0,2022-08-09,$790,75
+A10620,Company 620,Basic,Monthly,Professional services,3.0,2023-03-13,$87,70
+A10865,Company 865,Basic,Monthly,Health,5.0,2025-11-04,$145,79
+A12155,Company 2155,Pro,Monthly,Professional services,22.0,2023-08-02,"$1,738",68
+A10565,Company 565,Pro,Annual,Professional services,8.0,2022-11-23,$632,70
+A11533,Company 1533,Basic,Monthly,Professional services,3.0,2024-05-04,$87,65
+A10693,Company 693,Basic,Monthly,Professional services,1.0,2023-06-15,$29,70
+A11882,Company 1882,Basic,Monthly,Education,5.0,2022-04-16,$145,49
+A12357,Company 2357,Pro,Monthly,Health,17.0,2023-07-30,"$1,343",22
+A11668,Company 1668,BASIC,Monthly,Hospitality,4.0,2022-04-15,$116,80
+A11015,Company 1015,Enterprise,Annual,Retail,127.0,2022-05-16,"$18,923",60
+A20018,Former Co 18,Basic,month-to-month,Hospitality,5.0,2022-03-01,$145,87
+A11906,Company 1906,Basic,Annual,Health,4.0,2022-08-30,$116,78
+A10340,Company 340,Enterprise,Annual,Retail,51.0,2024-10-18,"$7,599",72
+A10811,Company 811,Pro,Annual,Hospitality,5.0,2022-01-14,$395,16
+A11370,Company 1370,Basic,Monthly,Hospitality,4.0,2025-11-26,$116,92
+A10153,Company 153,Basic,Monthly,Hospitality,1.0,2022-02-01,$29,81
+A11328,Company 1328,Basic,Monthly,Education,,2022-05-21,$87,27
+A10042,Company 42,Pro,Annual,Construction,7.0,2025-08-21,$553,77
+A11240,Company 1240,BASIC,Monthly,Hospitality,5.0,2023-11-01,$145,74
+A11418,Company 1418,Basic,Monthly,Education,1.0,2022-09-26,$29,71
+A10878,Company 878,Basic,Monthly,Retail,5.0,2025-07-08,$145,35
+A11949,Company 1949,Pro,Annual,Education,24.0,2023-03-21,"$1,896",60
+A12182,Company 2182,Basic,Monthly,Retail,3.0,2024-01-28,$87,33
+A11483,Company 1483,Pro,Annual,Professional services,6.0,2024-03-26,$474,67
+A10359,Company 359,BASIC,Monthly,Education,5.0,2026-03-15,$145,63
+A10055,Company 55,Basic,Monthly,Hospitality,3.0,2025-11-16,$87,45
+A10879,Company 879,Basic,Monthly,Professional services,5.0,2023-07-04,$145,70
+A11318,Company 1318,Pro,Monthly,Education,14.0,2025-03-26,"$1,106",67
+A10026,Company 26,Basic,Monthly,Professional services,1.0,2022-05-10,$29,43
+A10680,Company 680,Basic,Monthly,Education,2.0,2024-10-11,$58,54
+A11238,Company 1238,Pro,Monthly,Construction,17.0,2024-08-24,"$1,343",88
+A11513,Company 1513,Pro,Annual,Education,8.0,2024-02-10,$632,30
+A10135,Company 135,Basic,month-to-month,Hospitality,5.0,2022-09-26,$145,40
+A11534,Company 1534,Pro,Annual,Construction,24.0,2025-05-18,"$1,896",32
+A11377,Company 1377,Basic,Annual,Retail,3.0,2023-12-12,$87,87
+A12365,Company 2365,Basic,Annual,Construction,5.0,2023-07-07,$145,83
+A11000,Company 1000,Basic,Monthly,Health,5.0,2024-11-23,$145,41
+A11862,Company 1862,Pro,Annual,Education,22.0,2022-05-22,"$1,738",72
+A11064,Company 1064,Basic,Annual,Professional services,3.0,2025-10-25,$87,41
+A10396,Company 396,Pro,Monthly,Education,3.0,2022-01-28,$237,82
+A20083,Former Co 83,Basic,Monthly,Professional services,4.0,2022-03-01,$116,82
+A10053,Company 53,Basic,Monthly,Construction,3.0,2024-05-06,$87,66
+A10178,Company 178,Basic,Monthly,Hospitality,4.0,2022-09-21,$116,63
+A10507,Company 507,Basic,Monthly,Hospitality,4.0,2025-12-27,$116,50
+A10300,Company 300,Pro,Monthly,Education,7.0,2022-05-03,$553,62
+A11552,Company 1552,Basic,Monthly,Retail,4.0,2022-09-24,$116,80
+A11663,Company 1663,Basic,month-to-month,Education,1.0,2022-07-24,$29,77
+A20010,Former Co 10,Basic,Monthly,Construction,1.0,2022-03-01,$29,36
+A11001,Company 1001,Pro,Monthly,Health,20.0,2024-08-23,"$1,580",72
+A10078,Company 78,Basic,Monthly,Health,1.0,2024-03-18,$29,68
+A10995,Company 995,Pro,Annual,Hospitality,20.0,2022-03-07,"$1,580",71
+A10726,Company 726,Pro,month-to-month,Education,6.0,2022-04-12,$474,78
+A10228,Company 228,Basic,Monthly,Education,4.0,2022-01-30,$116,66
+A10818,Company 818,Basic,Annual,Professional services,2.0,2025-02-05,$58,80
+A11397,Company 1397,Basic,Monthly,Construction,3.0,2022-09-17,$87,66
+A10988,Company 988,Pro,month-to-month,Education,7.0,2025-12-21,$553,31
+A10029,Company 29,Pro,Annual,Hospitality,24.0,2026-02-14,"$1,896",73
+A11657,Company 1657,Pro,Annual,Construction,11.0,2022-03-31,$869,63
+A10561,Company 561,Basic,Annual,Construction,5.0,2026-02-19,$145,68
+A10225,Company 225,Basic,Monthly,Construction,3.0,2022-11-21,$87,76
+A10005,Company 5,Basic,Monthly,Hospitality,5.0,2023-04-25,$145,30
+A11227,Company 1227,Enterprise,Annual,Construction,88.0,2023-10-10,"$13,112",67
+A10444,Company 444,Pro,Monthly,Professional services,12.0,2023-02-22,$948,81
+A10032,Company 32,Pro,Annual,Professional services,12.0,2022-11-15,$948,53
+A10965,Company 965,Basic,Annual,Health,3.0,2026-02-21,$87,73
+A11681,Company 1681,Basic,Monthly,Retail,4.0,2022-12-18,$116,24
+A10893,Company 893,Basic,Annual,Health,5.0,2023-11-17,$145,53
+A10668,Company 668,Basic,Monthly,Hospitality,3.0,2023-05-03,$87,77
+A11358,Company 1358,Pro,Annual,Retail,17.0,2024-06-11,"$1,343",85
+A11406,Company 1406,Basic,Monthly,Professional services,3.0,2023-05-22,$87,44
+A12179,Company 2179,Pro,Monthly,Professional services,13.0,2023-02-07,"$1,027",68
+A11396,Company 1396,Basic,Annual,Health,2.0,2023-04-22,$58,76
+A10151,Company 151,Enterprise,Annual,Health,124.0,2025-01-27,"$18,476",68
+A12272,Company 2272,Enterprise,Annual,Construction,100.0,2022-10-27,"$14,900",78
+A10222,Company 222,Basic,Annual,Education,3.0,2023-12-11,$87,78
+A12124,Company 2124,Basic,Monthly,Professional services,5.0,2023-01-25,$145,77
+A10702,Company 702,Pro,Monthly,Professional services,9.0,2024-04-14,$711,68
+A11666,Company 1666,Basic,Annual,Health,4.0,2023-08-04,$116,65
+A11444,Company 1444,Basic,Monthly,Education,5.0,2023-12-03,$145,80
+A10854,Company 854,Basic,Monthly,Education,4.0,2022-12-10,$116,71
+A11832,Company 1832,Pro,Monthly,Hospitality,3.0,2024-03-24,$237,64
+A11586,Company 1586,Pro,Annual,Hospitality,8.0,2024-05-31,$632,59
+A11525,Company 1525,Pro,Annual,Retail,12.0,2025-12-14,$948,63
+A10113,Company 113,Basic,Annual,Health,1.0,2022-09-02,$29,70
+A12096,Company 2096,Basic,Annual,Education,5.0,2022-06-04,$145,62
+A11100,Company 1100,Pro,Monthly,Education,20.0,2025-02-06,"$1,580",75
+A10206,Company 206,Pro,Monthly,Hospitality,19.0,2025-08-02,"$1,501",65
+A12164,Company 2164,Basic,Monthly,Professional services,4.0,2024-02-24,$116,65
+A11147,Company 1147,Basic,Annual,Retail,5.0,2022-03-04,$145,77
+A11821,Company 1821,Pro,Annual,Health,19.0,2025-05-18,"$1,501",73
+A11410,Company 1410,Basic,Annual,Hospitality,5.0,2026-02-14,$145,63
+A10889,Company 889,BASIC,Monthly,Health,4.0,2025-09-05,$116,31
+A11328,Company 1328,Basic,Monthly,Education,,2022-05-21,$87,27
+A10899,Company 899,Basic,Annual,Hospitality,5.0,2023-05-28,$145,81
+A10832,Company 832,Basic,Annual,Retail,1.0,2024-01-12,$29,72
+A11245,Company 1245,basic ,Monthly,Health,3.0,2024-01-20,$87,86
+A20035,Former Co 35,Basic,Monthly,Professional services,4.0,2022-03-01,$116,55
+A11241,Company 1241,Pro,Annual,Health,9.0,2023-06-29,$711,68
+A11982,Company 1982,Basic,Annual,Construction,5.0,2024-04-12,$145,77
+A10869,Company 869,Pro,month-to-month,Retail,16.0,2024-04-06,"$1,264",74
+A11659,Company 1659,Basic,Monthly,Construction,2.0,2024-09-12,$58,77
+A10673,Company 673,Enterprise,Annual,Hospitality,,2023-10-30,"$10,132",35
+A11374,Company 1374,Basic,Monthly,Retail,1.0,2023-09-01,$29,34
+A11676,Company 1676,Basic,Monthly,Hospitality,1.0,2024-12-23,$29,74
+A12215,Company 2215,Pro,Monthly,Retail,5.0,2022-11-18,$395,66
+A10139,Company 139,Pro,Annual,Professional services,6.0,2023-06-09,$474,74
+A10489,Company 489,Enterprise,Annual,Professional services,52.0,2024-06-16,"$7,748",69
+A10913,Company 913,Pro,Annual,Health,23.0,2025-03-28,"$1,817",77
+A11615,Company 1615,Basic,Annual,Hospitality,2.0,2023-11-09,$58,66
+A11671,Company 1671,Basic,Monthly,Education,3.0,2024-05-13,$87,70
+A11898,Company 1898,Basic,Monthly,Construction,4.0,2024-10-21,$116,80
+A12184,Company 2184,Pro,Annual,Health,24.0,2025-02-14,"$1,896",61
+A10812,Company 812,Pro,Monthly,Retail,6.0,2025-02-11,$474,78
+A10214,Company 214,Basic,Monthly,Education,5.0,2025-08-25,$145,70
+A11943,Company 1943,Basic,Monthly,Health,3.0,2022-12-04,$87,63
+A10314,Company 314,Basic,Monthly,Hospitality,3.0,2024-05-28,$87,73
+A10416,Company 416,Basic,Monthly,Professional services,3.0,2025-02-17,$87,44
+A11029,Company 1029,basic ,Annual,Retail,3.0,2024-10-21,$87,76
+A12086,Company 2086,Basic,Monthly,Professional services,1.0,2025-11-01,$29,62
+A12101,Company 2101,Pro,Monthly,Retail,13.0,2022-09-20,"$1,027",67
+A10136,Company 136,Pro,Monthly,Education,11.0,2022-12-31,$869,69
+A10746,Company 746,Basic,Monthly,Health,1.0,2026-03-23,$29,68
+A11474,Company 1474,pro ,Annual,Health,9.0,2025-07-18,$711,69
+A11122,Company 1122,Pro,Annual,Retail,12.0,2023-05-03,$948,61
+A10793,Company 793,Pro,Monthly,Professional services,22.0,2026-03-01,"$1,738",76
+A10035,Company 35,Pro,Annual,Education,14.0,2023-10-21,"$1,106",71
+A10025,Company 25,Pro,Annual,Education,4.0,2024-08-05,$316,63
+A10657,Company 657,Basic,Monthly,Health,2.0,2022-05-22,$58,70
+A11402,Company 1402,Pro,Annual,Education,3.0,2022-10-29,$237,71
+A10449,Company 449,Basic,Monthly,Construction,2.0,2024-04-09,$58,77
+A11401,Company 1401,Enterprise,Monthly,Retail,141.0,2024-09-11,"$21,009",80
+A11258,Company 1258,BASIC,Monthly,Education,4.0,2024-05-15,$116,70
+A10751,Company 751,Pro,Annual,Health,24.0,2025-01-05,"$1,896",80
+A11270,Company 1270,Basic,Annual,Health,4.0,2025-02-13,$116,52
+A20116,Former Co 116,Pro,Annual,Hospitality,21.0,2022-03-01,"$1,659",69
+A11449,Company 1449,Enterprise,Monthly,Education,124.0,2023-05-15,"$18,476",100
+A11052,Company 1052,Pro,Annual,Professional services,5.0,2025-07-04,$395,75
+A10244,Company 244,Pro,Annual,Professional services,12.0,2023-05-12,$948,94
+A12151,Company 2151,Pro,Annual,Retail,18.0,2025-11-10,"$1,422",64
+A10276,Company 276,Basic,Monthly,Health,3.0,2024-06-21,$87,74
+A12158,Company 2158,Pro,Monthly,Retail,20.0,2022-07-09,"$1,580",44
+A10588,Company 588,Basic,Monthly,Education,4.0,2024-02-06,$116,73
+A10970,Company 970,Pro,Annual,Health,7.0,2025-09-04,$553,69
+A11947,Company 1947,Basic,Monthly,Hospitality,3.0,2025-02-24,$87,35
+A12342,Company 2342,Basic,Monthly,Hospitality,5.0,2022-05-09,$145,65
+A12234,Company 2234,Pro,Annual,Professional services,20.0,2024-05-22,"$1,580",85
+A11759,Company 1759,Pro,Annual,Education,24.0,2026-03-08,"$1,896",85
+A12181,Company 2181,Basic,Monthly,Retail,1.0,2025-05-13,$29,59
+A11323,Company 1323,Basic,Monthly,Health,1.0,2023-02-07,$29,85
+A10167,Company 167,Basic,Monthly,Professional services,2.0,2023-03-29,$58,43
+A10927,Company 927,Pro,Annual,Hospitality,16.0,2023-01-21,"$1,264",86
+A10024,Company 24,Enterprise,Annual,Education,70.0,2023-01-26,"$10,430",71
+A10806,Company 806,Basic,Monthly,Education,5.0,2022-08-31,$145,74
+A10443,Company 443,Pro,Monthly,Education,4.0,2025-02-05,$316,72
+A11779,Company 1779,Basic,Monthly,Health,3.0,2024-02-11,$87,94
+A10150,Company 150,Pro,Annual,Health,17.0,2022-08-05,"$1,343",79
+A12380,Company 2380,ENTERPRISE,Annual,Hospitality,27.0,2025-10-24,"$4,023",65
+A12142,Company 2142,Pro,Monthly,Health,5.0,2024-04-29,$395,59
+A10754,Company 754,Pro,Annual,Retail,9.0,2022-10-23,$711,71
+A11047,Company 1047,Pro,Monthly,Health,4.0,2023-06-15,$316,44
+A10780,Company 780,Pro,Monthly,Professional services,12.0,2024-01-21,$948,36
+A10900,Company 900,Enterprise,Annual,Health,86.0,2023-08-05,"$12,814",25
+A10864,Company 864,Pro,Annual,Education,,2023-06-20,"$1,106",77
+A11952,Company 1952,PRO,Monthly,Construction,5.0,2023-01-03,$395,80
+A11197,Company 1197,Basic,Monthly,Professional services,1.0,2023-01-10,$29,43
+A10100,Company 100,Basic,Monthly,Health,3.0,2022-05-06,$87,73
+A11049,Company 1049,Basic,Monthly,Health,2.0,2023-11-23,$58,24
+A11627,Company 1627,Basic,Monthly,Health,2.0,2025-08-08,$58,76
+A11271,Company 1271,Basic,Annual,Professional services,2.0,2022-07-13,$58,55
+A11758,Company 1758,Pro,Monthly,Hospitality,,2025-10-05,$869,60
+A12284,Company 2284,Basic,Monthly,Education,3.0,2023-03-15,$87,65
+A11378,Company 1378,Basic,Monthly,Hospitality,3.0,2025-12-20,$87,36
+A10766,Company 766,Pro,Monthly,Construction,6.0,2023-01-12,$474,77
+A10750,Company 750,Basic,Annual,Retail,3.0,2024-11-20,$87,54
+A10962,Company 962,ENTERPRISE,Annual,Health,130.0,2024-02-06,"$19,370",58
+A12312,Company 2312,Pro,Monthly,Retail,5.0,2023-04-23,$395,54
+A10168,Company 168,Basic,Annual,Retail,4.0,2023-11-16,$116,61
+A10073,Company 73,Pro,Monthly,Construction,14.0,2022-01-06,"$1,106",92
+A10280,Company 280,Basic,month-to-month,Retail,4.0,2025-07-25,$116,44
+A11883,Company 1883,Basic,Monthly,Education,5.0,2023-11-30,$145,31
+A12166,Company 2166,Basic,Monthly,Professional services,3.0,2022-02-02,$87,69
+A11138,Company 1138,Pro,Annual,Health,7.0,2024-11-06,$553,64
+A10992,Company 992,Pro,Annual,Hospitality,3.0,2022-11-17,$237,100
+A12053,Company 2053,Basic,Monthly,Hospitality,4.0,2023-06-23,$116,59
+A11499,Company 1499,Pro,Annual,Retail,7.0,2025-08-12,$553,34
+A11905,Company 1905,Pro,Annual,Construction,20.0,2025-06-09,"$1,580",77
+A11093,Company 1093,Enterprise,Annual,Health,23.0,2024-12-16,"$3,427",42
+A11384,Company 1384,Basic,Monthly,Health,2.0,2023-07-25,$58,69
+A11738,Company 1738,Enterprise,Annual,Retail,106.0,2024-01-29,"$15,794",74
+A12254,Company 2254,Basic,Monthly,Education,,2024-02-05,$87,27
+A11503,Company 1503,BASIC,Monthly,Construction,5.0,2022-06-14,$145,45
+A11631,Company 1631,Basic,Monthly,Health,3.0,2022-09-05,$87,72
+A12102,Company 2102,Basic,Monthly,Professional services,3.0,2023-04-15,$87,25
+A10266,Company 266,Pro,Monthly,Hospitality,24.0,2022-03-31,"$1,896",76
+A11033,Company 1033,Basic,Monthly,Health,5.0,2026-03-10,$145,60
+A11829,Company 1829,Pro,Annual,Construction,9.0,2022-10-04,$711,67
+A11844,Company 1844,Pro,Annual,Health,24.0,2024-01-08,"$1,896",71
+A12107,Company 2107,Basic,Monthly,Hospitality,2.0,2022-09-04,$58,86
+A12247,Company 2247,Basic,Monthly,Education,3.0,2025-06-14,$87,73
+A12214,Company 2214,Basic,Monthly,Hospitality,1.0,2023-01-18,$29,65
+A10144,Company 144,ENTERPRISE,Annual,Construction,28.0,2025-03-27,"$4,172",58
+A10331,Company 331,Basic,Monthly,Health,4.0,2023-11-17,$116,37
+A11973,Company 1973,Pro,Monthly,Hospitality,6.0,2023-09-07,$474,71
+A10247,Company 247,Pro,month-to-month,Education,11.0,2025-12-27,$869,33
+A10373,Company 373,Basic,Monthly,Construction,3.0,2023-10-06,$87,39
+A10380,Company 380,Basic,Annual,Professional services,,2023-12-02,$145,62
+A10320,Company 320,Basic,Monthly,Construction,2.0,2026-01-09,$58,59
+A12239,Company 2239,Pro,Annual,Hospitality,,2022-10-27,$316,65
+A10636,Company 636,Basic,Monthly,Health,5.0,2024-02-17,$145,44
+A11587,Company 1587,Basic,Monthly,Construction,5.0,2023-07-30,$145,82
+A11331,Company 1331,Basic,Monthly,Hospitality,2.0,2024-09-21,$58,72
+A20025,Former Co 25,Pro,Annual,Health,8.0,2022-03-01,$632,68
+A11214,Company 1214,Basic,Monthly,Health,1.0,2024-10-06,$29,44
+A10430,Company 430,Basic,Monthly,Education,3.0,2022-10-08,$87,58
+A11010,Company 1010,Basic,Monthly,Health,2.0,2023-06-24,$58,83
+A10191,Company 191,Pro,Annual,Construction,7.0,2025-05-06,$553,73
+A12261,Company 2261,Basic,Monthly,Health,4.0,2022-06-17,$116,65
+A11175,Company 1175,Pro,Annual,Hospitality,3.0,2023-11-08,$237,71
+A10435,Company 435,Basic,Monthly,Health,1.0,2025-08-09,$29,68
+A12331,Company 2331,Basic,Monthly,Construction,1.0,2025-12-14,$29,68
+A11690,Company 1690,Basic,Annual,Construction,2.0,2023-09-08,$58,63
+A11942,Company 1942,Basic,Monthly,Education,2.0,2025-06-14,$58,88
+A11280,Company 1280,Basic,Annual,Construction,3.0,2024-07-05,$87,68
+A11899,Company 1899,Basic,Monthly,Education,1.0,2023-07-30,$29,37
+A11186,Company 1186,Enterprise,month-to-month,Education,150.0,2023-06-13,"$22,350",63
+A11016,Company 1016,Basic,Monthly,Professional services,3.0,2025-02-03,$87,55
+A12232,Company 2232,Enterprise,Annual,Retail,67.0,2023-04-23,"$9,983",76
+A10687,Company 687,Basic,Monthly,Construction,1.0,2024-01-04,$29,72
+A11565,Company 1565,Basic,Monthly,Hospitality,5.0,2024-02-14,$145,55
+A10638,Company 638,PRO,Annual,Hospitality,13.0,2022-02-13,"$1,027",66
+A10569,Company 569,Pro,Annual,Professional services,17.0,2024-03-23,"$1,343",65
+A10933,Company 933,Enterprise,Annual,Retail,118.0,2022-02-24,"$17,582",62
+A11407,Company 1407,PRO,Annual,Education,25.0,2022-11-23,"$1,975",68
+A11169,Company 1169,Basic,Monthly,Construction,2.0,2024-12-19,$58,44
+A11360,Company 1360,Basic,Monthly,Construction,2.0,2022-01-17,$58,41
+A10533,Company 533,Basic,Monthly,Education,2.0,2023-03-28,$58,66
+A11822,Company 1822,PRO,Annual,Retail,25.0,2024-06-29,"$1,975",67
+A10196,Company 196,Pro,Annual,Hospitality,11.0,2022-10-09,$869,84
+A11802,Company 1802,Basic,month-to-month,Hospitality,1.0,2023-01-14,$29,72
+A10495,Company 495,Basic,Monthly,Hospitality,5.0,2024-08-10,$145,57
+A10936,Company 936,Enterprise,Annual,Health,117.0,2023-05-25,"$17,433",68
+A10979,Company 979,Basic,Monthly,Health,5.0,2022-09-07,$145,69
+A12075,Company 2075,PRO,Monthly,Hospitality,21.0,2024-07-10,"$1,659",23
+A11301,Company 1301,Enterprise,Monthly,Hospitality,81.0,2026-01-18,"$12,069",74
+A11813,Company 1813,Enterprise,Annual,Hospitality,27.0,2025-01-09,"$4,023",57
+A11655,Company 1655,Basic,Annual,Hospitality,3.0,2025-10-14,$87,60
+A10395,Company 395,Pro,Monthly,Professional services,,2023-05-12,$869,61
+A11705,Company 1705,Pro,Annual,Construction,17.0,2022-12-26,"$1,343",80
+A10147,Company 147,Basic,Monthly,Education,4.0,2022-07-02,$116,78
+A10797,Company 797,Basic,Monthly,Construction,5.0,2022-09-09,$145,73
+A11750,Company 1750,Basic,Monthly,Retail,5.0,2023-09-04,$145,36
+A10623,Company 623,Basic,Monthly,Professional services,2.0,2022-08-20,$58,69
+A12028,Company 2028,Basic,month-to-month,Retail,3.0,2022-02-12,$87,72
+A11009,Company 1009,Basic,Monthly,Construction,5.0,2024-05-13,$145,80
+A11518,Company 1518,Basic,Monthly,Health,4.0,2022-11-29,$116,76
+A10910,Company 910,Pro,Annual,Construction,19.0,2023-10-16,"$1,501",73
+A11622,Company 1622,Pro,Monthly,Retail,22.0,2023-07-17,"$1,738",82
+A10895,Company 895,Basic,Monthly,Health,5.0,2023-11-11,$145,66
+A11473,Company 1473,Enterprise,Annual,Professional services,38.0,2023-07-30,"$5,662",88
+A10980,Company 980,Basic,Monthly,Health,3.0,2025-04-11,$87,71
+A11361,Company 1361,Basic,month-to-month,Construction,1.0,2024-11-23,$29,59
+A10106,Company 106,Basic,Annual,Professional services,5.0,2023-07-30,$145,85
+A10350,Company 350,Pro,Monthly,Hospitality,4.0,2022-06-23,$316,64
+A11547,Company 1547,Pro,Monthly,Retail,19.0,2024-10-19,"$1,501",79
+A10650,Company 650,Basic,Monthly,Health,2.0,2024-10-09,$58,39
+A10389,Company 389,Pro,Annual,Hospitality,19.0,2022-12-03,"$1,501",54
+A11472,Company 1472,Pro,Monthly,Hospitality,19.0,2022-08-25,"$1,501",70
+A11117,Company 1117,Pro,Annual,Health,23.0,2026-03-20,"$1,817",72
+A10554,Company 554,Pro,Monthly,Professional services,18.0,2024-02-21,"$1,422",34
+A10299,Company 299,Pro,Annual,Hospitality,17.0,2022-07-06,"$1,343",77
+A10170,Company 170,Basic,Monthly,Education,2.0,2023-02-28,$58,92
+A11276,Company 1276,Basic,Annual,Construction,1.0,2023-08-30,$29,40
+A10415,Company 415,Pro,Annual,Construction,9.0,2022-07-04,$711,89
+A10764,Company 764,Basic,Monthly,Retail,4.0,2024-05-31,$116,66
+A10428,Company 428,Basic,Monthly,Hospitality,1.0,2025-10-04,$29,63
+A10186,Company 186,Basic,Monthly,Professional services,3.0,2022-10-08,$87,76
+A11839,Company 1839,Basic,month-to-month,Hospitality,3.0,2023-04-19,$87,76
+A11914,Company 1914,enterprise ,Annual,Retail,71.0,2022-02-07,"$10,579",75
+A11889,Company 1889,Basic,Monthly,Retail,3.0,2022-09-06,$87,51
+A10630,Company 630,Basic,Monthly,Professional services,2.0,2023-08-10,$58,71
+A10950,Company 950,Basic,Monthly,Hospitality,5.0,2023-10-03,$145,75
+A10162,Company 162,Basic,Monthly,Health,4.0,2022-01-23,$116,79
+A10413,Company 413,Basic,Annual,Education,2.0,2025-10-11,$58,83
+A11073,Company 1073,Basic,month-to-month,Health,1.0,2022-02-09,$29,70
+A12143,Company 2143,Pro,Annual,Retail,12.0,2022-06-18,$948,59
+A12146,Company 2146,Pro,Annual,Professional services,20.0,2024-05-07,"$1,580",73
+A12017,Company 2017,Basic,Monthly,Professional services,1.0,2022-08-11,$29,77
+A11030,Company 1030,Basic,Annual,Construction,5.0,2024-04-02,$145,52
+A10876,Company 876,Pro,Annual,Hospitality,12.0,2024-11-19,$948,66
+A10817,Company 817,Basic,Monthly,Construction,,2024-10-22,$87,79
+A10822,Company 822,Pro,Monthly,Retail,9.0,2024-04-15,$711,63
+A12255,Company 2255,Pro,Monthly,Education,7.0,2024-03-20,$553,65
+A10872,Company 872,Pro,Monthly,Professional services,24.0,2024-06-14,"$1,896",30
+A10245,Company 245,Basic,Monthly,Construction,4.0,2025-04-15,$116,87
+A10229,Company 229,Pro,Monthly,Retail,3.0,2023-07-02,$237,72
+A10906,Company 906,Enterprise,Annual,Health,124.0,2023-09-09,"$18,476",62
+A12056,Company 2056,Basic,month-to-month,Retail,2.0,2025-02-20,$58,39
+A10896,Company 896,ENTERPRISE,Monthly,Education,57.0,2024-10-06,"$8,493",82
+A12235,Company 2235,Basic,Monthly,Construction,2.0,2022-01-30,$58,65
+A20060,Former Co 60,Basic,Monthly,Health,1.0,2022-03-01,$29,34
+A11753,Company 1753,Pro,Monthly,Education,23.0,2022-12-01,"$1,817",65
+A20088,Former Co 88,Enterprise,Annual,Health,124.0,2022-03-01,"$18,476",62
+A12153,Company 2153,Enterprise,Monthly,Construction,46.0,2025-09-02,"$6,854",42
+A10791,Company 791,Basic,Monthly,Professional services,1.0,2022-10-12,$29,56
+A12237,Company 2237,Basic,Monthly,Construction,4.0,2024-01-19,$116,75
+A11910,Company 1910,BASIC,Monthly,Professional services,2.0,2022-07-19,$58,72
+A11327,Company 1327,Basic,Monthly,Education,2.0,2026-03-16,$58,65
+A12308,Company 2308,Basic,Monthly,Education,1.0,2025-05-06,$29,74
+A12192,Company 2192,Pro,Monthly,Construction,8.0,2025-09-12,$632,46
+A11651,Company 1651,Enterprise,Annual,Professional services,148.0,2024-07-26,"$22,052",45
+A10698,Company 698,Basic,Monthly,Retail,3.0,2022-03-06,$87,66
+A10890,Company 890,Enterprise,Monthly,Retail,43.0,2022-08-30,"$6,407",69
+A11717,Company 1717,Pro,Annual,Education,18.0,2023-07-03,"$1,422",69
+A10894,Company 894,Basic,Monthly,Hospitality,1.0,2024-06-16,$29,24
+A11151,Company 1151,Basic,Monthly,Retail,1.0,2022-08-02,$29,72
+A11446,Company 1446,Basic,Monthly,Education,4.0,2022-07-21,$116,76
+A10057,Company 57,Basic,Monthly,Health,5.0,2023-03-10,$145,69
+A11979,Company 1979,Pro,Monthly,Construction,15.0,2024-05-12,"$1,185",56
+A11922,Company 1922,Enterprise,Annual,Hospitality,106.0,2022-01-25,"$15,794",72
+A11057,Company 1057,Pro,Monthly,Professional services,5.0,2023-07-03,$395,35
+A12330,Company 2330,Basic,Monthly,Retail,5.0,2023-07-05,$145,72
+A12291,Company 2291,Basic,Monthly,Construction,5.0,2022-10-12,$145,67
+A10092,Company 92,Pro,Monthly,Construction,5.0,2022-01-03,$395,76
+A11234,Company 1234,Basic,Monthly,Professional services,4.0,2024-04-19,$116,73
+A11013,Company 1013,Enterprise,Monthly,Hospitality,133.0,2024-02-28,"$19,817",72
+A11700,Company 1700,Basic,Monthly,Retail,2.0,2024-12-15,$58,67
+A10947,Company 947,Basic,Monthly,Construction,2.0,2022-04-08,$58,19
+A11793,Company 1793,Basic,Monthly,Health,4.0,2025-11-02,$116,49
+A11109,Company 1109,Pro,Monthly,Retail,4.0,2025-08-24,$316,64
+A10190,Company 190,Pro,Annual,Health,16.0,2023-01-29,"$1,264",82
+A12087,Company 2087,Basic,Annual,Hospitality,1.0,2022-08-15,$29,64
+A11531,Company 1531,Pro,Annual,Professional services,16.0,2022-07-14,"$1,264",57
+A11996,Company 1996,Basic,month-to-month,Education,1.0,2023-09-17,$29,81
+A11954,Company 1954,Basic,Monthly,Construction,1.0,2023-01-27,$29,65
+A10723,Company 723,Basic,Annual,Professional services,4.0,2025-09-25,$116,39
+A12111,Company 2111,Basic,Monthly,Construction,2.0,2025-03-21,$58,80
+A12281,Company 2281,Basic,month-to-month,Retail,5.0,2022-07-04,$145,55
+A10676,Company 676,Pro,Annual,Professional services,23.0,2022-09-05,"$1,817",59
+A10105,Company 105,Pro,Monthly,Retail,21.0,2026-02-02,"$1,659",36
+A20108,Former Co 108,Basic,Monthly,Construction,5.0,2022-03-01,$145,67
+A11963,Company 1963,Pro,Annual,Retail,23.0,2023-06-27,"$1,817",66
+A10902,Company 902,Basic,month-to-month,Retail,2.0,2023-10-01,$58,72
+A12301,Company 2301,Pro,Monthly,Construction,13.0,2024-12-30,"$1,027",73
+A11432,Company 1432,Basic,Monthly,Hospitality,3.0,2022-12-29,$87,61
+A10774,Company 774,Basic,Monthly,Retail,3.0,2025-02-07,$87,26
+A11232,Company 1232,Pro,Monthly,Education,13.0,2025-02-12,"$1,027",40
+A10858,Company 858,Basic,Monthly,Hospitality,3.0,2023-02-27,$87,23
+A11428,Company 1428,pro ,Monthly,Professional services,21.0,2025-06-03,"$1,659",72
+A12029,Company 2029,Pro,Annual,Retail,12.0,2022-06-09,$948,66
+A12127,Company 2127,Basic,Monthly,Health,4.0,2022-09-15,$116,86
+A10989,Company 989,Enterprise,Annual,Education,140.0,2023-09-10,"$20,860",68
+A10497,Company 497,Basic,Monthly,Hospitality,2.0,2023-08-03,$58,57
+A20102,Former Co 102,Basic,Monthly,Retail,5.0,2022-03-01,$145,36
+A11607,Company 1607,Pro,month-to-month,Professional services,17.0,2023-07-16,"$1,343",71
+A12135,Company 2135,Pro,Monthly,Retail,16.0,2024-11-01,"$1,264",84
+A11989,Company 1989,Pro,Annual,Professional services,20.0,2022-06-13,"$1,580",52
+A10064,Company 64,Enterprise,Annual,Construction,115.0,2024-11-07,"$17,135",76
+A11814,Company 1814,Basic,Monthly,Professional services,3.0,2025-03-18,$87,69
+A10274,Company 274,Pro,Annual,Health,6.0,2024-10-06,$474,81
+A10725,Company 725,Basic,month-to-month,Hospitality,5.0,2022-12-27,$145,87
+A11679,Company 1679,BASIC,Monthly,Retail,4.0,2025-11-22,$116,62
+A11149,Company 1149,Basic,Annual,Retail,4.0,2025-07-13,$116,75
+A12201,Company 2201,Pro,Annual,Retail,16.0,2023-04-25,"$1,264",88
+A11363,Company 1363,Basic,Monthly,Retail,1.0,2022-08-26,$29,80
+A10410,Company 410,Enterprise,Annual,Health,107.0,2022-01-08,"$15,943",57
+A10830,Company 830,BASIC,Monthly,Professional services,3.0,2025-06-17,$87,70
+A10912,Company 912,Basic,Monthly,Health,2.0,2022-06-29,$58,72
+A12092,Company 2092,Pro,Annual,Hospitality,16.0,2024-09-03,"$1,264",90
+A10390,Company 390,Pro,Monthly,Hospitality,24.0,2024-07-28,"$1,896",31
+A12268,Company 2268,Basic,Monthly,Health,1.0,2023-08-25,$29,77
+A12188,Company 2188,Basic,Monthly,Hospitality,4.0,2024-02-22,$116,75
+A11373,Company 1373,Pro,Annual,Health,18.0,2024-09-04,"$1,422",52
+A20005,Former Co 5,Basic,Monthly,Retail,1.0,2022-03-01,$29,77
+A10722,Company 722,Basic,Annual,Construction,3.0,2025-12-21,$87,66
+A10261,Company 261,Basic,Monthly,Education,1.0,2022-01-27,$29,87
+A10898,Company 898,Enterprise,Monthly,Hospitality,32.0,2023-02-06,"$4,768",72
+A12243,Company 2243,Enterprise,Monthly,Construction,71.0,2023-04-16,"$10,579",61
+A12163,Company 2163,Pro,Monthly,Construction,9.0,2025-06-12,$711,61
+A10718,Company 718,Basic,Monthly,Professional services,5.0,2024-08-12,$145,82
+A12067,Company 2067,Basic,Monthly,Hospitality,,2024-06-13,$58,24
+A20006,Former Co 6,Pro,Monthly,Education,3.0,2022-03-01,$237,82
+A20053,Former Co 53,Pro,Annual,Retail,15.0,2022-03-01,"$1,185",75
+A10935,Company 935,Enterprise,Monthly,Education,,2023-08-25,"$21,009",81
+A10420,Company 420,Basic,Monthly,Construction,1.0,2025-03-17,$29,47
+A12197,Company 2197,Basic,Monthly,Hospitality,5.0,2022-08-27,$145,31
+A10009,Company 9,Basic,Monthly,Hospitality,5.0,2025-07-17,$145,65
+A11937,Company 1937,Basic,Monthly,Construction,3.0,2025-07-16,$87,59
+A11119,Company 1119,Basic,Monthly,Health,,2025-04-23,$87,57
+A20091,Former Co 91,Basic,Annual,Professional services,5.0,2022-03-01,$145,54
+A10534,Company 534,Basic,Annual,Retail,2.0,2023-03-03,$58,92
+A10548,Company 548,Basic,Annual,Health,3.0,2022-09-28,$87,75
+A11584,Company 1584,Pro,Annual,Health,4.0,2026-02-01,$316,72
+A10298,Company 298,Pro,Monthly,Hospitality,,2024-01-16,$632,65
+A12170,Company 2170,Pro,Annual,Education,15.0,2025-12-26,"$1,185",80
+A11385,Company 1385,Basic,Monthly,Construction,4.0,2023-05-12,$116,58
+A20043,Former Co 43,Basic,Monthly,Construction,1.0,2022-03-01,$29,62
+A11675,Company 1675,Basic,Monthly,Retail,2.0,2024-03-17,$58,61
+A11391,Company 1391,Pro,Annual,Health,7.0,2024-01-16,$553,72
+A10088,Company 88,Pro,Annual,Health,9.0,2024-11-24,$711,66
+A11643,Company 1643,Basic,Monthly,Construction,5.0,2022-05-19,$145,67
+A10097,Company 97,Basic,Monthly,Health,2.0,2023-06-13,$58,64
+A12099,Company 2099,Basic,Monthly,Health,1.0,2024-02-07,$29,75
+A12396,Company 2396,Pro,Monthly,Education,17.0,2025-08-09,"$1,343",72
+A10509,Company 509,Basic,Monthly,Hospitality,2.0,2022-03-29,$58,60
+A12259,Company 2259,Pro,Monthly,Retail,3.0,2024-04-25,$237,67
+A10703,Company 703,Pro,Annual,Construction,25.0,2023-01-27,"$1,975",69
+A11969,Company 1969,pro ,Annual,Education,20.0,2023-09-03,"$1,580",66
+A11045,Company 1045,Basic,month-to-month,Professional services,1.0,2023-12-18,$29,90
+A11506,Company 1506,Basic,Annual,Retail,4.0,2022-05-09,$116,24
+A10939,Company 939,Basic,Annual,Retail,1.0,2026-03-29,$29,64
+A11429,Company 1429,ENTERPRISE,Annual,Health,45.0,2023-10-11,"$6,705",73
+A11808,Company 1808,Basic,Monthly,Professional services,2.0,2025-10-07,$58,55
+A11911,Company 1911,Pro,Monthly,Construction,5.0,2022-08-04,$395,56
+A20100,Former Co 100,Pro,month-to-month,Retail,21.0,2022-03-01,"$1,659",28
+A10607,Company 607,Basic,Monthly,Hospitality,3.0,2024-10-11,$87,51
+A11070,Company 1070,Basic,Monthly,Professional services,2.0,2023-03-20,$58,39
+A20012,Former Co 12,PRO,Annual,Retail,16.0,2022-03-01,"$1,264",71
+A10296,Company 296,Pro,Annual,Hospitality,18.0,2024-04-11,"$1,422",81
+A10049,Company 49,Basic,Monthly,Construction,5.0,2024-10-01,$145,67
+A11511,Company 1511,Basic,Monthly,Hospitality,2.0,2023-07-26,$58,87
+A10224,Company 224,Pro,Annual,Construction,6.0,2024-12-15,$474,74
+A11774,Company 1774,BASIC,Annual,Education,4.0,2026-03-30,$116,77
+A11243,Company 1243,Pro,month-to-month,Construction,12.0,2023-10-02,$948,67
+A11921,Company 1921,Pro,Annual,Construction,15.0,2024-08-22,"$1,185",74
+A10850,Company 850,Basic,Monthly,Hospitality,3.0,2026-03-09,$87,25
+A11785,Company 1785,Basic,Monthly,Construction,4.0,2022-08-15,$116,77
+A11225,Company 1225,Basic,Annual,Professional services,1.0,2022-01-16,$29,63
+A10562,Company 562,PRO,Annual,Education,18.0,2023-04-04,"$1,422",62
+A10604,Company 604,Pro,Monthly,Retail,5.0,2026-03-17,$395,29
+A10442,Company 442,Pro,Monthly,Health,22.0,2022-08-05,"$1,738",72
+A11598,Company 1598,Pro,Monthly,Health,10.0,2026-02-02,$790,63
+A11024,Company 1024,Basic,Monthly,Education,1.0,2023-03-23,$29,70
+A10187,Company 187,Basic,Monthly,Education,3.0,2025-08-18,$87,48
+A10406,Company 406,Basic,Monthly,Construction,2.0,2024-08-06,$58,85
+A11172,Company 1172,Pro,Monthly,Education,10.0,2023-10-25,$790,60
+A20118,Former Co 118,BASIC,Monthly,Retail,3.0,2022-03-01,$87,72
+A10461,Company 461,Pro,Annual,Retail,10.0,2023-05-10,$790,71
+A10670,Company 670,basic ,Annual,Health,2.0,2024-04-21,$58,82
+A11957,Company 1957,ENTERPRISE,Monthly,Hospitality,143.0,2025-07-13,"$21,307",67
+A10714,Company 714,Pro,Annual,Professional services,18.0,2024-09-30,"$1,422",62
+A11350,Company 1350,Pro,Annual,Retail,10.0,2023-11-08,$790,66
+A10424,Company 424,BASIC,Monthly,Health,4.0,2023-10-21,$116,47
+A12091,Company 2091,Pro,Annual,Education,6.0,2025-09-29,$474,75
+A10635,Company 635,Basic,Annual,Construction,4.0,2023-03-17,$116,68
+A10528,Company 528,Basic,Monthly,Professional services,4.0,2023-11-19,$116,40
+A12266,Company 2266,Basic,Monthly,Hospitality,5.0,2024-10-02,$145,39
+A11765,Company 1765,Basic,Monthly,Construction,4.0,2025-10-23,$116,36
+A10689,Company 689,Pro,Annual,Education,11.0,2022-08-30,$869,90
+A20111,Former Co 111,Basic,month-to-month,Hospitality,5.0,2022-03-01,$145,99
+A11498,Company 1498,BASIC,Annual,Education,5.0,2023-10-10,$145,70
+A10609,Company 609,Basic,Monthly,Construction,3.0,2023-05-25,$87,69
+A10485,Company 485,Pro,Monthly,Health,7.0,2023-01-03,$553,63
+A11478,Company 1478,Pro,month-to-month,Professional services,17.0,2022-10-03,"$1,343",80
+A11085,Company 1085,Basic,Monthly,Hospitality,1.0,2022-08-09,$29,57
+A12129,Company 2129,Enterprise,Annual,Education,60.0,2024-07-18,"$8,940",76
+A11704,Company 1704,Pro,Annual,Health,4.0,2023-03-27,$316,57
+A10324,Company 324,Pro,Annual,Professional services,6.0,2023-09-03,$474,67
+A10019,Company 19,Basic,Monthly,Retail,1.0,2022-03-09,$29,67
+A10838,Company 838,Basic,Monthly,Health,4.0,2025-06-22,$116,60
+A12021,Company 2021,Basic,Annual,Retail,3.0,2022-07-12,$87,59
+A11673,Company 1673,Basic,Monthly,Education,5.0,2023-05-23,$145,58
+A11340,Company 1340,Pro,Monthly,Health,,2022-04-28,"$1,738",69
+A12082,Company 2082,pro ,Monthly,Health,,2024-09-21,"$1,659",54
+A11790,Company 1790,Basic,Monthly,Hospitality,5.0,2024-07-04,$145,81
+A11612,Company 1612,Enterprise,Annual,Construction,98.0,2024-03-20,"$14,602",54
+A11522,Company 1522,PRO,Annual,Health,16.0,2025-07-07,"$1,264",79
+A10800,Company 800,Basic,Monthly,Health,1.0,2026-02-28,$29,59
+A11579,Company 1579,BASIC,Monthly,Health,,2022-11-19,$29,58
+A10096,Company 96,Pro,month-to-month,Construction,24.0,2025-07-15,"$1,896",54
+A20094,Former Co 94,Basic,Monthly,Education,4.0,2022-03-01,$116,71
+A10474,Company 474,Enterprise,Annual,Retail,67.0,2025-06-15,"$9,983",70
+A11788,Company 1788,Basic,Monthly,Construction,,2023-01-25,$145,22
+A10366,Company 366,Basic,Monthly,Retail,4.0,2022-09-13,$116,19
+A11897,Company 1897,Basic,Monthly,Hospitality,1.0,2024-08-04,$29,70
+A11721,Company 1721,Pro,Monthly,Construction,6.0,2023-05-10,$474,61
+A11909,Company 1909,Pro,Annual,Construction,13.0,2022-01-03,"$1,027",62
+A10760,Company 760,Basic,Annual,Construction,1.0,2025-11-20,$29,55
+A10918,Company 918,Basic,Monthly,Health,2.0,2025-01-22,$58,37
+A11425,Company 1425,Enterprise,Annual,Professional services,64.0,2023-08-21,"$9,536",69
+A10392,Company 392,Pro,Annual,Hospitality,9.0,2022-06-09,$711,76
+A11769,Company 1769,Basic,Monthly,Health,,2023-04-02,$58,83
+A10506,Company 506,Basic,Annual,Retail,2.0,2026-01-05,$58,83
+A10434,Company 434,Basic,Annual,Health,2.0,2023-05-08,$58,85
+A12047,Company 2047,Basic,Monthly,Professional services,3.0,2025-03-06,$87,59
+A11831,Company 1831,Basic,Monthly,Education,4.0,2023-08-15,$116,65
+A11585,Company 1585,Basic,month-to-month,Health,1.0,2025-05-28,$29,64
+A10132,Company 132,Pro,Monthly,Professional services,20.0,2024-12-11,"$1,580",66
+A11588,Company 1588,Basic,Monthly,Education,1.0,2022-08-22,$29,49
+A20098,Former Co 98,Basic,Monthly,Construction,5.0,2022-03-01,$145,78
+A10031,Company 31,Basic,Monthly,Health,3.0,2022-07-03,$87,60
+A12169,Company 2169,Basic,month-to-month,Hospitality,3.0,2023-12-13,$87,86
+A11375,Company 1375,Enterprise,Annual,Retail,107.0,2022-05-24,"$15,943",68
+A11326,Company 1326,Enterprise,Annual,Retail,134.0,2023-10-29,"$19,966",56
+A11112,Company 1112,Pro,month-to-month,Construction,25.0,2024-09-08,"$1,975",72
+A11349,Company 1349,Enterprise,Annual,Hospitality,119.0,2024-03-17,"$17,731",64
+A10255,Company 255,Enterprise,Monthly,Hospitality,,2024-07-22,"$4,768",78
+A10892,Company 892,Basic,Annual,Retail,2.0,2023-04-29,$58,34
+A20007,Former Co 7,Basic,Monthly,Education,1.0,2022-03-01,$29,62
+A10051,Company 51,BASIC,Monthly,Hospitality,,2025-07-02,$145,71
+A10875,Company 875,Enterprise,Monthly,Hospitality,79.0,2025-07-30,"$11,771",87
+A10938,Company 938,Pro,Annual,Professional services,4.0,2024-07-19,$316,73
+A11126,Company 1126,Basic,Monthly,Professional services,4.0,2025-05-25,$116,63
+A11219,Company 1219,BASIC,Monthly,Hospitality,1.0,2025-03-28,$29,50
+A10124,Company 124,Pro,Annual,Retail,12.0,2025-07-06,$948,54
+A20052,Former Co 52,Basic,Annual,Retail,1.0,2022-03-01,$29,82
+A11071,Company 1071,Pro,Monthly,Retail,22.0,2022-06-25,"$1,738",77
+A10433,Company 433,Pro,Annual,Health,22.0,2023-09-12,"$1,738",79
+A10674,Company 674,Basic,Monthly,Hospitality,5.0,2025-06-16,$145,81
+A20008,Former Co 8,Enterprise,Annual,Health,86.0,2022-03-01,"$12,814",25
+A11099,Company 1099,Basic,Annual,Hospitality,1.0,2024-02-01,$29,66
+A20114,Former Co 114,Basic,Monthly,Hospitality,1.0,2022-03-01,$29,39
+A12347,Company 2347,Pro,Annual,Retail,4.0,2024-08-04,$316,75
+A11608,Company 1608,Basic,Annual,Education,2.0,2023-02-27,$58,58
+A11824,Company 1824,Pro,Monthly,Hospitality,24.0,2022-07-16,"$1,896",63
