@@ -8,3 +8,5 @@
 | 4 | cleaning accounts table | converting the data type mrr to a numeric type, float is selected as it represents an amount of money | for later calculation | float format |
 | 5 | cleaning accounts table | adding a helper column called tenure_months | to understand how long the accounts have been with the company | adding column tenure_months | 
 | 6 | cleaning accounts table | filling the missing data for seats with median based on different types of plan | better for analysis with the 83 records than missing them | filling missing data with median based on each plan group |
+| 7 | cleaning cancellations table | parsing the cancel_date column to date time data type | to filter accounts for the defined time snapshot | datetime format | 
+| 8 | cleaning cancellations table | removing any accounts that were cancelled before or on 30 Jun 2026 (120 being removed) | our of the scope for this analysis | rows: 529 -> 409 |
